@@ -1089,8 +1089,64 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    /**
+     * Dynamically balances two side-by-side table cards on desktop so both
+     * columns end evenly before CSS stretch aligns their bottom borders.
+     */
+    function balanceDualTablePair(wrapperSelector, cardSelector, minDesktopWidth = 992) {
+        const wrapper = document.querySelector(wrapperSelector);
+        if (!wrapper) return;
+        const cards = wrapper.querySelectorAll(cardSelector);
+        if (cards.length !== 2) return;
+        const leftTable = cards[0].querySelector('table');
+        const rightTable = cards[1].querySelector('table');
+        const leftBody = cards[0].querySelector('tbody');
+        const rightBody = cards[1].querySelector('tbody');
+        if (!leftTable || !rightTable || !leftBody || !rightBody) return;
+        if (window.innerWidth <= minDesktopWidth) return;
+
+        wrapper.style.alignItems = 'start';
+        leftTable.style.height = 'auto';
+        rightTable.style.height = 'auto';
+
+        let guard = 0;
+        while (guard++ < 40) {
+            const lh = cards[0].offsetHeight;
+            const rh = cards[1].offsetHeight;
+            const diff = lh - rh;
+            if (diff > 24 && leftBody.lastElementChild) {
+                const row = leftBody.lastElementChild;
+                const rowH = row.offsetHeight || 42;
+                if (Math.abs((lh - rowH) - (rh + rowH)) >= Math.abs(diff)) break;
+                rightBody.insertBefore(row, rightBody.firstElementChild);
+            } else if (diff < -24 && rightBody.firstElementChild) {
+                const row = rightBody.firstElementChild;
+                const rowH = row.offsetHeight || 42;
+                if (Math.abs((lh + rowH) - (rh - rowH)) >= Math.abs(diff)) break;
+                leftBody.appendChild(row);
+            } else {
+                break;
+            }
+        }
+
+        wrapper.style.alignItems = '';
+        leftTable.style.height = '';
+        rightTable.style.height = '';
+    }
+    window.balanceDualTablePair = balanceDualTablePair;
+
+    function initRecommendationTableBalance() {
+        const run = () => balanceDualTablePair('.milestones-section .milestones-table-wrapper', '.milestone-table-card', 992);
+        run();
+        if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(run);
+        }
+        window.addEventListener('resize', run);
+    }
+
     initScreenBullIntro();
     initGlobalFaq();
     initStandardFaqAccordion();
+    initRecommendationTableBalance();
 
 });

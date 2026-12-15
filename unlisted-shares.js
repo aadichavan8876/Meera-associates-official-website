@@ -1900,11 +1900,15 @@ document.addEventListener('DOMContentLoaded', () => {
         'taparia': 'scripts/tapariatools/tapariatools.html',
         'pharmeasy': 'scripts/apiholdings/apiholdings.html',
         'api-holdings': 'scripts/apiholdings/apiholdings.html',
-        'apiholdings': 'scripts/apiholdings/apiholdings.html'
+        'apiholdings': 'scripts/apiholdings/apiholdings.html',
+        'shaya-polymers': 'scripts/shayapolymers/shayapolymers.html',
+        'shayapolymers': 'scripts/shayapolymers/shayapolymers.html',
+        'shaya': 'scripts/shayapolymers/shayapolymers.html'
     };
 
     // Map ISIN -> dedicated profile page (for both blocks and table scrips)
     const isinToScriptPage = {
+        'INE0QHS01013': 'scripts/shayapolymers/shayapolymers.html',
         'INE838A01015': 'scripts/apollogreen/apollogreen.html',
         'INE06E501010': 'scripts/hellainfra/hellainfra.html',
         'INE0Q0K01019': 'scripts/rapido/rapido.html',
@@ -2006,6 +2010,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 openEnquiryModal(companyLabel);
             });
         });
+
+        if (typeof window.balanceDualTablePair === 'function') {
+            window.balanceDualTablePair('#unlisted-scrips-table-wrap', '.unlisted-table-card', 1024);
+        }
     }
     // Attach Click Handlers to Cards and Buttons
     function attachCardListeners() {
@@ -2307,6 +2315,14 @@ document.addEventListener('DOMContentLoaded', () => {
     // Initial Render
     renderCompanies();
     renderTableScrips();
+
+    if (typeof window.balanceDualTablePair === 'function') {
+        const rebalanceScripsTable = () => window.balanceDualTablePair('#unlisted-scrips-table-wrap', '.unlisted-table-card', 1024);
+        if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(rebalanceScripsTable);
+        }
+        window.addEventListener('resize', rebalanceScripsTable);
+    }
 
     // Check for incoming query params or hash to auto-open enquiry modal (e.g. from Services tab)
     function handleIncomingEnquiryRoute() {

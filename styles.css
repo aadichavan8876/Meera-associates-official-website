@@ -9658,6 +9658,20 @@ body.disclaimer-open {
     transform: translateY(-1px);
 }
 
+@media (min-width: 1025px) {
+    .unlisted-dual-tables {
+        align-items: stretch;
+    }
+    .unlisted-table-card {
+        display: flex;
+        flex-direction: column;
+    }
+    .unlisted-scrips-table {
+        flex: 1;
+        height: 100%;
+    }
+}
+
 @media (max-width: 1024px) {
     .unlisted-dual-tables {
         grid-template-columns: 1fr;
@@ -9676,5 +9690,19 @@ body.disclaimer-open {
     .unlisted-scrips-table tbody td {
         padding: 8px 8px;
         font-size: 0.78rem;
+    }
+}
+
+@media (min-width: 993px) {
+    .milestones-section .milestones-table-wrapper {
+        align-items: stretch;
+    }
+    .milestones-section .milestone-table-card {
+        display: flex;
+        flex-direction: column;
+    }
+    .milestones-section .milestone-table {
+        flex: 1;
+        height: 100%;
     }
 }

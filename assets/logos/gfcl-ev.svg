@@ -1,8 +1,0 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
-  <rect width="200" height="80" fill="#ffffff" rx="8"/>
-  <g transform="translate(10, 8)">
-    <path d="M35 18 L26 32 H35 L33 46 L44 30 H35 Z" fill="#059669" stroke="#059669" stroke-width="1.5"/>
-    <text x="68" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" fill="#059669" letter-spacing="-0.3">GFCL EV</text>
-    <text x="68" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="7.5" font-weight="700" fill="#64748b" letter-spacing="0.8">PRODUCTS LIMITED</text>
-  </g>
-</svg>

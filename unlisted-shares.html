@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -176,7 +176,7 @@
                         <p class="directory-subtext">Filter by sector, search company names, and view detailed company profiles.</p>
                     </div>
                     <div class="directory-counter-badge" id="company-counter">
-                        Showing 99 of 99 Companies
+                        Showing 118 of 118 Companies
                     </div>
                 </div>
 
@@ -189,7 +189,7 @@
                     <div class="sort-box-wrapper">
                         <label for="company-sort-select" class="sort-label">Sort By:</label>
                         <select id="company-sort-select" class="sort-select" aria-label="Sort Companies">
-                            <option value="default" selected>Official Sequence (#1–#99)</option>
+                            <option value="default" selected>Official Sequence (#1–#118)</option>
                             <option value="az">Company Name: A–Z</option>
                             <option value="za">Company Name: Z–A</option>
                         </select>
@@ -222,6 +222,38 @@
                     <div class="no-results-icon">🔎</div>
                     <h3>No Companies Found</h3>
                     <p>We couldn’t find any companies matching your search criteria. Try a different search term or select "All Companies".</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3B. ADDITIONAL UNLISTED SCRIPS TABLE DIRECTORY -->
+        <section class="unlisted-table-section" id="additional-scrips-table">
+            <div class="container">
+                <div class="unlisted-table-header">
+                    <div class="unlisted-table-title-wrap">
+                        <span class="section-tag">Extended ISIN Directory</span>
+                        <h2 class="directory-main-title">Additional Unlisted Scrips (ISIN Directory)</h2>
+                        <p class="directory-subtext">Complete ISIN reference list of additional unlisted companies available for off-market demat facilitation.</p>
+                    </div>
+                    <div class="unlisted-table-controls">
+                        <div class="table-search-wrapper">
+                            <span class="search-icon">🔍</span>
+                            <input type="text" id="table-search-input" class="search-input" placeholder="Search ISIN or company in table..." aria-label="Search ISIN or company in table">
+                        </div>
+                        <div class="directory-counter-badge" id="table-counter">
+                            Showing 81 of 81 Scrips
+                        </div>
+                    </div>
+                </div>
+
+                <div class="unlisted-dual-tables" id="unlisted-scrips-table-wrap">
+                    <!-- Populated dynamically via unlisted-shares.js -->
+                </div>
+
+                <div id="table-no-results-msg" class="no-results-box" style="display: none; margin-top: 24px;">
+                    <div class="no-results-icon">🔍</div>
+                    <h3>No Matching Scrips in Table</h3>
+                    <p>Try searching a different company name or ISIN code.</p>
                 </div>
             </div>
         </section>

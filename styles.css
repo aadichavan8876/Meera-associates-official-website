@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    MEERA ASSOCIATES - OFFICIAL LIGHT STYLING
    Key Features:
    - Clean Crisp White Theme (#ffffff) across all sections
@@ -9472,4 +9472,209 @@ body.disclaimer-open {
 .sidebar-cta-card .sidebar-cta-title,
 .sidebar-cta-card h3 {
     color: #ffffff !important;
+}
+
+/* ==========================================================================
+   UNLISTED SHARES: ADDITIONAL SCRIPS TABLE SECTION
+   ========================================================================== */
+.unlisted-table-section {
+    padding: 56px 0 64px;
+    background: #f8fafc;
+    border-top: 1px solid #cbd5e1;
+}
+
+.unlisted-table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+}
+
+.unlisted-table-title-wrap {
+    max-width: 620px;
+}
+
+.unlisted-table-controls {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.table-search-wrapper {
+    position: relative;
+    min-width: 280px;
+}
+
+.table-search-wrapper .search-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 0.95rem;
+    pointer-events: none;
+}
+
+.table-search-wrapper .search-input {
+    width: 100%;
+    padding: 10px 14px 10px 38px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background: #ffffff;
+    font-size: 0.9rem;
+    color: #0f172a;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.table-search-wrapper .search-input:focus {
+    outline: none;
+    border-color: #0284c7;
+    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.14);
+}
+
+.unlisted-dual-tables {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+}
+
+.unlisted-table-card {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-top: 3px solid #ea580c;
+    border-radius: 12px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    box-shadow: 0 8px 24px -6px rgba(15, 23, 42, 0.1);
+}
+
+.unlisted-scrips-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.84rem;
+}
+
+.unlisted-scrips-table thead th {
+    background: linear-gradient(135deg, #ea580c 0%, #f97316 100%);
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 0.74rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 12px 12px;
+    border-bottom: 2px solid #c2410c;
+    white-space: nowrap;
+}
+
+.unlisted-scrips-table tbody td {
+    padding: 9px 12px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #0f172a;
+    vertical-align: middle;
+}
+
+.unlisted-scrips-table tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+.unlisted-scrips-table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.unlisted-scrips-table tbody tr:hover {
+    background-color: #f0f9ff;
+}
+
+.unlisted-scrips-table .col-sr {
+    width: 44px;
+    text-align: center;
+    color: #64748b;
+    font-weight: 700;
+    font-size: 0.78rem;
+}
+
+.unlisted-scrips-table .col-isin {
+    width: 130px;
+    white-space: nowrap;
+}
+
+.table-isin-code {
+    display: inline-block;
+    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #0369a1;
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-radius: 5px;
+    padding: 2px 7px;
+}
+
+.table-company-name {
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.35;
+}
+
+.table-company-link {
+    color: #0284c7;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.table-company-link:hover {
+    text-decoration: underline;
+    color: #0369a1;
+}
+
+.unlisted-scrips-table .col-action {
+    width: 92px;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.btn-table-enquire {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 10px;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.btn-table-enquire:hover {
+    background: #0284c7;
+    transform: translateY(-1px);
+}
+
+@media (max-width: 1024px) {
+    .unlisted-dual-tables {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .unlisted-table-controls {
+        width: 100%;
+    }
+    .table-search-wrapper {
+        width: 100%;
+        min-width: 0;
+    }
+    .unlisted-scrips-table thead th,
+    .unlisted-scrips-table tbody td {
+        padding: 8px 8px;
+        font-size: 0.78rem;
+    }
 }

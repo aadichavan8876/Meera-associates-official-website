@@ -1882,11 +1882,15 @@ document.addEventListener('DOMContentLoaded', () => {
         'eslsteel': 'scripts/eslsteel/eslsteel.html',
         'esl-steel-limited': 'scripts/eslsteel/eslsteel.html',
         'electrosteel': 'scripts/eslsteel/eslsteel.html',
-        'electrosteel-steels': 'scripts/eslsteel/eslsteel.html'
+        'electrosteel-steels': 'scripts/eslsteel/eslsteel.html',
+        'rrp-s4e': 'scripts/rrps4e/rrps4e.html',
+        'rrps4e': 'scripts/rrps4e/rrps4e.html',
+        'rrp-s4e-innovation': 'scripts/rrps4e/rrps4e.html'
     };
 
     // Map ISIN -> dedicated profile page (for both blocks and table scrips)
     const isinToScriptPage = {
+        'INE09FT01019': 'scripts/rrps4e/rrps4e.html',
         'INE481K01021': 'scripts/eslsteel/eslsteel.html',
         'INE0E4L01013': 'scripts/jaimata/jaimata.html',
         'INE06DH01023': 'scripts/ofbusiness/ofbusiness.html',

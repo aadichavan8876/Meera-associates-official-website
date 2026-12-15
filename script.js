@@ -1074,7 +1074,8 @@ document.addEventListener('DOMContentLoaded', () => {
         const faqItems = document.querySelectorAll('.faq-item');
         faqItems.forEach(item => {
             const toggleBtn = item.querySelector('.faq-question');
-            if (toggleBtn) {
+            if (toggleBtn && item.dataset.faqBound !== 'true') {
+                item.dataset.faqBound = 'true';
                 toggleBtn.addEventListener('click', (e) => {
                     e.preventDefault();
                     const isActive = item.classList.contains('active');

@@ -15,21 +15,22 @@ document.addEventListener('DOMContentLoaded', () => {
 function initFaqAccordion() {
     const faqButtons = document.querySelectorAll('.faq-question');
     faqButtons.forEach(button => {
-        button.addEventListener('click', () => {
-            const faqItem = button.closest('.faq-item');
-            if (faqItem) {
-                const isActive = faqItem.classList.contains('active');
-                
-                // Optional: close other open items in the same container
-                const parent = faqItem.closest('.faq-list');
-                if (parent) {
-                    parent.querySelectorAll('.faq-item').forEach(item => {
-                        if (item !== faqItem) item.classList.remove('active');
-                    });
-                }
+        const faqItem = button.closest('.faq-item');
+        if (!faqItem || faqItem.dataset.faqBound === 'true') {
+            return;
+        }
+        faqItem.dataset.faqBound = 'true';
 
-                faqItem.classList.toggle('active', !isActive);
+        button.addEventListener('click', () => {
+            const isActive = faqItem.classList.contains('active');
+            const parent = faqItem.closest('.faq-list, .faq-accordion');
+            if (parent) {
+                parent.querySelectorAll('.faq-item').forEach(item => {
+                    if (item !== faqItem) item.classList.remove('active');
+                });
             }
+
+            faqItem.classList.toggle('active', !isActive);
         });
     });
 }

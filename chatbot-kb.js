@@ -233,19 +233,6 @@ window.MEERA_KB = {
             website: "https://www.goashipyard.in"
         },
         {
-            name: "OYO (Oravel Stays Limited)",
-            aliases: ["oyo", "oyo rooms", "oravel stays"],
-            industry: "Hospitality & Travel Technology",
-            overview: "A global hospitality technology platform connecting travelers with quality standardized budget and mid-scale hotels, vacation homes, and serviced accommodations.",
-            highlights: [
-                "Footprint spanning 35+ countries with significant presence in India, SE Asia, and Europe.",
-                "Asset-light tech-driven patron onboarding model.",
-                "Improving operational EBITDA and streamlined corporate structure."
-            ],
-            availableInfo: "Private secondary share transfers executed through standard off-market routes.",
-            website: "https://www.oyorooms.com"
-        },
-        {
             name: "Hexaware Technologies Limited",
             aliases: ["hexaware", "hexaware tech"],
             industry: "IT Services & Digital Transformation",

@@ -334,19 +334,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for Taparia Tools Ltd, operating in the Precision Hand Tools, Pliers & Wrenches sector. All trades subject to confirmation.'
         },
         {
-            id: 'oyo',
-            seqNo: 26,
-            name: 'OYO Rooms (Oravel Stays Ltd)',
-            shortName: 'OYO',
-            isin: 'INE561T01021',
-            category: 'Consumer',
-            industry: 'Hospitality & Travel Tech Platform',
-            logo: 'assets/logos/oyo.png',
-            about: 'Meera Associates is a trusted broker and dealer of OYO Rooms (Oravel Stays Ltd) Unlisted Shares. Official Scrip #26 in the Official Directory with ISIN INE561T01021. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE561T01021', 'Official Scrip: #26', 'Sector: Consumer'],
-            overview: 'Institutional allocation and private equity facilitation for OYO Rooms (Oravel Stays Ltd), operating in the Hospitality & Travel Tech Platform sector. All trades subject to confirmation.'
-        },
-        {
             id: 'pharmeasy',
             seqNo: 27,
             name: 'PharmEasy (API Holdings Pvt Ltd)',
@@ -763,19 +750,6 @@ document.addEventListener('DOMContentLoaded', () => {
             overview: 'Institutional allocation and private equity facilitation for Signify Innovation India Ltd, operating in the Professional & Consumer LED Lighting sector. All trades subject to confirmation.'
         },
         {
-            id: 'incred-holdings',
-            seqNo: 59,
-            name: 'InCred Holdings Limited',
-            shortName: 'InCred Holdings',
-            isin: 'INE732W01014',
-            category: 'Financial Services',
-            industry: 'Diversified Non-Bank Financial Lending',
-            logo: 'assets/logos/incred-financial.svg',
-            about: 'Meera Associates is a trusted broker and dealer of InCred Holdings Limited Unlisted Shares. Official Scrip #59 in the Official Directory with ISIN INE732W01014. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE732W01014', 'Official Scrip: #59', 'Sector: Financial Services'],
-            overview: 'Institutional allocation and private equity facilitation for InCred Holdings Limited, operating in the Diversified Non-Bank Financial Lending sector. All trades subject to confirmation.'
-        },
-        {
             id: 'gh2-solar',
             seqNo: 60,
             name: 'GH2 Solar Ltd',
@@ -891,19 +865,6 @@ document.addEventListener('DOMContentLoaded', () => {
             about: 'Meera Associates is a trusted broker and dealer of Hicks Thermometers (India) Ltd Unlisted Shares. Official Scrip #68 in the Official Directory with ISIN INE923S01017. Trades facilitated via compliant off-market depository transfer.',
             highlights: ['ISIN: INE923S01017', 'Official Scrip: #68', 'Sector: Healthcare'],
             overview: 'Institutional allocation and private equity facilitation for Hicks Thermometers (India) Ltd, operating in the Medical Devices & Healthcare Instruments sector. All trades subject to confirmation.'
-        },
-        {
-            id: 'transline',
-            seqNo: 69,
-            name: 'Transline Technologies Ltd',
-            shortName: 'Transline Tech',
-            isin: 'INE0OR401022',
-            category: 'Technology',
-            industry: 'Digital Identity & Smart Card Governance',
-            logo: 'assets/logos/transline-tech.jpg',
-            about: 'Meera Associates is a trusted broker and dealer of Transline Technologies Ltd Unlisted Shares. Official Scrip #69 in the Official Directory with ISIN INE0OR401022. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE0OR401022', 'Official Scrip: #69', 'Sector: Technology'],
-            overview: 'Institutional allocation and private equity facilitation for Transline Technologies Ltd, operating in the Digital Identity & Smart Card Governance sector. All trades subject to confirmation.'
         },
         {
             id: 'cs-electric',
@@ -1818,9 +1779,6 @@ document.addEventListener('DOMContentLoaded', () => {
         'nayara-energy': 'scripts/nayaraenergy/nayaraenergy.html',
         'nayara': 'scripts/nayaraenergy/nayaraenergy.html',
         'nayaraenergy': 'scripts/nayaraenergy/nayaraenergy.html',
-        'oyo': 'scripts/oyo/oyo.html',
-        'oravel-stays': 'scripts/oyo/oyo.html',
-        'oravel': 'scripts/oyo/oyo.html',
         'hdfc-securities': 'scripts/hdfcsecurities/hdfcsecurities.html',
         'hdfcsecurities': 'scripts/hdfcsecurities/hdfcsecurities.html',
         'hdfcsec': 'scripts/hdfcsecurities/hdfcsecurities.html',
@@ -1869,9 +1827,6 @@ document.addEventListener('DOMContentLoaded', () => {
         'trl-krosaki-refractories': 'scripts/trlkrosaki/trlkrosaki.html',
         'mohan-meakin': 'scripts/mohanmeakin/mohanmeakin.html',
         'mohanmeakin': 'scripts/mohanmeakin/mohanmeakin.html',
-        'transline': 'scripts/transline/transline.html',
-        'transline-tech': 'scripts/transline/transline.html',
-        'transline-technologies': 'scripts/transline/transline.html',
         'jai-mata': 'scripts/jaimata/jaimata.html',
         'jaimata': 'scripts/jaimata/jaimata.html',
         'jmel': 'scripts/jaimata/jaimata.html',

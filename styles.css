@@ -3356,10 +3356,19 @@ table[class*="-table"] tr:hover {
     color: var(--text-main);
 }
 
-/* Section 5: Financial Solutions 7 Cards */
+/* Section 5: Financial Solutions Cards */
 .solutions-section {
     padding: 100px 0;
     background: var(--bg-surface);
+}
+
+.solutions-featured-box {
+    margin-top: 48px;
+    padding: 40px 44px;
+}
+
+.solutions-featured-box .pre-ipo-pillars {
+    margin-top: 28px;
 }
 
 .solutions-grid {
@@ -3367,6 +3376,10 @@ table[class*="-table"] tr:hover {
     grid-template-columns: repeat(3, 1fr);
     gap: 28px;
     margin-top: 48px;
+}
+
+.solutions-featured-box + .solutions-grid {
+    margin-top: 28px;
 }
 
 .solutions-grid-4col {
@@ -3772,8 +3785,9 @@ table[class*="-table"] tr:hover {
     .pre-ipo-pillars {
         grid-template-columns: 1fr 1fr;
     }
-    .pre-ipo-box {
-        padding: 32px 20px;
+    .pre-ipo-box,
+    .solutions-featured-box {
+        padding: 28px 20px;
     }
     .heritage-text-box {
         padding: 24px;
@@ -3861,7 +3875,7 @@ table[class*="-table"] tr:hover {
 
 /* Off-Market Step 04 Depository Action Buttons */
 .step-depository-actions {
-    margin-top: 14px;
+    margin-top: auto;
     width: 100%;
     display: flex;
     flex-direction: column;
@@ -3871,15 +3885,17 @@ table[class*="-table"] tr:hover {
 }
 
 .depository-step-btn {
+    width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 8px;
-    padding: 8px 10px;
+    gap: 6px;
+    padding: 7px 9px;
     border-radius: 8px;
     text-decoration: none;
-    font-size: 0.8rem;
+    font-size: 0.72rem;
     font-weight: 700;
+    white-space: nowrap;
     transition: all 0.2s ease;
     box-sizing: border-box;
 }
@@ -3911,10 +3927,11 @@ table[class*="-table"] tr:hover {
 }
 
 .depository-step-tag {
-    font-size: 0.7rem;
+    flex-shrink: 0;
+    font-size: 0.64rem;
     font-weight: 800;
-    letter-spacing: 0.5px;
-    padding: 2px 6px;
+    letter-spacing: 0.4px;
+    padding: 2px 5px;
     border-radius: 4px;
     text-transform: uppercase;
 }
@@ -3941,9 +3958,17 @@ table[class*="-table"] tr:hover {
 
 .depository-step-text {
     flex: 1;
+    min-width: 0;
     text-align: left;
-    font-size: 0.76rem;
-    line-height: 1.25;
+    font-size: 0.72rem;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.depository-step-arrow {
+    flex-shrink: 0;
+    font-size: 0.82rem;
+    line-height: 1;
 }
 
 .process-highlight-box {

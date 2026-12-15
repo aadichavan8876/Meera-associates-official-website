@@ -376,7 +376,7 @@ document.addEventListener('DOMContentLoaded', () => {
         btn.addEventListener('click', () => {
             const company = btn.getAttribute('data-company') || 'Selected Equity';
             if (modalCompanyTitle) {
-                modalCompanyTitle.textContent = `Inquire Allocation: ${company}`;
+                modalCompanyTitle.textContent = `Enquire Allocation: ${company}`;
             }
             // Close any open service drawer so the enquiry modal is front-and-center
             const openDrawer = document.getElementById('service-detail-modal');
@@ -414,14 +414,14 @@ document.addEventListener('DOMContentLoaded', () => {
             const urlParams = new URLSearchParams(window.location.search);
             const action = (urlParams.get('action') || '').toLowerCase();
             const hash = (window.location.hash || '').toLowerCase();
-            if (action === 'buy' || hash === '#buy' || hash === '#inquire-buy') {
-                if (modalCompanyTitle) modalCompanyTitle.textContent = 'Inquire Allocation: Buy Pre-IPO & Unlisted Shares Desk';
+            if (action === 'buy' || hash === '#buy' || hash === '#inquire-buy' || hash === '#enquire-buy') {
+                if (modalCompanyTitle) modalCompanyTitle.textContent = 'Enquire Allocation: Buy Pre-IPO & Unlisted Shares Desk';
                 if (modal) modal.classList.add('active');
-            } else if (action === 'sell' || hash === '#sell' || hash === '#inquire-sell') {
-                if (modalCompanyTitle) modalCompanyTitle.textContent = 'Inquire Allocation: Sell Unlisted Shares Desk';
+            } else if (action === 'sell' || hash === '#sell' || hash === '#inquire-sell' || hash === '#enquire-sell') {
+                if (modalCompanyTitle) modalCompanyTitle.textContent = 'Enquire Allocation: Sell Unlisted Shares Desk';
                 if (modal) modal.classList.add('active');
             } else if (action === 'enquire' || hash === '#enquire') {
-                if (modalCompanyTitle) modalCompanyTitle.textContent = 'Inquire Allocation: Private Market Desk';
+                if (modalCompanyTitle) modalCompanyTitle.textContent = 'Enquire Allocation: Private Market Desk';
                 if (modal) modal.classList.add('active');
             }
         } catch (e) {
@@ -494,7 +494,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const phone = (phoneInput?.value || '').trim();
             const email = (emailInput?.value || '').trim();
             const requirement = (reqInput?.value || '').trim();
-            const company = modalCompanyTitle ? modalCompanyTitle.textContent.replace('Inquire Allocation:', '').replace('Connect with Meera Associates', 'General Advisory').trim() : 'Unlisted Equity';
+            const company = modalCompanyTitle ? modalCompanyTitle.textContent.replace('Enquire Allocation:', '').replace('Connect with Meera Associates', 'General Advisory').trim() : 'Unlisted Equity';
 
             const payload = {
                 _subject: `Services Enquiry Desk: ${company} - ${name}`,

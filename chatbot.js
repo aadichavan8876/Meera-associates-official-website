@@ -789,7 +789,7 @@ Need help with the Demat process? Our team assists clients with Demat mapping an
             const buttonsHTML = `
                 <div style="margin-top: 8px; display: flex; gap: 8px;">
                     <a href="tel:+918983388881" class="chat-action-btn chat-btn-primary">
-                        📞 Inquire Demat Assistance
+                        📞 Enquire Demat Assistance
                     </a>
                     <button class="chat-action-btn chat-btn-secondary" onclick="window.MeeraChatbotInstance.handleQuickSelect('What documents are required for KYC')">
                         📋 View KYC Checklist
@@ -938,7 +938,7 @@ Transactions require an active NRE (repatriable) or NRO (non-repatriable) Demat 
 
                     <div class="chat-company-footer">
                         <button class="chat-action-btn chat-btn-primary" style="flex: 1;" onclick="window.MeeraChatbotInstance.handleLeadFormPrompt('buy', '${company.name}')">
-                            Inquire Shares
+                            Enquire Shares
                         </button>
                         <a href="${company.website || '#'}" target="_blank" rel="noopener" class="chat-action-btn chat-btn-secondary">
                             Official Site ↗
@@ -983,23 +983,23 @@ Transactions require an active NRE (repatriable) or NRO (non-repatriable) Demat 
 
                     <div class="chat-lead-group">
                         <label class="chat-lead-label">Name *</label>
-                        <input type="text" class="chat-lead-input" name="lead_name" placeholder="Full Name" required>
+                        <input type="text" class="chat-lead-input" name="lead_name" required>
                     </div>
 
                     <div class="chat-lead-row">
                         <div class="chat-lead-group">
                             <label class="chat-lead-label">Mobile Number *</label>
-                            <input type="tel" class="chat-lead-input" name="lead_mobile" placeholder="+91 Mobile Number" required>
+                            <input type="tel" class="chat-lead-input" name="lead_mobile" required>
                         </div>
                         <div class="chat-lead-group">
                             <label class="chat-lead-label">Email Address</label>
-                            <input type="email" class="chat-lead-input" name="lead_email" placeholder="name@domain.com">
+                            <input type="email" class="chat-lead-input" name="lead_email">
                         </div>
                     </div>
 
                     <div class="chat-lead-group">
                         <label class="chat-lead-label">Company / Share Name</label>
-                        <input type="text" class="chat-lead-input" name="lead_company" placeholder="e.g. Tata Tech, NSE, Reliance Retail" value="${defaultCompany}">
+                        <input type="text" class="chat-lead-input" name="lead_company" value="${defaultCompany}">
                     </div>
 
                     <div class="chat-lead-row">
@@ -1012,13 +1012,13 @@ Transactions require an active NRE (repatriable) or NRO (non-repatriable) Demat 
                         </div>
                         <div class="chat-lead-group">
                             <label class="chat-lead-label">Quantity</label>
-                            <input type="number" class="chat-lead-input" name="lead_qty" placeholder="Number of shares">
+                            <input type="number" class="chat-lead-input" name="lead_qty">
                         </div>
                     </div>
 
                     <div class="chat-lead-group">
                         <label class="chat-lead-label">Message / Requirement</label>
-                        <textarea class="chat-lead-input" name="lead_message" placeholder="Message or specific requirement..." rows="2" style="resize: vertical;"></textarea>
+                        <textarea class="chat-lead-input" name="lead_message" rows="2" style="resize: vertical;"></textarea>
                     </div>
 
                     <button type="button" class="chat-lead-submit" onclick="window.MeeraChatbotInstance.submitEnquiryForm('${formId}')">

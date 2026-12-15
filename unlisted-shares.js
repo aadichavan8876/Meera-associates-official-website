@@ -1885,11 +1885,31 @@ document.addEventListener('DOMContentLoaded', () => {
         'electrosteel-steels': 'scripts/eslsteel/eslsteel.html',
         'rrp-s4e': 'scripts/rrps4e/rrps4e.html',
         'rrps4e': 'scripts/rrps4e/rrps4e.html',
-        'rrp-s4e-innovation': 'scripts/rrps4e/rrps4e.html'
+        'rrp-s4e-innovation': 'scripts/rrps4e/rrps4e.html',
+        'apollo-green': 'scripts/apollogreen/apollogreen.html',
+        'apollogreen': 'scripts/apollogreen/apollogreen.html',
+        'apollo-green-energy': 'scripts/apollogreen/apollogreen.html',
+        'hella-infra': 'scripts/hellainfra/hellainfra.html',
+        'hellainfra': 'scripts/hellainfra/hellainfra.html',
+        'infra-market': 'scripts/hellainfra/hellainfra.html',
+        'hella-infra-market': 'scripts/hellainfra/hellainfra.html',
+        'rapido': 'scripts/rapido/rapido.html',
+        'roppen-transportation': 'scripts/rapido/rapido.html',
+        'taparia-tools': 'scripts/tapariatools/tapariatools.html',
+        'tapariatools': 'scripts/tapariatools/tapariatools.html',
+        'taparia': 'scripts/tapariatools/tapariatools.html',
+        'pharmeasy': 'scripts/apiholdings/apiholdings.html',
+        'api-holdings': 'scripts/apiholdings/apiholdings.html',
+        'apiholdings': 'scripts/apiholdings/apiholdings.html'
     };
 
     // Map ISIN -> dedicated profile page (for both blocks and table scrips)
     const isinToScriptPage = {
+        'INE838A01015': 'scripts/apollogreen/apollogreen.html',
+        'INE06E501010': 'scripts/hellainfra/hellainfra.html',
+        'INE0Q0K01019': 'scripts/rapido/rapido.html',
+        'INE614R01014': 'scripts/tapariatools/tapariatools.html',
+        'INE0DJ201029': 'scripts/apiholdings/apiholdings.html',
         'INE09FT01019': 'scripts/rrps4e/rrps4e.html',
         'INE481K01021': 'scripts/eslsteel/eslsteel.html',
         'INE0E4L01013': 'scripts/jaimata/jaimata.html',

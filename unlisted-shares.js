@@ -1235,12 +1235,12 @@ document.addEventListener('DOMContentLoaded', () => {
             seqNo: 98,
             name: 'IKF Finance Ltd',
             shortName: 'IKF Finance',
-            isin: 'INE859C01017',
+            isin: 'INE859C01033',
             category: 'Financial Services',
             industry: 'Commercial Vehicle Finance & MSME Loans',
             logo: 'assets/logos/ikf-finance.svg',
-            about: 'Meera Associates is a trusted broker and dealer of IKF Finance Ltd Unlisted Shares. Official Scrip #98 in the Official Directory with ISIN INE859C01017. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE859C01017', 'Official Scrip: #98', 'Sector: Financial Services'],
+            about: 'Meera Associates is a trusted broker and dealer of IKF Finance Ltd Unlisted Shares. Official Scrip #98 in the Official Directory with ISIN INE859C01033. Trades facilitated via compliant off-market depository transfer.',
+            highlights: ['ISIN: INE859C01033', 'Official Scrip: #98', 'Sector: Financial Services'],
             overview: 'Institutional allocation and private equity facilitation for IKF Finance Ltd, operating in the Commercial Vehicle Finance & MSME Loans sector. All trades subject to confirmation.'
         },
         {
@@ -1365,12 +1365,12 @@ document.addEventListener('DOMContentLoaded', () => {
             seqNo: 108,
             name: 'Goldi Solar Limited',
             shortName: 'Goldi Solar',
-            isin: 'INE19IG01019',
+            isin: 'INE191G01027',
             category: 'Energy',
             industry: 'Solar PV Module Manufacturing & Renewable EPC',
             logo: 'assets/logos/goldi-solar.png',
-            about: 'Meera Associates is a trusted broker and dealer of Goldi Solar Limited Unlisted Shares. Official Scrip #108 in the Official Directory with ISIN INE19IG01019. Trades facilitated via compliant off-market depository transfer.',
-            highlights: ['ISIN: INE19IG01019', 'Official Scrip: #108', 'Sector: Energy'],
+            about: 'Meera Associates is a trusted broker and dealer of Goldi Solar Limited Unlisted Shares. Official Scrip #108 in the Official Directory with ISIN INE191G01027. Trades facilitated via compliant off-market depository transfer.',
+            highlights: ['ISIN: INE191G01027', 'Official Scrip: #108', 'Sector: Energy'],
             overview: 'Institutional allocation and private equity facilitation for Goldi Solar Limited, operating in the Solar PV Module Manufacturing & Renewable EPC sector. All trades subject to confirmation.'
         },
         {

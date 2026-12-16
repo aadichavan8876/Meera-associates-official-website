@@ -1,13 +1,13 @@
 /**
  * Goldi Solar Limited - Interactive Controller
- * ISIN: INE19IG01019
+ * ISIN: INE191G01027
  */
 
 document.addEventListener('DOMContentLoaded', () => {
     // 1. ISIN Copy Functionality with fallback & visual feedback
     const isinBtn = document.getElementById('copy-isin-btn');
     const statusText = document.getElementById('copy-status-text');
-    const isinCode = 'INE19IG01019';
+    const isinCode = 'INE191G01027';
 
     if (isinBtn && statusText) {
         isinBtn.addEventListener('click', async () => {

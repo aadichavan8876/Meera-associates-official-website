@@ -154,8 +154,16 @@
         <section class="resources-listing-section" style="padding: 60px 0 110px 0;">
             <div class="container">
                 
-                <!-- Search Bar -->
+                <!-- Filter & Search Controls -->
                 <div class="resources-controls-bar">
+                    <div class="filter-pills" role="group" aria-label="Filter blogs by category">
+                        <button type="button" class="filter-pill blog-filter-pill active" data-category="all">All</button>
+                        <button type="button" class="filter-pill blog-filter-pill" data-category="IPO">IPO</button>
+                        <button type="button" class="filter-pill blog-filter-pill" data-category="Companies">Companies</button>
+                        <button type="button" class="filter-pill blog-filter-pill" data-category="Pre-IPO">Pre-IPO</button>
+                        <button type="button" class="filter-pill blog-filter-pill" data-category="Regulatory">Regulatory</button>
+                        <button type="button" class="filter-pill blog-filter-pill" data-category="Market Updates">Market Updates</button>
+                    </div>
                     <div class="resources-search-box">
                         <span class="search-icon">🔍</span>
                         <input type="text" id="blog-search-input" placeholder="Search blog articles..." aria-label="Search blog articles">

@@ -18,682 +18,3541 @@
  */
 
 const resourcesData = {
-    // --------------------------------------------------------------------------
-    // 1. BLOGS REPOSITORY
-    // --------------------------------------------------------------------------
-    blogs: [
+    "blogs": [
         {
-            id: "understanding-pre-ipo-valuations",
-            title: "Understanding Pre-IPO & Unlisted Share Valuations in India: A Comprehensive Guide",
-            category: "Unlisted Shares",
-            image: "assets/resources/blog_valuations.jpg",
-            date: "Sep 28, 2026",
-            readTime: "7 min read",
-            author: "Meera Associates Research Desk",
-            featured: true,
-            excerpt: "A deep dive into how private and unlisted equities are valued prior to IPO filings, examining discounted cash flows (DCF), peer multiples, and secondary market liquidity dynamics.",
-            content: `
-                <p class="lead-paragraph">In India's rapidly maturing capital markets, pre-IPO and unlisted shares have emerged as a premier asset class for high-net-worth individuals (HNIs), family offices, and discerning institutional investors. Unlike listed equities where prices are discovered continuously on stock exchange terminals, valuing unlisted companies requires a multi-dimensional analytical framework.</p>
-
-                <h3>1. The Core Valuation Methodologies in Private Markets</h3>
-                <p>When assessing off-market equities, professional equity analysts rely on three foundational pillars:</p>
-                <ul>
-                    <li><strong>Discounted Cash Flow (DCF) Modeling:</strong> Projecting future free cash flows to the firm (FCFF) discounted at the Weighted Average Cost of Capital (WACC), adjusted for illiquidity premiums typically ranging between 15% and 25%.</li>
-                    <li><strong>Public Peer Group Multiples (P/E and EV/EBITDA):</strong> Benchmarking the unlisted entity against listed peers operating in the same sector, accounting for revenue scale, EBITDA margin differentials, and return on equity (ROE).</li>
-                    <li><strong>Last Venture Funding Round Valuation:</strong> Utilizing the post-money valuation established by institutional venture capital (VC) or private equity (PE) lead investors in the most recent Series round.</li>
-                </ul>
-
-                <div class="blog-callout">
-                    <div class="callout-icon">💡</div>
-                    <div class="callout-text">
-                        <strong>Institutional Principle:</strong> Unlisted share prices in the secondary grey market reflect real-time supply and demand among institutional holders and early ESOP sellers. Price discovery often leads public valuation multiples ahead of formal DRHP filings.
-                    </div>
-                </div>
-
-                <h3>2. Key Financial Indicators to Scrutinize</h3>
-                <p>Before deploying capital into unlisted shares, rigorous due diligence must be conducted across key audited statements:</p>
-                <ol>
-                    <li><strong>Revenue Run-Rate & Organic Growth CAGR:</strong> Look for sustainable, organic revenue growth over the past 3-5 fiscal years rather than one-time accounting gains.</li>
-                    <li><strong>Path to Profitability & Free Cash Flow:</strong> In modern market cycles, institutional underwriters heavily favor companies with positive EBITDA or clearly defined breakeven timelines over pure cash-burn models.</li>
-                    <li><strong>Cap Table Structure & ESOP Dilution:</strong> Evaluate promoter skin in the game, venture capital lock-in agreements, and the volume of fully diluted shares post-exercise of stock options.</li>
-                    <li><strong>Contingent Liabilities & Legal Disclosures:</strong> Review notes to audited accounts for outstanding tax litigation or statutory claims that could impact final DRHP clearance with SEBI.</li>
-                </ol>
-
-                <h3>3. Liquidity Horizons and IPO Exit Timelines</h3>
-                <p>Investing in unlisted equities should always be treated as a medium to long-term strategic allocation. Investors must evaluate the target company's DRHP filing timeline, statutory merchant banker appointments, and the regulatory 6-month pre-listing lock-in applicable to non-promoter shareholders under current SEBI regulations.</p>
-
-                <h3>Conclusion</h3>
-                <p>Pre-IPO equities offer the rare privilege of participating in India's leading enterprises before price expansion occurs upon public listing. By adhering to disciplined valuation metrics and transacting through trusted, institutional-grade facilitators like Meera Associates, investors can systematically mitigate private-market risks while positioning for generational wealth creation.</p>
-            `
+            "id": "understanding-pre-ipo-valuations",
+            "title": "Understanding Pre-IPO & Unlisted Share Valuations in India: A Comprehensive Guide",
+            "category": "Unlisted Shares",
+            "image": "assets/resources/blog_valuations.jpg",
+            "date": "Sep 28, 2026",
+            "readTime": "7 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": true,
+            "excerpt": "A deep dive into how private and unlisted equities are valued prior to IPO filings, examining discounted cash flows (DCF), peer multiples, and secondary market liquidity dynamics.",
+            "content": "\n                <p class=\"lead-paragraph\">In India's rapidly maturing capital markets, pre-IPO and unlisted shares have emerged as a premier asset class for high-net-worth individuals (HNIs), family offices, and discerning institutional investors. Unlike listed equities where prices are discovered continuously on stock exchange terminals, valuing unlisted companies requires a multi-dimensional analytical framework.</p>\n\n                <h3>1. The Core Valuation Methodologies in Private Markets</h3>\n                <p>When assessing off-market equities, professional equity analysts rely on three foundational pillars:</p>\n                <ul>\n                    <li><strong>Discounted Cash Flow (DCF) Modeling:</strong> Projecting future free cash flows to the firm (FCFF) discounted at the Weighted Average Cost of Capital (WACC), adjusted for illiquidity premiums typically ranging between 15% and 25%.</li>\n                    <li><strong>Public Peer Group Multiples (P/E and EV/EBITDA):</strong> Benchmarking the unlisted entity against listed peers operating in the same sector, accounting for revenue scale, EBITDA margin differentials, and return on equity (ROE).</li>\n                    <li><strong>Last Venture Funding Round Valuation:</strong> Utilizing the post-money valuation established by institutional venture capital (VC) or private equity (PE) lead investors in the most recent Series round.</li>\n                </ul>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">💡</div>\n                    <div class=\"callout-text\">\n                        <strong>Institutional Principle:</strong> Unlisted share prices in the secondary grey market reflect real-time supply and demand among institutional holders and early ESOP sellers. Price discovery often leads public valuation multiples ahead of formal DRHP filings.\n                    </div>\n                </div>\n\n                <h3>2. Key Financial Indicators to Scrutinize</h3>\n                <p>Before deploying capital into unlisted shares, rigorous due diligence must be conducted across key audited statements:</p>\n                <ol>\n                    <li><strong>Revenue Run-Rate & Organic Growth CAGR:</strong> Look for sustainable, organic revenue growth over the past 3-5 fiscal years rather than one-time accounting gains.</li>\n                    <li><strong>Path to Profitability & Free Cash Flow:</strong> In modern market cycles, institutional underwriters heavily favor companies with positive EBITDA or clearly defined breakeven timelines over pure cash-burn models.</li>\n                    <li><strong>Cap Table Structure & ESOP Dilution:</strong> Evaluate promoter skin in the game, venture capital lock-in agreements, and the volume of fully diluted shares post-exercise of stock options.</li>\n                    <li><strong>Contingent Liabilities & Legal Disclosures:</strong> Review notes to audited accounts for outstanding tax litigation or statutory claims that could impact final DRHP clearance with SEBI.</li>\n                </ol>\n\n                <h3>3. Liquidity Horizons and IPO Exit Timelines</h3>\n                <p>Investing in unlisted equities should always be treated as a medium to long-term strategic allocation. Investors must evaluate the target company's DRHP filing timeline, statutory merchant banker appointments, and the regulatory 6-month pre-listing lock-in applicable to non-promoter shareholders under current SEBI regulations.</p>\n\n                <h3>Conclusion</h3>\n                <p>Pre-IPO equities offer the rare privilege of participating in India's leading enterprises before price expansion occurs upon public listing. By adhering to disciplined valuation metrics and transacting through trusted, institutional-grade facilitators like Meera Associates, investors can systematically mitigate private-market risks while positioning for generational wealth creation.</p>\n            "
         },
         {
-            id: "taxation-unlisted-shares-guide",
-            title: "Taxation on Capital Gains from Unlisted Shares: Rules & Filing Strategies",
-            category: "Taxation",
-            image: "assets/resources/blog_taxation.jpg",
-            date: "Sep 22, 2026",
-            readTime: "6 min read",
-            author: "Meera Associates Research Desk",
-            featured: false,
-            excerpt: "Understand STCG vs. LTCG tax rates on unlisted equities, holding period criteria, indexation status, advance tax deadlines, and set-off rules for Indian resident and NRI investors.",
-            content: `
-                <p class="lead-paragraph">Navigating the taxation of unlisted equities in India requires strict adherence to the provisions of the Income Tax Act, 1961. Because unlisted transactions occur off-market outside the purview of the Securities Transaction Tax (STT), specific tax rates and holding periods apply.</p>
-
-                <h3>1. Classification: Short-Term vs. Long-Term Capital Gains</h3>
-                <p>The classification of gains on unlisted shares depends strictly on the investor's holding period from the date of credit to the demat account:</p>
-                <ul>
-                    <li><strong>Short-Term Capital Gains (STCG):</strong> Applicable when unlisted shares are held for <strong>24 months or less</strong> prior to the date of transfer. STCG is added to total taxable income and taxed at the investor's applicable slab rate.</li>
-                    <li><strong>Long-Term Capital Gains (LTCG):</strong> Applicable when unlisted shares are held for <strong>more than 24 months</strong>. Under rationalized tax provisions, LTCG on unlisted equities is taxed at <strong>12.5% without indexation benefits</strong> for resident individuals.</li>
-                </ul>
-
-                <div class="blog-callout">
-                    <div class="callout-icon">📋</div>
-                    <div class="callout-text">
-                        <strong>Crucial Compliance Note:</strong> Because unlisted share trades are not subject to STT, the concessional listed rate of Section 112A does not apply until the shares are officially listed and traded on a recognized stock exchange (BSE/NSE).
-                    </div>
-                </div>
-
-                <h3>2. Advance Tax Deadlines and Computation</h3>
-                <p>Capital gains on unlisted share transfers trigger advance tax liabilities. Investors must deposit advance tax in accordance with standard quarterly tranches:</p>
-                <ul>
-                    <li>On or before June 15: 15% of estimated tax</li>
-                    <li>On or before September 15: 45% of estimated tax</li>
-                    <li>On or before December 15: 75% of estimated tax</li>
-                    <li>On or before March 15: 100% of estimated tax</li>
-                </ul>
-
-                <h3>3. Set-Off and Carry Forward Provisions</h3>
-                <p>Long-term capital losses from unlisted shares can be set off only against other long-term capital gains, and can be carried forward for up to 8 assessment years, provided the income tax return (ITR) is filed within statutory due dates.</p>
-
-                <h3>Summary Recommendation</h3>
-                <p>Maintaining meticulous documentation—including contract notes, bank debit statements, DIS counterfoils, and CMR client master reports—is critical for smooth tax assessments. Consult our advisory team to ensure seamless transaction records and tax-efficient portfolio positioning.</p>
-            `
+            "id": "taxation-unlisted-shares-guide",
+            "title": "Taxation on Capital Gains from Unlisted Shares: Rules & Filing Strategies",
+            "category": "Taxation",
+            "image": "assets/resources/blog_taxation.jpg",
+            "date": "Sep 22, 2026",
+            "readTime": "6 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "excerpt": "Understand STCG vs. LTCG tax rates on unlisted equities, holding period criteria, indexation status, advance tax deadlines, and set-off rules for Indian resident and NRI investors.",
+            "content": "\n                <p class=\"lead-paragraph\">Navigating the taxation of unlisted equities in India requires strict adherence to the provisions of the Income Tax Act, 1961. Because unlisted transactions occur off-market outside the purview of the Securities Transaction Tax (STT), specific tax rates and holding periods apply.</p>\n\n                <h3>1. Classification: Short-Term vs. Long-Term Capital Gains</h3>\n                <p>The classification of gains on unlisted shares depends strictly on the investor's holding period from the date of credit to the demat account:</p>\n                <ul>\n                    <li><strong>Short-Term Capital Gains (STCG):</strong> Applicable when unlisted shares are held for <strong>24 months or less</strong> prior to the date of transfer. STCG is added to total taxable income and taxed at the investor's applicable slab rate.</li>\n                    <li><strong>Long-Term Capital Gains (LTCG):</strong> Applicable when unlisted shares are held for <strong>more than 24 months</strong>. Under rationalized tax provisions, LTCG on unlisted equities is taxed at <strong>12.5% without indexation benefits</strong> for resident individuals.</li>\n                </ul>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📋</div>\n                    <div class=\"callout-text\">\n                        <strong>Crucial Compliance Note:</strong> Because unlisted share trades are not subject to STT, the concessional listed rate of Section 112A does not apply until the shares are officially listed and traded on a recognized stock exchange (BSE/NSE).\n                    </div>\n                </div>\n\n                <h3>2. Advance Tax Deadlines and Computation</h3>\n                <p>Capital gains on unlisted share transfers trigger advance tax liabilities. Investors must deposit advance tax in accordance with standard quarterly tranches:</p>\n                <ul>\n                    <li>On or before June 15: 15% of estimated tax</li>\n                    <li>On or before September 15: 45% of estimated tax</li>\n                    <li>On or before December 15: 75% of estimated tax</li>\n                    <li>On or before March 15: 100% of estimated tax</li>\n                </ul>\n\n                <h3>3. Set-Off and Carry Forward Provisions</h3>\n                <p>Long-term capital losses from unlisted shares can be set off only against other long-term capital gains, and can be carried forward for up to 8 assessment years, provided the income tax return (ITR) is filed within statutory due dates.</p>\n\n                <h3>Summary Recommendation</h3>\n                <p>Maintaining meticulous documentation—including contract notes, bank debit statements, DIS counterfoils, and CMR client master reports—is critical for smooth tax assessments. Consult our advisory team to ensure seamless transaction records and tax-efficient portfolio positioning.</p>\n            "
         },
         {
-            id: "dematerialization-physical-shares-iepf",
-            title: "Dematerialization of Physical Shares & IEPF Recovery: Complete Step-by-Step Roadmap",
-            category: "Demat Processes",
-            image: "assets/resources/blog_demat_iepf.jpg",
-            date: "Sep 15, 2026",
-            readTime: "8 min read",
-            author: "Meera Associates Research Desk",
-            featured: false,
-            excerpt: "Millions in investor wealth remain locked in lost physical paper certificates or transferred to the IEPF. Here is the exact legal procedure to claim dividends and restore equity into modern Demat accounts.",
-            content: `
-                <p class="lead-paragraph">Physical share certificates represent a significant portion of historic Indian household wealth. However, under SEBI mandates, physical shares can no longer be transferred in paper format. Furthermore, if dividends remain unclaimed for seven consecutive years, both the unpaid dividends and underlying shares are statutorily transferred to the Investor Education and Protection Fund (IEPF).</p>
-
-                <h3>1. Converting Physical Shares to Electronic Form (Dematerialization)</h3>
-                <p>To convert physical paper certificates into electronic shares held securely in NSDL or CDSL:</p>
-                <ol>
-                    <li><strong>Submit Demat Request Form (DRF):</strong> Obtain and complete the DRF from your Depository Participant (DP), specifying folio number, certificate numbers, and distinctive numbers.</li>
-                    <li><strong>Physical Certificate Submission:</strong> Surrender the original certificates marked 'SURRENDERED FOR DEMATERIALISATION' along with self-attested KYC documents.</li>
-                    <li><strong>RTA Verification:</strong> The Registrar and Share Transfer Agent (RTA) verifies signatures, address, and name consistency before approving credit directly into your Demat account.</li>
-                </ol>
-
-                <div class="blog-callout">
-                    <div class="callout-icon">⚖️</div>
-                    <div class="callout-text">
-                        <strong>Common Challenges Solved:</strong> Signature mismatches, name discrepancies after marriage or legal changes, lost original certificates requiring duplicate bond indemnities, and deceased shareholder succession claims.
-                    </div>
-                </div>
-
-                <h3>2. Recovering Shares from the IEPF Authority (Form IEPF-5)</h3>
-                <p>When shares and accumulated dividends have transferred to IEPF under Section 124(6) of the Companies Act, 2013:</p>
-                <ul>
-                    <li><strong>Filing E-Form IEPF-5:</strong> File the online claim through the Ministry of Corporate Affairs (MCA) portal.</li>
-                    <li><strong>Submission of Verification Dossier:</strong> Submit the physical indemnity bond, advance stamped receipt, and original entitlement documents to the Nodal Officer of the company.</li>
-                    <li><strong>Company Verification Report:</strong> The company's Nodal Officer submits a formal verification report to the IEPF Authority within 30 days.</li>
-                    <li><strong>Direct Demat Credit:</strong> The IEPF Authority sanctions the release and transfers the shares directly to the claimant's verified Demat account, while accrued dividends are credited via NEFT/PFMS.</li>
-                </ul>
-
-                <h3>Professional Facilitation by Meera Associates</h3>
-                <p>With four decades of direct operational expertise and thousands of successful recoveries, Meera Associates provides end-to-end legal assistance, liaising directly with RTAs, corporate secretaries, and the IEPF Authority to reclaim and dematerialize your family's rightful assets.</p>
-            `
+            "id": "dematerialization-physical-shares-iepf",
+            "title": "Dematerialization of Physical Shares & IEPF Recovery: Complete Step-by-Step Roadmap",
+            "category": "Demat Processes",
+            "image": "assets/resources/blog_demat_iepf.jpg",
+            "date": "Sep 15, 2026",
+            "readTime": "8 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "excerpt": "Millions in investor wealth remain locked in lost physical paper certificates or transferred to the IEPF. Here is the exact legal procedure to claim dividends and restore equity into modern Demat accounts.",
+            "content": "\n                <p class=\"lead-paragraph\">Physical share certificates represent a significant portion of historic Indian household wealth. However, under SEBI mandates, physical shares can no longer be transferred in paper format. Furthermore, if dividends remain unclaimed for seven consecutive years, both the unpaid dividends and underlying shares are statutorily transferred to the Investor Education and Protection Fund (IEPF).</p>\n\n                <h3>1. Converting Physical Shares to Electronic Form (Dematerialization)</h3>\n                <p>To convert physical paper certificates into electronic shares held securely in NSDL or CDSL:</p>\n                <ol>\n                    <li><strong>Submit Demat Request Form (DRF):</strong> Obtain and complete the DRF from your Depository Participant (DP), specifying folio number, certificate numbers, and distinctive numbers.</li>\n                    <li><strong>Physical Certificate Submission:</strong> Surrender the original certificates marked 'SURRENDERED FOR DEMATERIALISATION' along with self-attested KYC documents.</li>\n                    <li><strong>RTA Verification:</strong> The Registrar and Share Transfer Agent (RTA) verifies signatures, address, and name consistency before approving credit directly into your Demat account.</li>\n                </ol>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">⚖️</div>\n                    <div class=\"callout-text\">\n                        <strong>Common Challenges Solved:</strong> Signature mismatches, name discrepancies after marriage or legal changes, lost original certificates requiring duplicate bond indemnities, and deceased shareholder succession claims.\n                    </div>\n                </div>\n\n                <h3>2. Recovering Shares from the IEPF Authority (Form IEPF-5)</h3>\n                <p>When shares and accumulated dividends have transferred to IEPF under Section 124(6) of the Companies Act, 2013:</p>\n                <ul>\n                    <li><strong>Filing E-Form IEPF-5:</strong> File the online claim through the Ministry of Corporate Affairs (MCA) portal.</li>\n                    <li><strong>Submission of Verification Dossier:</strong> Submit the physical indemnity bond, advance stamped receipt, and original entitlement documents to the Nodal Officer of the company.</li>\n                    <li><strong>Company Verification Report:</strong> The company's Nodal Officer submits a formal verification report to the IEPF Authority within 30 days.</li>\n                    <li><strong>Direct Demat Credit:</strong> The IEPF Authority sanctions the release and transfers the shares directly to the claimant's verified Demat account, while accrued dividends are credited via NEFT/PFMS.</li>\n                </ul>\n\n                <h3>Professional Facilitation by Meera Associates</h3>\n                <p>With four decades of direct operational expertise and thousands of successful recoveries, Meera Associates provides end-to-end legal assistance, liaising directly with RTAs, corporate secretaries, and the IEPF Authority to reclaim and dematerialize your family's rightful assets.</p>\n            "
         },
         {
-            id: "off-market-share-transfer-process",
-            title: "How Off-Market Transactions Work: DIS Slips, Escrow, and CDSL/NSDL Settlement",
-            category: "Off-Market Transactions",
-            image: "assets/resources/blog_offmarket.jpg",
-            date: "Sep 08, 2026",
-            readTime: "5 min read",
-            author: "Meera Associates Research Desk",
-            featured: false,
-            excerpt: "A transparent breakdown of how pre-IPO shares move between buyer and seller demat accounts via Delivery Instruction Slips (DIS), stamp duty compliance, and institutional escrow mechanisms.",
-            content: `
-                <p class="lead-paragraph">Unlike stock exchange trades which settle automatically via clearing corporations (ICCL/NSCCL), private market equity transactions are executed as bilateral off-market transfers through national depositories CDSL and NSDL. Understanding this settlement flow guarantees total security and peace of mind.</p>
-
-                <h3>1. Key Components of an Off-Market Transfer</h3>
-                <ul>
-                    <li><strong>Client Master Report (CMR):</strong> The official depository document verifying the investor's Demat Account Number (BO ID / Client ID), Depository Participant (DP ID), and linked bank details.</li>
-                    <li><strong>Delivery Instruction Slip (DIS):</strong> The physical or electronic authorization (via CDSL Easiest / NSDL Speed-e) directing the transfer of unlisted shares from the seller's account to the buyer's account.</li>
-                    <li><strong>Reason Code for Transfer:</strong> Specifying off-market transfer reason codes such as 'Sale of Unlisted Securities' with verified consideration values.</li>
-                    <li><strong>Government Stamp Duty:</strong> Statutory payment of 0.015% stamp duty levied on the transaction value as mandated under the Indian Stamp (Collection of Stamp-Duty through Stock Exchanges, Clearing Corporations and Depositories) Rules.</li>
-                </ul>
-
-                <h3>2. The Institutional Settlement Protocol</h3>
-                <p>To eliminate counterparty default risks, professional firms enforce a strict escrow-style settlement process:</p>
-                <ol>
-                    <li><strong>Price & Quantity Lock-in:</strong> Both parties formalize the deal parameters through an institutional confirmation note.</li>
-                    <li><strong>Fund Verification & Escrow Protection:</strong> Funds are routed through secure institutional banking channels to ensure simultaneous performance.</li>
-                    <li><strong>DIS Submission & DP Execution:</strong> The seller's depository participant processes the transfer instruction using the buyer's validated CMR.</li>
-                    <li><strong>Direct Demat Delivery (T+0 / T+1):</strong> The buyer receives instant SMS and email confirmation from CDSL/NSDL confirming credited holdings, visible in their standard broker app (Zerodha, Groww, ICICI Direct, HDFC Securities, etc.).</li>
-                </ol>
-
-                <p>Through Meera Associates, every transaction is backed by four decades of unblemished institutional integrity, ensuring 100% legal compliance and seamless digital depository delivery.</p>
-            `
+            "id": "off-market-share-transfer-process",
+            "title": "How Off-Market Transactions Work: DIS Slips, Escrow, and CDSL/NSDL Settlement",
+            "category": "Off-Market Transactions",
+            "image": "assets/resources/blog_offmarket.jpg",
+            "date": "Sep 08, 2026",
+            "readTime": "5 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "excerpt": "A transparent breakdown of how pre-IPO shares move between buyer and seller demat accounts via Delivery Instruction Slips (DIS), stamp duty compliance, and institutional escrow mechanisms.",
+            "content": "\n                <p class=\"lead-paragraph\">Unlike stock exchange trades which settle automatically via clearing corporations (ICCL/NSCCL), private market equity transactions are executed as bilateral off-market transfers through national depositories CDSL and NSDL. Understanding this settlement flow guarantees total security and peace of mind.</p>\n\n                <h3>1. Key Components of an Off-Market Transfer</h3>\n                <ul>\n                    <li><strong>Client Master Report (CMR):</strong> The official depository document verifying the investor's Demat Account Number (BO ID / Client ID), Depository Participant (DP ID), and linked bank details.</li>\n                    <li><strong>Delivery Instruction Slip (DIS):</strong> The physical or electronic authorization (via CDSL Easiest / NSDL Speed-e) directing the transfer of unlisted shares from the seller's account to the buyer's account.</li>\n                    <li><strong>Reason Code for Transfer:</strong> Specifying off-market transfer reason codes such as 'Off-Market Sale', 'Gift', 'Transfer to Own Accounts', etc., with verified consideration values.</li>\n                    <li><strong>Government Stamp Duty:</strong> Statutory payment of 0.015% per lakh levied on the transaction value as mandated under the Indian Stamp (Collection of Stamp-Duty through Stock Exchanges, Clearing Corporations and Depositories) Rules.</li>\n                </ul>\n\n                <h3>2. The Institutional Settlement Protocol</h3>\n                <p>To eliminate counterparty default risks, professional firms enforce a strict escrow-style settlement process:</p>\n                <ol>\n                    <li><strong>Price & Quantity Lock-in:</strong> Both parties formalize the deal parameters through an institutional confirmation note.</li>\n                    <li><strong>Fund Verification & Escrow Protection:</strong> Funds are routed through secure institutional banking channels to ensure simultaneous performance.</li>\n                    <li><strong>DIS Submission & DP Execution:</strong> The seller's depository participant processes the transfer instruction using the buyer's validated CMR.</li>\n                    <li><strong>Direct Demat Delivery (T+0 / T+1):</strong> The buyer receives instant SMS and email confirmation from CDSL/NSDL confirming credited holdings, visible in their standard broker app (Zerodha, Groww, ICICI Direct, HDFC Securities, etc.).</li>\n                </ol>\n\n                <p>Through Meera Associates, every transaction is backed by four decades of unblemished institutional integrity, ensuring 100% legal compliance and seamless digital depository delivery.</p>\n            "
         },
         {
-            id: "evaluating-private-market-companies",
-            title: "Evaluating Private Market Companies: Key Financial Metrics Before IPO Filings",
-            category: "Company Insights",
-            image: "assets/resources/blog_company_eval.jpg",
-            date: "Aug 29, 2026",
-            readTime: "6 min read",
-            author: "Meera Associates Research Desk",
-            featured: false,
-            excerpt: "What institutional investors look for in unlisted companies: revenue CAGR, EBITDA margins, promoter holding, ESOP dilution, and DRHP draft risk disclosures.",
-            content: `
-                <p class="lead-paragraph">Investing in unlisted companies requires a disciplined private equity mindset. Without daily ticker quotes or speculative intraday noise, successful investors evaluate foundational business moats and audited balance sheet strength.</p>
-
-                <h3>1. The Quantitative Scorecard</h3>
-                <ul>
-                    <li><strong>Operating Cash Flow (CFO) vs. Net Profit:</strong> High reported accounting earnings mean little if the company consistently burns cash from operations due to bloated working capital or delayed receivables.</li>
-                    <li><strong>EBITDA Margin Trajectory:</strong> Look for operating leverage where EBITDA margins expand faster than revenue growth as fixed overheads scale.</li>
-                    <li><strong>Debt-to-Equity & Interest Coverage:</strong> Ensure the unlisted company is not excessively leveraged, particularly in high-interest-rate macroeconomic environments.</li>
-                    <li><strong>Return on Capital Employed (ROCE):</strong> Superior businesses consistently deliver ROCE above 18-20%, demonstrating pricing power and capital allocation prowess.</li>
-                </ul>
-
-                <h3>2. Qualitative Moats and Governance Checks</h3>
-                <p>Beyond the numbers, institutional investors examine corporate governance standards:</p>
-                <ul>
-                    <li><strong>Independent Board Composition:</strong> Presence of respected industry veterans and independent directors on audit and remuneration committees.</li>
-                    <li><strong>Reputation of Statutory Auditors:</strong> Audits conducted by recognized Big Four or premier national chartered accounting firms provide essential verification of reported numbers.</li>
-                    <li><strong>Related Party Transactions (RPT):</strong> Rigorously scrutinize transactions between the corporate entity and promoter-owned private firms.</li>
-                </ul>
-
-                <p>At Meera Associates, our research team performs exhaustive forensic balance sheet screenings before facilitating any unlisted equity to our institutional and private wealth network.</p>
-            `
+            "id": "evaluating-private-market-companies",
+            "title": "Evaluating Private Market Companies: Key Financial Metrics Before IPO Filings",
+            "category": "Company Insights",
+            "image": "assets/resources/blog_company_eval.jpg",
+            "date": "Aug 29, 2026",
+            "readTime": "6 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "excerpt": "What institutional investors look for in unlisted companies: revenue CAGR, EBITDA margins, promoter holding, ESOP dilution, and DRHP draft risk disclosures.",
+            "content": "\n                <p class=\"lead-paragraph\">Investing in unlisted companies requires a disciplined private equity mindset. Without daily ticker quotes or speculative intraday noise, successful investors evaluate foundational business moats and audited balance sheet strength.</p>\n\n                <h3>1. The Quantitative Scorecard</h3>\n                <ul>\n                    <li><strong>Operating Cash Flow (CFO) vs. Net Profit:</strong> High reported accounting earnings mean little if the company consistently burns cash from operations due to bloated working capital or delayed receivables.</li>\n                    <li><strong>EBITDA Margin Trajectory:</strong> Look for operating leverage where EBITDA margins expand faster than revenue growth as fixed overheads scale.</li>\n                    <li><strong>Debt-to-Equity & Interest Coverage:</strong> Ensure the unlisted company is not excessively leveraged, particularly in high-interest-rate macroeconomic environments.</li>\n                    <li><strong>Return on Capital Employed (ROCE):</strong> Superior businesses consistently deliver ROCE above 18-20%, demonstrating pricing power and capital allocation prowess.</li>\n                </ul>\n\n                <h3>2. Qualitative Moats and Governance Checks</h3>\n                <p>Beyond the numbers, institutional investors examine corporate governance standards:</p>\n                <ul>\n                    <li><strong>Independent Board Composition:</strong> Presence of respected industry veterans and independent directors on audit and remuneration committees.</li>\n                    <li><strong>Reputation of Statutory Auditors:</strong> Audits conducted by recognized Big Four or premier national chartered accounting firms provide essential verification of reported numbers.</li>\n                    <li><strong>Related Party Transactions (RPT):</strong> Rigorously scrutinize transactions between the corporate entity and promoter-owned private firms.</li>\n                </ul>\n\n                <p>At Meera Associates, our research team performs exhaustive forensic balance sheet screenings before facilitating any unlisted equity to our institutional and private wealth network.</p>\n            "
         },
         {
-            id: "drhp-to-listing-journey-guide",
-            title: "The DRHP to Listing Journey: What Happens Inside an Indian Mainboard IPO",
-            category: "Private Markets",
-            image: "assets/resources/blog_drhp_listing.jpg",
-            date: "Aug 18, 2026",
-            readTime: "7 min read",
-            author: "Meera Associates Research Desk",
-            featured: false,
-            excerpt: "From Draft Red Herring Prospectus (DRHP) submission with SEBI to in-principle approval, RHP finalization, anchor allotment, and listing day discovery.",
-            content: `
-                <p class="lead-paragraph">The transition from an unlisted enterprise to a publicly traded corporation on the Bombay Stock Exchange (BSE) and National Stock Exchange (NSE) is a meticulous regulatory voyage governed by SEBI's Issue of Capital and Disclosure Requirements (ICDR) regulations.</p>
-
-                <h3>Phase 1: DRHP Drafting and Filing</h3>
-                <p>The company, alongside Merchant Bankers (Book Running Lead Managers), drafts the Draft Red Herring Prospectus (DRHP). This exhaustive document details the company's business model, audited financial statements for the past three fiscal years, capital structure, outstanding litigation, risk factors, and the proposed Objects of the Issue (fresh capital issue vs. Offer for Sale by existing shareholders).</p>
-
-                <h3>Phase 2: Regulatory Review & In-Principle Approvals</h3>
-                <p>SEBI and the stock exchanges review the DRHP, issuing observations and seeking clarificatory addenda. During this stage, the public has a 21-day window to submit comments. Once SEBI issues its final observation letter, the company has 12 months to open the public issue.</p>
-
-                <h3>Phase 3: The Red Herring Prospectus (RHP) & Anchor Book</h3>
-                <p>The RHP incorporates the formal price band and issue dates. One day prior to public opening, the Anchor Investor allocation opens for qualified institutional buyers (QIBs), establishing an initial pricing anchor and boosting retail confidence.</p>
-
-                <h3>Phase 4: Bidding, Basis of Allotment & Listing</h3>
-                <p>Following a 3-day bidding window, the basis of allotment is finalized, refunds/mandates are unblocked via UPI/ASBA, and shares are credited to successful allottees. On listing morning at 10:00 AM, the stock commences regular secondary trading.</p>
-
-                <p>Investors holding pre-IPO shares prior to listing benefit from early price discovery, positioning their portfolios for significant listing day gains and long-term compound growth.</p>
-            `
+            "id": "drhp-to-listing-journey-guide",
+            "title": "The DRHP to Listing Journey: What Happens Inside an Indian Mainboard IPO",
+            "category": "Private Markets",
+            "image": "assets/resources/blog_drhp_listing.jpg",
+            "date": "Aug 18, 2026",
+            "readTime": "7 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "excerpt": "From Draft Red Herring Prospectus (DRHP) submission with SEBI to in-principle approval, RHP finalization, anchor allotment, and listing day discovery.",
+            "content": "\n                <p class=\"lead-paragraph\">The transition from an unlisted enterprise to a publicly traded corporation on the Bombay Stock Exchange (BSE) and National Stock Exchange (NSE) is a meticulous regulatory voyage governed by SEBI's Issue of Capital and Disclosure Requirements (ICDR) regulations.</p>\n\n                <h3>Phase 1: DRHP Drafting and Filing</h3>\n                <p>The company, alongside Merchant Bankers (Book Running Lead Managers), drafts the Draft Red Herring Prospectus (DRHP). This exhaustive document details the company's business model, audited financial statements for the past three fiscal years, capital structure, outstanding litigation, risk factors, and the proposed Objects of the Issue (fresh capital issue vs. Offer for Sale by existing shareholders).</p>\n\n                <h3>Phase 2: Regulatory Review & In-Principle Approvals</h3>\n                <p>SEBI and the stock exchanges review the DRHP, issuing observations and seeking clarificatory addenda. During this stage, the public has a 21-day window to submit comments. Once SEBI issues its final observation letter, the company has 12 months to open the public issue.</p>\n\n                <h3>Phase 3: The Red Herring Prospectus (RHP) & Anchor Book</h3>\n                <p>The RHP incorporates the formal price band and issue dates. One day prior to public opening, the Anchor Investor allocation opens for qualified institutional buyers (QIBs), establishing an initial pricing anchor and boosting retail confidence.</p>\n\n                <h3>Phase 4: Bidding, Basis of Allotment & Listing</h3>\n                <p>Following a 3-day bidding window, the basis of allotment is finalized, refunds/mandates are unblocked via UPI/ASBA, and shares are credited to successful allottees. On listing morning at 10:00 AM, the stock commences regular secondary trading.</p>\n\n                <p>Investors holding pre-IPO shares prior to listing benefit from early price discovery, positioning their portfolios for significant listing day gains and long-term compound growth.</p>\n            "
+        },
+        {
+            "id": "sbi-general-targets-18-000-crore-premium-by-fy27-eyes-20-annual--1",
+            "title": "SBI General targets ₹18,000 crore premium by FY27, eyes 20% annual growth",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-293.jpg",
+            "date": "Dec 14, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Business Standard",
+            "sourceUrl": "https://www.business-standard.com/finance/insurance/sbi-general-targets-18-000-crore-premium-by-fy28-eyes-20-annual-growth-126120901122_1.html",
+            "excerpt": "Business Standard coverage (Dec 14, 2026): SBI General targets ₹18,000 crore premium by FY27, eyes 20% annual growth. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">SBI General targets ₹18,000 crore premium by FY27, eyes 20% annual growth.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Dec 14, 2026):</strong> Published originally by <strong>Business Standard</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.business-standard.com/finance/insurance/sbi-general-targets-18-000-crore-premium-by-fy28-eyes-20-annual-growth-126120901122_1.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Business Standard <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "ananya-birla-led-svatantra-microfin-gets-sebi-nod-for-rs-3-000-c-2",
+            "title": "Ananya Birla-led Svatantra Microfin gets SEBI nod for Rs 3,000-crore IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-292.jpg",
+            "date": "Nov 27, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/banks/ananya-birla-led-svatantra-microfin-gets-sebi-observations-for-rs-3-000-crore-ipo-14090462.html",
+            "excerpt": "Moneycontrol coverage (Nov 27, 2026): Ananya Birla-led Svatantra Microfin gets SEBI nod for Rs 3,000-crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Ananya Birla-led Svatantra Microfin gets SEBI nod for Rs 3,000-crore IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Nov 27, 2026):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/banks/ananya-birla-led-svatantra-microfin-gets-sebi-observations-for-rs-3-000-crore-ipo-14090462.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sterlite-electric-beauty-garage-nobel-hygiene-svatantra-microfin-3",
+            "title": "Sterlite Electric, Beauty Garage, Nobel Hygiene, Svatantra Microfin among 8 companies to receive SEBI nod for IPOs",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-291.jpg",
+            "date": "Nov 27, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/sterlite-electric-beauty-garage-noble-hygiene-svatantra-microfin-among-8-companies-to-receive-sebi-nod-for-ipos-14090454.html",
+            "excerpt": "Moneycontrol coverage (Nov 27, 2026): Sterlite Electric, Beauty Garage, Nobel Hygiene, Svatantra Microfin among 8 companies to receive SEBI nod for IPOs. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Sterlite Electric, Beauty Garage, Nobel Hygiene, Svatantra Microfin among 8 companies to receive SEBI nod for IPOs.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Nov 27, 2026):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/sterlite-electric-beauty-garage-noble-hygiene-svatantra-microfin-among-8-companies-to-receive-sebi-nod-for-ipos-14090454.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "ask-asset-management-company-announces-appointment-of-akhil-chat-6",
+            "title": "ASK Asset Management Company announces appointment of Akhil Chaturvedi as Chief Executive Officer",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-288.jpg",
+            "date": "Nov 19, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/mf/mf-news/ask-asset-management-company-announces-appointment-of-akhil-chaturvedi-as-chief-executive-officer/articleshow/135981872.cms?from=mdr",
+            "excerpt": "Economic Times coverage (Nov 19, 2026): ASK Asset Management Company announces appointment of Akhil Chaturvedi as Chief Executive Officer. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">ASK Asset Management Company announces appointment of Akhil Chaturvedi as Chief Executive Officer.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Nov 19, 2026):</strong> Published originally by <strong>Economic Times</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/mf/mf-news/ask-asset-management-company-announces-appointment-of-akhil-chaturvedi-as-chief-executive-officer/articleshow/135981872.cms?from=mdr\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "gamma-rotors-unveils-jam-resistant-nighthawk-drone-5",
+            "title": "Gamma Rotors Unveils Jam-Resistant Nighthawk Drone",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-289.jpg",
+            "date": "Nov 18, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "TimesTech",
+            "sourceUrl": "https://timestech.in/gamma-rotors-unveils-jam-resistant-nighthawk-drone",
+            "excerpt": "TimesTech coverage (Nov 18, 2026): Gamma Rotors Unveils Jam-Resistant Nighthawk Drone. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Gamma Rotors Unveils Jam-Resistant Nighthawk Drone.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Nov 18, 2026):</strong> Published originally by <strong>TimesTech</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://timestech.in/gamma-rotors-unveils-jam-resistant-nighthawk-drone\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on TimesTech <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "transline-technologies-ipo-revenue-rises-31-6-in-fy26-pat-jumps--4",
+            "title": "Transline Technologies IPO: Revenue Rises 31.6% in FY26, PAT Jumps 45.4%",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-290.jpg",
+            "date": "Nov 17, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "DSIJ",
+            "sourceUrl": "https://insights.dsij.in/dsijarticledetail/transline-technologies-ipo-revenue-rises-316-in-fy26-pat-jumps-454",
+            "excerpt": "DSIJ coverage (Nov 17, 2026): Transline Technologies IPO: Revenue Rises 31.6% in FY26, PAT Jumps 45.4%. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Transline Technologies IPO: Revenue Rises 31.6% in FY26, PAT Jumps 45.4%.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Nov 17, 2026):</strong> Published originally by <strong>DSIJ</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://insights.dsij.in/dsijarticledetail/transline-technologies-ipo-revenue-rises-316-in-fy26-pat-jumps-454\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on DSIJ <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "renewable-energy-platform-inox-clean-energy-files-draft-papers-f-8",
+            "title": "Renewable energy platform Inox Clean Energy files draft papers for Rs 10,000-crore IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-286.jpg",
+            "date": "Sep 30, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/renewable-energy-platform-inox-clean-energy-files-draft-papers-for-rs-10-000-crore-ipo-14041463.html",
+            "excerpt": "Moneycontrol coverage (Sep 30, 2026): Renewable energy platform Inox Clean Energy files draft papers for Rs 10,000-crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Renewable energy platform Inox Clean Energy files draft papers for Rs 10,000-crore IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Sep 30, 2026):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/renewable-energy-platform-inox-clean-energy-files-draft-papers-for-rs-10-000-crore-ipo-14041463.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "stockgro-parent-assetgro-fintech-files-confidential-pre-filed-ip-7",
+            "title": "StockGro parent AssetGro Fintech files confidential pre-filed IPO papers with Sebi.",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-287.jpg",
+            "date": "Sep 29, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://bfsi.economictimes.indiatimes.com/amp/articles/stockgro-parent-assetgro-fintech-files-confidential-pre-filed-ipo-papers-with-sebi/134561016",
+            "excerpt": "Economic Times coverage (Sep 29, 2026): StockGro parent AssetGro Fintech files confidential pre-filed IPO papers with Sebi.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">StockGro parent AssetGro Fintech files confidential pre-filed IPO papers with Sebi..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Sep 29, 2026):</strong> Published originally by <strong>Economic Times</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://bfsi.economictimes.indiatimes.com/amp/articles/stockgro-parent-assetgro-fintech-files-confidential-pre-filed-ipo-papers-with-sebi/134561016\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "zerodha-gets-sebi-nod-for-merchant-banking-bets-on-low-cost-no-h-9",
+            "title": "Zerodha gets SEBI nod for merchant banking; bets on low-cost, no-hard-selling model",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-285.jpg",
+            "date": "Sep 02, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/markets/zerodha-gets-sebi-approval-to-enter-merchant-banking-formal-registration-in-process-sources-14020704.html",
+            "excerpt": "Moneycontrol coverage (Sep 02, 2026): Zerodha gets SEBI nod for merchant banking; bets on low-cost, no-hard-selling model. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Zerodha gets SEBI nod for merchant banking; bets on low-cost, no-hard-selling model.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Sep 02, 2026):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/markets/zerodha-gets-sebi-approval-to-enter-merchant-banking-formal-registration-in-process-sources-14020704.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "oyo-parent-prism-files-public-ipo-papers-for-rs-6-650-crore-fres-10",
+            "title": "Oyo parent Prism files public IPO papers for Rs 6,650-crore fresh issue",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-284.jpg",
+            "date": "Jun 30, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/oyo-parent-prism-files-public-ipo-papers-for-rs-6-650-crore-fresh-issue-13961768.html",
+            "excerpt": "Moneycontrol coverage (Jun 30, 2026): Oyo parent Prism files public IPO papers for Rs 6,650-crore fresh issue. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Oyo parent Prism files public IPO papers for Rs 6,650-crore fresh issue.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jun 30, 2026):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/oyo-parent-prism-files-public-ipo-papers-for-rs-6-650-crore-fresh-issue-13961768.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "india-just-launched-weather-derivatives-on-mumbai-rain-you-can-n-11",
+            "title": "India just launched weather derivatives on Mumbai rain — you can now trade the monsoon",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-283.jpg",
+            "date": "May 20, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Business Upturn",
+            "sourceUrl": "https://www.businessupturn.com/finance/stock-market/india-just-launched-weather-derivatives-on-mumbai-rain-you-can-now-trade-the-monsoon/",
+            "excerpt": "Business Upturn coverage (May 20, 2026): India just launched weather derivatives on Mumbai rain — you can now trade the monsoon. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">India just launched weather derivatives on Mumbai rain — you can now trade the monsoon.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (May 20, 2026):</strong> Published originally by <strong>Business Upturn</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.businessupturn.com/finance/stock-market/india-just-launched-weather-derivatives-on-mumbai-rain-you-can-now-trade-the-monsoon/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Business Upturn <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "zepto-gets-sebi-nod-for-ipo-issue-size-pegged-at-rs-8-000-9-000--12",
+            "title": "Zepto gets Sebi nod for IPO; issue size pegged at Rs 8,000-9,000 crore: sources",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-282.jpg",
+            "date": "May 08, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/tech/startups/zepto-secures-sebi-approval-for-ipo-sources/articleshow/130958356.cms",
+            "excerpt": "Economic Times coverage (May 08, 2026): Zepto gets Sebi nod for IPO; issue size pegged at Rs 8,000-9,000 crore: sources. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Zepto gets Sebi nod for IPO; issue size pegged at Rs 8,000-9,000 crore: sources.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (May 08, 2026):</strong> Published originally by <strong>Economic Times</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/tech/startups/zepto-secures-sebi-approval-for-ipo-sources/articleshow/130958356.cms\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sbi-mutual-fund-ipo-india-s-largest-amc-with-rs-12-7-lakh-crore--13",
+            "title": "SBI Mutual Fund IPO: India’s largest AMC with Rs 12.7 lakh crore AUM plans D’Street foray; Check valuations, key risks",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-281.jpg",
+            "date": "Apr 29, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Financial Express",
+            "sourceUrl": "https://www.financialexpress.com/market/ipo-news-sbi-mutual-fund-ipo-indias-largest-amc-with-rs-12-7-lakh-crore-aum-to-list-check-valuations-key-risks-4220577/",
+            "excerpt": "Financial Express coverage (Apr 29, 2026): SBI Mutual Fund IPO: India’s largest AMC with Rs 12.7 lakh crore AUM plans D’Street foray; Check valuations, key risks. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">SBI Mutual Fund IPO: India’s largest AMC with Rs 12.7 lakh crore AUM plans D’Street foray; Check valuations, key risks.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Apr 29, 2026):</strong> Published originally by <strong>Financial Express</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.financialexpress.com/market/ipo-news-sbi-mutual-fund-ipo-indias-largest-amc-with-rs-12-7-lakh-crore-aum-to-list-check-valuations-key-risks-4220577/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Financial Express <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sterlite-electric-ties-up-with-spanish-company-for-smart-cable-s-14",
+            "title": "Sterlite electric ties up with Spanish company for smart cable systems",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-280.jpg",
+            "date": "Apr 23, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/industry/renewables/sterlite-electric-ties-up-with-spanish-company-for-smart-cable-systems/articleshow/130450122.cms?from=mdr",
+            "excerpt": "Economic Times coverage (Apr 23, 2026): Sterlite electric ties up with Spanish company for smart cable systems. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Sterlite electric ties up with Spanish company for smart cable systems.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Apr 23, 2026):</strong> Published originally by <strong>Economic Times</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/industry/renewables/sterlite-electric-ties-up-with-spanish-company-for-smart-cable-systems/articleshow/130450122.cms?from=mdr\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "inox-clean-energy-in-talks-for-750-million-boviet-solar-deal-to--15",
+            "title": "Inox Clean Energy in talks for $750-million Boviet Solar deal to enter US market: Report",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-279.jpg",
+            "date": "Apr 23, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/inox-clean-energy-in-talks-for-750-million-boviet-solar-deal-to-enter-us-market-report-13897072.html",
+            "excerpt": "Moneycontrol coverage (Apr 23, 2026): Inox Clean Energy in talks for $750-million Boviet Solar deal to enter US market: Report. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Inox Clean Energy in talks for $750-million Boviet Solar deal to enter US market: Report.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Apr 23, 2026):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/inox-clean-energy-in-talks-for-750-million-boviet-solar-deal-to-enter-us-market-report-13897072.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "zepto-gets-in-principle-sebi-nod-for-ipo-testing-investor-appeti-16",
+            "title": "Zepto Gets In-Principle SEBI Nod for IPO, Testing Investor Appetite | Profit Exclusive",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-277.jpg",
+            "date": "Apr 07, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "NDTV Profit",
+            "sourceUrl": "https://www.ndtvprofit.com/markets/exclusive-zepto-receives-sebi-approval-for-1-2-billion-ipo-11321978",
+            "excerpt": "NDTV Profit coverage (Apr 07, 2026): Zepto Gets In-Principle SEBI Nod for IPO, Testing Investor Appetite | Profit Exclusive. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Zepto Gets In-Principle SEBI Nod for IPO, Testing Investor Appetite | Profit Exclusive.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Apr 07, 2026):</strong> Published originally by <strong>NDTV Profit</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.ndtvprofit.com/markets/exclusive-zepto-receives-sebi-approval-for-1-2-billion-ipo-11321978\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on NDTV Profit <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sbi-mutual-fund-ipo-buzz-unlisted-shares-zoom-3x-in-3-yrs-rs-1-2-17",
+            "title": "SBI Mutual Fund IPO buzz: Unlisted shares zoom 3x in 3 yrs; Rs 1.25 lakh cr valuation eyed",
+            "category": "Pre-IPO",
+            "image": "assets/resources/blog/b-278.jpg",
+            "date": "Apr 07, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Business Today",
+            "sourceUrl": "https://www.businesstoday.in/markets/ipo-corner/story/sbi-mutual-fund-ipo-buzz-unlisted-shares-zoom-3x-in-3-yrs-rs-125-lakh-cr-valuation-eyed-524438-2026-04-07",
+            "excerpt": "Business Today coverage (Apr 07, 2026): SBI Mutual Fund IPO buzz: Unlisted shares zoom 3x in 3 yrs; Rs 1.25 lakh cr valuation eyed. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">SBI Mutual Fund IPO buzz: Unlisted shares zoom 3x in 3 yrs; Rs 1.25 lakh cr valuation eyed.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Apr 07, 2026):</strong> Published originally by <strong>Business Today</strong> under <strong>Pre-IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.businesstoday.in/markets/ipo-corner/story/sbi-mutual-fund-ipo-buzz-unlisted-shares-zoom-3x-in-3-yrs-rs-125-lakh-cr-valuation-eyed-524438-2026-04-07\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Business Today <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "consortium-of-birla-blitzer-blackstone-and-times-of-india-emerge-18",
+            "title": "Consortium of Birla, Blitzer, Blackstone and Times of India emerges lead contender to acquire Royal Challengers Bengaluru",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-276.jpg",
+            "date": "Mar 24, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/companies/consortium-of-birla-blitzer-blackstone-and-others-emerges-lead-contender-to-acquire-royal-challengers-bengaluru-13869529.html",
+            "excerpt": "Moneycontrol coverage (Mar 24, 2026): Consortium of Birla, Blitzer, Blackstone and Times of India emerges lead contender to acquire Royal Challengers Bengaluru. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Consortium of Birla, Blitzer, Blackstone and Times of India emerges lead contender to acquire Royal Challengers Bengaluru.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Mar 24, 2026):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/companies/consortium-of-birla-blitzer-blackstone-and-others-emerges-lead-contender-to-acquire-royal-challengers-bengaluru-13869529.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "temasek-and-dr-ranjan-pai-backed-manipal-hospitals-files-for-meg-19",
+            "title": "Temasek- and Dr Ranjan Pai-backed Manipal Hospitals files for mega $1 bn-plus IPO; biggest ever in Indian Healthcare.",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-275.jpg",
+            "date": "Mar 24, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/manipal-health-enterprises-files-draft-papers-for-rs-8-000-crore-ipo-13869060.html",
+            "excerpt": "Moneycontrol coverage (Mar 24, 2026): Temasek- and Dr Ranjan Pai-backed Manipal Hospitals files for mega $1 bn-plus IPO; biggest ever in Indian Healthcare.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Temasek- and Dr Ranjan Pai-backed Manipal Hospitals files for mega $1 bn-plus IPO; biggest ever in Indian Healthcare..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Mar 24, 2026):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/manipal-health-enterprises-files-draft-papers-for-rs-8-000-crore-ipo-13869060.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "upcoming-ipos-sebi-issues-nod-to-incred-holdings-ardee-industrie-20",
+            "title": "Upcoming IPOs: SEBI Issues Nod To InCred Holdings, Ardee Industries For Floating Public Issues.",
+            "category": "Regulatory",
+            "image": "assets/resources/blog/b-274.jpg",
+            "date": "Feb 06, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "NDTV Profit",
+            "sourceUrl": "https://www.ndtvprofit.com/markets/upcoming-ipos-sebi-approves-incred-holdings-ardee-industries-for-floating-public-issues-10959429",
+            "excerpt": "NDTV Profit coverage (Feb 06, 2026): Upcoming IPOs: SEBI Issues Nod To InCred Holdings, Ardee Industries For Floating Public Issues.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Upcoming IPOs: SEBI Issues Nod To InCred Holdings, Ardee Industries For Floating Public Issues..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Feb 06, 2026):</strong> Published originally by <strong>NDTV Profit</strong> under <strong>Regulatory</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.ndtvprofit.com/markets/upcoming-ipos-sebi-approves-incred-holdings-ardee-industries-for-floating-public-issues-10959429\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on NDTV Profit <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "nse-board-approves-ipo-via-ofs-forms-a-committee-to-drive-listin-21",
+            "title": "NSE Board approves IPO via OFS, forms a committee to drive listing process.",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-273.jpg",
+            "date": "Feb 06, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/nse-board-approves-ipo-via-ofs-forms-a-committee-to-drive-listing-process/articleshow/127993789.cms",
+            "excerpt": "Economic Times coverage (Feb 06, 2026): NSE Board approves IPO via OFS, forms a committee to drive listing process.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">NSE Board approves IPO via OFS, forms a committee to drive listing process..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Feb 06, 2026):</strong> Published originally by <strong>Economic Times</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/markets/ipos/fpos/nse-board-approves-ipo-via-ofs-forms-a-committee-to-drive-listing-process/articleshow/127993789.cms\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "nse-set-to-kick-off-ipo-process-after-sebi-nod-board-meeting-on--22",
+            "title": "NSE set to kick off IPO process after SEBI nod, board meeting on Friday to approve financials and form IPO.",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-272.jpg",
+            "date": "Feb 03, 2026",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/markets/nse-set-to-kick-off-ipo-process-after-sebi-nod-board-meeting-on-friday-to-approve-financials-and-form-ipo-panel-13808244.html",
+            "excerpt": "Moneycontrol coverage (Feb 03, 2026): NSE set to kick off IPO process after SEBI nod, board meeting on Friday to approve financials and form IPO.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">NSE set to kick off IPO process after SEBI nod, board meeting on Friday to approve financials and form IPO..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Feb 03, 2026):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/markets/nse-set-to-kick-off-ipo-process-after-sebi-nod-board-meeting-on-friday-to-approve-financials-and-form-ipo-panel-13808244.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "blackstone-backed-bengaluru-developer-bagmane-to-soon-file-drhp--23",
+            "title": "Blackstone-backed Bengaluru developer Bagmane to soon file DRHP for Rs 4,000 cr REIT IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-271.jpg",
+            "date": "Dec 30, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/blackstone-backed-bengaluru-developer-bagmane-to-soon-file-drhp-for-rs-4-000-cr-reit-ipo-13748706.html",
+            "excerpt": "Moneycontrol coverage (Dec 30, 2025): Blackstone-backed Bengaluru developer Bagmane to soon file DRHP for Rs 4,000 cr REIT IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Blackstone-backed Bengaluru developer Bagmane to soon file DRHP for Rs 4,000 cr REIT IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Dec 30, 2025):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/blackstone-backed-bengaluru-developer-bagmane-to-soon-file-drhp-for-rs-4-000-cr-reit-ipo-13748706.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "boat-s-parent-gets-sebi-nod-for-rs-1-500-crore-ipo-24",
+            "title": "boAt's parent gets SEBI nod for Rs 1,500-crore IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-270.jpg",
+            "date": "Oct 29, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/boat-s-parent-gets-sebi-nod-for-rs-1-500-crore-ipo-13639739.html",
+            "excerpt": "Moneycontrol coverage (Oct 29, 2025): boAt's parent gets SEBI nod for Rs 1,500-crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">boAt's parent gets SEBI nod for Rs 1,500-crore IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Oct 29, 2025):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/boat-s-parent-gets-sebi-nod-for-rs-1-500-crore-ipo-13639739.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "bira-91-loses-control-of-the-beer-cafe-after-lenders-kirin-holdi-25",
+            "title": "Bira 91 loses control of The Beer Cafe after lenders, Kirin Holdings seize pledged shares",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-269.jpg",
+            "date": "Oct 29, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/bira-91-loses-control-of-the-beer-cafe-after-lenders-kirin-holdings-seize-pledged-shares-report-13638797.html",
+            "excerpt": "Moneycontrol coverage (Oct 29, 2025): Bira 91 loses control of The Beer Cafe after lenders, Kirin Holdings seize pledged shares. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Bira 91 loses control of The Beer Cafe after lenders, Kirin Holdings seize pledged shares.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Oct 29, 2025):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/bira-91-loses-control-of-the-beer-cafe-after-lenders-kirin-holdings-seize-pledged-shares-report-13638797.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "tata-capital-to-launch-2025-s-biggest-ipo-between-october-6-8-27",
+            "title": "Tata Capital to launch 2025's biggest IPO between October 6-8",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-267.jpg",
+            "date": "Oct 03, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/tata-capital-to-open-ipo-for-retail-investors-on-october-6-13584888.html",
+            "excerpt": "Moneycontrol coverage (Oct 03, 2025): Tata Capital to launch 2025's biggest IPO between October 6-8. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Tata Capital to launch 2025's biggest IPO between October 6-8.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Oct 03, 2025):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/tata-capital-to-open-ipo-for-retail-investors-on-october-6-13584888.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sterlite-electric-files-ipo-paper-with-sebi-aims-to-raise-around-26",
+            "title": "Sterlite Electric files IPO paper with SEBI; aims to raise around ₹1,500 crore",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-268.jpg",
+            "date": "Oct 01, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Upstox",
+            "sourceUrl": "https://upstox.com/news/market-news/ipo/sterlite-electric-files-ipo-paper-with-sebi-aims-to-raise-around-1-500-crore/article-182341/",
+            "excerpt": "Upstox coverage (Oct 01, 2025): Sterlite Electric files IPO paper with SEBI; aims to raise around ₹1,500 crore. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Sterlite Electric files IPO paper with SEBI; aims to raise around ₹1,500 crore.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Oct 01, 2025):</strong> Published originally by <strong>Upstox</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://upstox.com/news/market-news/ipo/sterlite-electric-files-ipo-paper-with-sebi-aims-to-raise-around-1-500-crore/article-182341/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Upstox <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "video-surveillance-and-biometric-solutions-provider-transline-te-28",
+            "title": "Video surveillance and biometric solutions provider Transline Technologies files IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-266.jpg",
+            "date": "Aug 07, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/video-surveillance-and-biometric-solutions-provider-transline-technologies-files-ipo-papers-13417069.html",
+            "excerpt": "Moneycontrol coverage (Aug 07, 2025): Video surveillance and biometric solutions provider Transline Technologies files IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Video surveillance and biometric solutions provider Transline Technologies files IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Aug 07, 2025):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/video-surveillance-and-biometric-solutions-provider-transline-technologies-files-ipo-papers-13417069.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "msei-exchange-to-raise-rs-1000-crore-venture-funds-brokers-aifs--29",
+            "title": "MSEI Exchange to raise Rs 1000 crore; venture funds, brokers, AIFs to invest",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-265.jpg",
+            "date": "Jul 08, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/markets/msei-exchange-to-raise-rs-1000-crore-venture-funds-brokers-aifs-to-invest-13245276.html",
+            "excerpt": "Moneycontrol coverage (Jul 08, 2025): MSEI Exchange to raise Rs 1000 crore; venture funds, brokers, AIFs to invest. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">MSEI Exchange to raise Rs 1000 crore; venture funds, brokers, AIFs to invest.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jul 08, 2025):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/markets/msei-exchange-to-raise-rs-1000-crore-venture-funds-brokers-aifs-to-invest-13245276.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "mcx-to-launch-electricity-futures-contract-one-day-before-nse-on-30",
+            "title": "MCX To Launch Electricity Futures Contract One Day Before NSE On July 10",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-264.jpg",
+            "date": "Jul 08, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "NDTV Profit",
+            "sourceUrl": "https://www.ndtvprofit.com/markets/mcx-to-launch-electricity-futures-contract-one-day-before-nse-on-july-10",
+            "excerpt": "NDTV Profit coverage (Jul 08, 2025): MCX To Launch Electricity Futures Contract One Day Before NSE On July 10. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">MCX To Launch Electricity Futures Contract One Day Before NSE On July 10.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jul 08, 2025):</strong> Published originally by <strong>NDTV Profit</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.ndtvprofit.com/markets/mcx-to-launch-electricity-futures-contract-one-day-before-nse-on-july-10\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on NDTV Profit <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "nse-ipo-this-fiscal-unlisted-share-price-mcap-motilal-oswal-view-31",
+            "title": "NSE IPO this fiscal? Unlisted share price, mcap, Motilal Oswal views & expected timeline",
+            "category": "Pre-IPO",
+            "image": "assets/resources/blog/b-263.jpg",
+            "date": "Jul 07, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Business Today",
+            "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/nse-ipo-this-fiscal-unlisted-share-price-motilal-oswal-views-expected-issue-timeline-483100-2025-07-04",
+            "excerpt": "Business Today coverage (Jul 07, 2025): NSE IPO this fiscal? Unlisted share price, mcap, Motilal Oswal views & expected timeline. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">NSE IPO this fiscal? Unlisted share price, mcap, Motilal Oswal views &amp; expected timeline.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jul 07, 2025):</strong> Published originally by <strong>Business Today</strong> under <strong>Pre-IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.businesstoday.in/markets/stocks/story/nse-ipo-this-fiscal-unlisted-share-price-motilal-oswal-views-expected-issue-timeline-483100-2025-07-04\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Business Today <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "private-power-players-brace-for-high-capex-as-maharashtra-opens--32",
+            "title": "Private power players brace for high capex as Maharashtra opens up distribution",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-262.jpg",
+            "date": "Jun 27, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "CNBC-TV18",
+            "sourceUrl": "https://www.cnbctv18.com/business/companies/torrent-adani-tata-mmr-discom-maharashtra-power-market-19627978.html",
+            "excerpt": "CNBC-TV18 coverage (Jun 27, 2025): Private power players brace for high capex as Maharashtra opens up distribution. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Private power players brace for high capex as Maharashtra opens up distribution.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jun 27, 2025):</strong> Published originally by <strong>CNBC-TV18</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.cnbctv18.com/business/companies/torrent-adani-tata-mmr-discom-maharashtra-power-market-19627978.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on CNBC-TV18 <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "cotton-yarns-maker-shree-ram-twistex-files-draft-papers-for-ipo-33",
+            "title": "Cotton yarns maker Shree Ram Twistex files draft papers for IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-261.jpg",
+            "date": "Jun 27, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/cotton-yarns-maker-shree-ram-twistex-files-draft-papers-for-ipo-13194828.html",
+            "excerpt": "Moneycontrol coverage (Jun 27, 2025): Cotton yarns maker Shree Ram Twistex files draft papers for IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Cotton yarns maker Shree Ram Twistex files draft papers for IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jun 27, 2025):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/cotton-yarns-maker-shree-ram-twistex-files-draft-papers-for-ipo-13194828.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "cordelia-cruises-plans-to-tap-capital-markets-files-draft-papers-35",
+            "title": "Cordelia Cruises plans to tap capital markets, files draft papers for Rs 727-crore IPO.",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-259.jpg",
+            "date": "Jun 15, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/cordelia-cruises-plans-to-tap-capital-markets-files-draft-papers-for-rs-727-crore-ipo-13122644.html",
+            "excerpt": "Moneycontrol coverage (Jun 15, 2025): Cordelia Cruises plans to tap capital markets, files draft papers for Rs 727-crore IPO.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Cordelia Cruises plans to tap capital markets, files draft papers for Rs 727-crore IPO..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jun 15, 2025):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/cordelia-cruises-plans-to-tap-capital-markets-files-draft-papers-for-rs-727-crore-ipo-13122644.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "nbfc-hero-fincorp-gets-rs-260-crore-in-pre-ipo-round-reduces-fre-34",
+            "title": "NBFC Hero FinCorp gets Rs 260 crore in pre-IPO round, reduces fresh issue size",
+            "category": "Pre-IPO",
+            "image": "assets/resources/blog/b-260.jpg",
+            "date": "Jun 14, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/nbfc-hero-fincorp-gets-rs-260-crore-in-pre-ipo-round-reduces-fresh-issue-size-13121533.html#google_vignette",
+            "excerpt": "Moneycontrol coverage (Jun 14, 2025): NBFC Hero FinCorp gets Rs 260 crore in pre-IPO round, reduces fresh issue size. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">NBFC Hero FinCorp gets Rs 260 crore in pre-IPO round, reduces fresh issue size.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jun 14, 2025):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>Pre-IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/nbfc-hero-fincorp-gets-rs-260-crore-in-pre-ipo-round-reduces-fresh-issue-size-13121533.html#google_vignette\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "the-leela-palaces-hotels-and-resorts-to-be-a-debt-free-company-p-37",
+            "title": "The Leela Palaces Hotels and Resorts to be a debt-free company post IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-257.jpg",
+            "date": "May 22, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Business Standard",
+            "sourceUrl": "https://www.business-standard.com/markets/ipo/schloss-bangalore-to-be-debt-free-after-rs-3500-cr-ipo-says-ceo-125052101712_1.html",
+            "excerpt": "Business Standard coverage (May 22, 2025): The Leela Palaces Hotels and Resorts to be a debt-free company post IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">The Leela Palaces Hotels and Resorts to be a debt-free company post IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (May 22, 2025):</strong> Published originally by <strong>Business Standard</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.business-standard.com/markets/ipo/schloss-bangalore-to-be-debt-free-after-rs-3500-cr-ipo-says-ceo-125052101712_1.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Business Standard <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sterlite-electric-bags-2-400-cr-in-q4-orders-fy-25-total-reaches-36",
+            "title": "Sterlite Electric bags ₹2,400 cr in Q4 orders; FY’25 total reaches ₹7,500 cr",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-258.jpg",
+            "date": "May 21, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://energy.economictimes.indiatimes.com/news/power/sterlite-electric-bags-2400-cr-in-q4-orders-fy25-total-reaches-7500-cr/121309863",
+            "excerpt": "Economic Times coverage (May 21, 2025): Sterlite Electric bags ₹2,400 cr in Q4 orders; FY’25 total reaches ₹7,500 cr. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Sterlite Electric bags ₹2,400 cr in Q4 orders; FY’25 total reaches ₹7,500 cr.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (May 21, 2025):</strong> Published originally by <strong>Economic Times</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://energy.economictimes.indiatimes.com/news/power/sterlite-electric-bags-2400-cr-in-q4-orders-fy25-total-reaches-7500-cr/121309863\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "zomato-and-temasek-backed-shiprocket-pre-files-drhp-with-sebi-fo-38",
+            "title": "Zomato and Temasek-backed Shiprocket pre-files DRHP with Sebi for IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-256.jpg",
+            "date": "May 21, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/zomato-and-temasek-backed-shiprocket-pre-files-drhp-with-sebi-for-ipo/articleshow/121313644.cms?from=mdr",
+            "excerpt": "Economic Times coverage (May 21, 2025): Zomato and Temasek-backed Shiprocket pre-files DRHP with Sebi for IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Zomato and Temasek-backed Shiprocket pre-files DRHP with Sebi for IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (May 21, 2025):</strong> Published originally by <strong>Economic Times</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/markets/ipos/fpos/zomato-and-temasek-backed-shiprocket-pre-files-drhp-with-sebi-for-ipo/articleshow/121313644.cms?from=mdr\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "more-retail-plans-rs-2-000-cr-ipo-in-2026-to-aid-expansion-reduc-39",
+            "title": "More Retail plans Rs 2,000-cr IPO in 2026 to aid expansion, reduce debt",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-255.jpg",
+            "date": "May 12, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/more-retail-plans-rs-2000-cr-ipo-in-2026-to-aid-expansion-reduce-debt/articleshow/121110356.cms?from=mdr",
+            "excerpt": "Economic Times coverage (May 12, 2025): More Retail plans Rs 2,000-cr IPO in 2026 to aid expansion, reduce debt. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">More Retail plans Rs 2,000-cr IPO in 2026 to aid expansion, reduce debt.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (May 12, 2025):</strong> Published originally by <strong>Economic Times</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/markets/ipos/fpos/more-retail-plans-rs-2000-cr-ipo-in-2026-to-aid-expansion-reduce-debt/articleshow/121110356.cms?from=mdr\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "nse-receives-in-principle-approval-from-sebi-for-electricity-der-41",
+            "title": "NSE receives in-principle approval from Sebi for electricity derivatives",
+            "category": "Regulatory",
+            "image": "assets/resources/blog/b-253.jpg",
+            "date": "May 07, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Business Standard",
+            "sourceUrl": "https://www.business-standard.com/markets/news/nse-gets-sebi-nod-to-launch-electricity-derivatives-at-nascent-stage-125050701634_1.html",
+            "excerpt": "Business Standard coverage (May 07, 2025): NSE receives in-principle approval from Sebi for electricity derivatives. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">NSE receives in-principle approval from Sebi for electricity derivatives.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (May 07, 2025):</strong> Published originally by <strong>Business Standard</strong> under <strong>Regulatory</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.business-standard.com/markets/news/nse-gets-sebi-nod-to-launch-electricity-derivatives-at-nascent-stage-125050701634_1.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Business Standard <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "mouri-tech-files-rs-1-500-crore-ipo-papers-details-here-42",
+            "title": "Mouri Tech Files Rs 1,500-Crore IPO Papers; Details Here",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-252.jpg",
+            "date": "May 07, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "News18",
+            "sourceUrl": "https://www.news18.com/business/ipo/mouri-tech-files-rs-1500-crore-ipo-papers-details-here-9327253.html",
+            "excerpt": "News18 coverage (May 07, 2025): Mouri Tech Files Rs 1,500-Crore IPO Papers; Details Here. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Mouri Tech Files Rs 1,500-Crore IPO Papers; Details Here.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (May 07, 2025):</strong> Published originally by <strong>News18</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.news18.com/business/ipo/mouri-tech-files-rs-1500-crore-ipo-papers-details-here-9327253.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on News18 <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "mufg-is-back-at-hdb-table-with-12-000-crore-cheque-43",
+            "title": "MUFG is back at HDB table, with ₹12,000 crore cheque",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-251.jpg",
+            "date": "May 07, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/industry/banking/finance/banking/mufg-is-back-at-hdb-table-with-12000-crore-cheque/articleshow/120947275.cms?from=mdr",
+            "excerpt": "Economic Times coverage (May 07, 2025): MUFG is back at HDB table, with ₹12,000 crore cheque. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">MUFG is back at HDB table, with ₹12,000 crore cheque.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (May 07, 2025):</strong> Published originally by <strong>Economic Times</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/industry/banking/finance/banking/mufg-is-back-at-hdb-table-with-12000-crore-cheque/articleshow/120947275.cms?from=mdr\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "brookfield-backed-avaada-plans-rs-4-000-cr-ipo-for-solar-module--44",
+            "title": "Brookfield-backed Avaada plans Rs 4,000-cr IPO for solar module manufacturing arm",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-250.jpg",
+            "date": "May 05, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/brookfield-backed-avaada-planning-rs-4-000-cr-ipo-for-solar-module-manufacturing-arm-13013308.html",
+            "excerpt": "Moneycontrol coverage (May 05, 2025): Brookfield-backed Avaada plans Rs 4,000-cr IPO for solar module manufacturing arm. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Brookfield-backed Avaada plans Rs 4,000-cr IPO for solar module manufacturing arm.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (May 05, 2025):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/brookfield-backed-avaada-planning-rs-4-000-cr-ipo-for-solar-module-manufacturing-arm-13013308.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "kkr-backed-incred-is-said-to-be-in-talks-with-advisers-on-rs-4-0-40",
+            "title": "KKR-backed InCred is said to be in talks with advisers on Rs 4,000 crore IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-254.jpg",
+            "date": "Apr 29, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-is-said-to-be-in-talks-with-advisers-on-rs-4000-crore-ipo/articleshow/120714358.cms?from=mdr",
+            "excerpt": "Economic Times coverage (Apr 29, 2025): KKR-backed InCred is said to be in talks with advisers on Rs 4,000 crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">KKR-backed InCred is said to be in talks with advisers on Rs 4,000 crore IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Apr 29, 2025):</strong> Published originally by <strong>Economic Times</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-is-said-to-be-in-talks-with-advisers-on-rs-4000-crore-ipo/articleshow/120714358.cms?from=mdr\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "philips-eyes-strong-double-digit-growth-as-india-nears-top-five--45",
+            "title": "Philips eyes strong double-digit growth as India nears top-five market spot",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-249.jpg",
+            "date": "Apr 29, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Business Standard",
+            "sourceUrl": "https://www.business-standard.com/companies/news/philips-eyes-strong-double-digit-growth-as-india-nears-top-five-market-spot-125042901292_1.html",
+            "excerpt": "Business Standard coverage (Apr 29, 2025): Philips eyes strong double-digit growth as India nears top-five market spot. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Philips eyes strong double-digit growth as India nears top-five market spot.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Apr 29, 2025):</strong> Published originally by <strong>Business Standard</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.business-standard.com/companies/news/philips-eyes-strong-double-digit-growth-as-india-nears-top-five-market-spot-125042901292_1.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Business Standard <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "airport-lounge-player-travel-food-services-gets-sebi-nod-for-rs--46",
+            "title": "Airport lounge player Travel Food Services gets Sebi nod for Rs 2,000 crore IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-248.jpg",
+            "date": "Apr 29, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/airport-lounge-player-travel-food-services-gets-sebi-nod-for-rs-2000-crore-ipo/articleshow/120731145.cms?from=mdr",
+            "excerpt": "Economic Times coverage (Apr 29, 2025): Airport lounge player Travel Food Services gets Sebi nod for Rs 2,000 crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Airport lounge player Travel Food Services gets Sebi nod for Rs 2,000 crore IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Apr 29, 2025):</strong> Published originally by <strong>Economic Times</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/markets/ipos/fpos/airport-lounge-player-travel-food-services-gets-sebi-nod-for-rs-2000-crore-ipo/articleshow/120731145.cms?from=mdr\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sael-waste-to-energy-firm-plans-ipo-in-2024-47",
+            "title": "SAEL: Waste-to-Energy Firm Plans IPO in 2024",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-247.jpg",
+            "date": "Apr 13, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Rediff",
+            "sourceUrl": "https://money.rediff.com/news/market/sael-waste-to-energy-firm-plans-ipo-in-2024/25086520250413",
+            "excerpt": "Rediff coverage (Apr 13, 2025): SAEL: Waste-to-Energy Firm Plans IPO in 2024. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">SAEL: Waste-to-Energy Firm Plans IPO in 2024.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Apr 13, 2025):</strong> Published originally by <strong>Rediff</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://money.rediff.com/news/market/sael-waste-to-energy-firm-plans-ipo-in-2024/25086520250413\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Rediff <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "tata-capital-files-confidential-drhp-for-mega-rs-15-000-crore-ip-48",
+            "title": "Tata Capital files confidential DRHP for mega Rs 15,000 crore IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-246.jpg",
+            "date": "Apr 05, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-capital-files-confidential-drhp-for-mega-rs-15000-crore-ipo/articleshow/120004691.cms",
+            "excerpt": "Economic Times coverage (Apr 05, 2025): Tata Capital files confidential DRHP for mega Rs 15,000 crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Tata Capital files confidential DRHP for mega Rs 15,000 crore IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Apr 05, 2025):</strong> Published originally by <strong>Economic Times</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/markets/ipos/fpos/tata-capital-files-confidential-drhp-for-mega-rs-15000-crore-ipo/articleshow/120004691.cms\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "kkr-may-get-exit-window-as-logistics-portfolio-firm-revives-ipo--49",
+            "title": "KKR May Get Exit Window as Logistics Portfolio Firm Revives IPO Plan",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-245.jpg",
+            "date": "Apr 03, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "VCCircle",
+            "sourceUrl": "https://www.vccircle.com/kkrmay-get-an-exit-window-as-logistics-portfolio-firm-revives-ipo-plan",
+            "excerpt": "VCCircle coverage (Apr 03, 2025): KKR May Get Exit Window as Logistics Portfolio Firm Revives IPO Plan. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">KKR May Get Exit Window as Logistics Portfolio Firm Revives IPO Plan.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Apr 03, 2025):</strong> Published originally by <strong>VCCircle</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.vccircle.com/kkrmay-get-an-exit-window-as-logistics-portfolio-firm-revives-ipo-plan\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on VCCircle <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "how-hdfc-real-s-estate-pe-unit-valued-mumbai-developer-runwal-in-50",
+            "title": "How HDFC Real's Estate PE Unit Valued Mumbai Developer runwal in Pre-Ipo Deal.",
+            "category": "Pre-IPO",
+            "image": "assets/resources/blog/b-244.jpg",
+            "date": "Apr 02, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "VCCircle",
+            "sourceUrl": "https://www.vccircle.com/howhdfc-s-real-estate-pe-unit-valued-mumbai-developer-runwal-in-pre-ipo-deal",
+            "excerpt": "VCCircle coverage (Apr 02, 2025): How HDFC Real's Estate PE Unit Valued Mumbai Developer runwal in Pre-Ipo Deal.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">How HDFC Real's Estate PE Unit Valued Mumbai Developer runwal in Pre-Ipo Deal..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Apr 02, 2025):</strong> Published originally by <strong>VCCircle</strong> under <strong>Pre-IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.vccircle.com/howhdfc-s-real-estate-pe-unit-valued-mumbai-developer-runwal-in-pre-ipo-deal\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on VCCircle <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sterlite-power-bags-transmission-project-to-evacuate-4-5-gw-rene-51",
+            "title": "Sterlite Power bags transmission project to evacuate 4.5 GW renewable energy",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-243.jpg",
+            "date": "Apr 01, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Mercom India",
+            "sourceUrl": "https://www.mercomindia.com/sterlite-power-bags-transmission-project-to-evacuate-4-5-gw-renewable-energy",
+            "excerpt": "Mercom India coverage (Apr 01, 2025): Sterlite Power bags transmission project to evacuate 4.5 GW renewable energy. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Sterlite Power bags transmission project to evacuate 4.5 GW renewable energy.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Apr 01, 2025):</strong> Published originally by <strong>Mercom India</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.mercomindia.com/sterlite-power-bags-transmission-project-to-evacuate-4-5-gw-renewable-energy\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Mercom India <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "studds-ipo-helmet-maker-retries-market-debut-after-seven-years-52",
+            "title": "Studds IPO: Helmet maker retries market debut after seven years",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-242.jpg",
+            "date": "Mar 27, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "NDTV Profit",
+            "sourceUrl": "https://www.ndtvprofit.com/markets/studds-ipo-helmet-maker-retries-market-debut-after-seven-years",
+            "excerpt": "NDTV Profit coverage (Mar 27, 2025): Studds IPO: Helmet maker retries market debut after seven years. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Studds IPO: Helmet maker retries market debut after seven years.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Mar 27, 2025):</strong> Published originally by <strong>NDTV Profit</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.ndtvprofit.com/markets/studds-ipo-helmet-maker-retries-market-debut-after-seven-years\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on NDTV Profit <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "excelsoft-esds-software-to-file-drhp-this-week-to-raise-upto-rs--53",
+            "title": "Excelsoft ESDS Software to file DRHP this week to raise upto Rs 700 crore through IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-241.jpg",
+            "date": "Mar 23, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/esds-software-to-file-drhp-this-week-to-raise-upto-rs-700-crore-through-ipo/articleshow/119381085.cms",
+            "excerpt": "Economic Times coverage (Mar 23, 2025): Excelsoft ESDS Software to file DRHP this week to raise upto Rs 700 crore through IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Excelsoft ESDS Software to file DRHP this week to raise upto Rs 700 crore through IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Mar 23, 2025):</strong> Published originally by <strong>Economic Times</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/markets/ipos/fpos/esds-software-to-file-drhp-this-week-to-raise-upto-rs-700-crore-through-ipo/articleshow/119381085.cms\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "excelsoft-technologies-plans-to-raise-rs-700-crore-via-ipo-files-54",
+            "title": "Excelsoft Technologies plans to raise Rs 700 crore via IPO, files draft papers with SEBI",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-240.jpg",
+            "date": "Mar 01, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/excelsoft-technologies-plans-to-raise-rs-700-crore-via-ipo-files-draft-papers-with-sebi-12953889.html/amp",
+            "excerpt": "Moneycontrol coverage (Mar 01, 2025): Excelsoft Technologies plans to raise Rs 700 crore via IPO, files draft papers with SEBI. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Excelsoft Technologies plans to raise Rs 700 crore via IPO, files draft papers with SEBI.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Mar 01, 2025):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/excelsoft-technologies-plans-to-raise-rs-700-crore-via-ipo-files-draft-papers-with-sebi-12953889.html/amp\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sterlite-power-unveils-2-new-corporate-brands-resonia-and-sterli-55",
+            "title": "Sterlite Power unveils 2 new corporate brands Resonia and Sterlite",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-239.jpg",
+            "date": "Feb 24, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Times of India",
+            "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/sterlite-power-unveils-2-new-corporate-brands-resonia-and-sterlite/amp_articleshow/118530572.cms",
+            "excerpt": "Times of India coverage (Feb 24, 2025): Sterlite Power unveils 2 new corporate brands Resonia and Sterlite. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Sterlite Power unveils 2 new corporate brands Resonia and Sterlite.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Feb 24, 2025):</strong> Published originally by <strong>Times of India</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://timesofindia.indiatimes.com/business/india-business/sterlite-power-unveils-2-new-corporate-brands-resonia-and-sterlite/amp_articleshow/118530572.cms\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Times of India <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "nsdl-aims-to-launch-rs-3-000-cr-ipo-by-next-month-official-56",
+            "title": "NSDL aims to launch Rs 3,000-cr IPO by next month: Official",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-238.jpg",
+            "date": "Feb 20, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/nsdl-aims-to-launch-rs-3-000-cr-ipo-by-next-month-official-12946735.html",
+            "excerpt": "Moneycontrol coverage (Feb 20, 2025): NSDL aims to launch Rs 3,000-cr IPO by next month: Official. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">NSDL aims to launch Rs 3,000-cr IPO by next month: Official.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Feb 20, 2025):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/nsdl-aims-to-launch-rs-3-000-cr-ipo-by-next-month-official-12946735.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "a-name-change-takes-the-fizz-out-of-bira-s-earnings-57",
+            "title": "A name change takes the fizz out of Bira's earnings",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-237.jpg",
+            "date": "Feb 17, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/industry/cons-products/liquor/a-name-change-takes-the-fizz-out-of-biras-earnings/articleshow/118308497.cms?from=mdr",
+            "excerpt": "Economic Times coverage (Feb 17, 2025): A name change takes the fizz out of Bira's earnings. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">A name change takes the fizz out of Bira's earnings.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Feb 17, 2025):</strong> Published originally by <strong>Economic Times</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/industry/cons-products/liquor/a-name-change-takes-the-fizz-out-of-biras-earnings/articleshow/118308497.cms?from=mdr\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "ncdex-diversifies-beyond-agri-enters-equity-derivatives-with-rs--58",
+            "title": "NCDEX diversifies beyond agri, enters equity & derivatives with Rs 400-600 crore investment",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-236.jpg",
+            "date": "Feb 13, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/markets/ncdex-diversifies-beyond-agri-enters-equity-derivatives-with-rs-400-600-crore-investment-12939093.html",
+            "excerpt": "Moneycontrol coverage (Feb 13, 2025): NCDEX diversifies beyond agri, enters equity & derivatives with Rs 400-600 crore investment. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">NCDEX diversifies beyond agri, enters equity &amp; derivatives with Rs 400-600 crore investment.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Feb 13, 2025):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/markets/ncdex-diversifies-beyond-agri-enters-equity-derivatives-with-rs-400-600-crore-investment-12939093.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sterlite-power-wins-rs-2-250-crore-orders-in-q3fy25-59",
+            "title": "Sterlite Power wins Rs.2,250 crore orders in Q3FY25",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-235.jpg",
+            "date": "Feb 11, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "TND India",
+            "sourceUrl": "https://www.tndindia.com/sterlite-power-wins-rs-2250-crore-orders-in-q3fy25/amp/",
+            "excerpt": "TND India coverage (Feb 11, 2025): Sterlite Power wins Rs.2,250 crore orders in Q3FY25. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Sterlite Power wins Rs.2,250 crore orders in Q3FY25.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Feb 11, 2025):</strong> Published originally by <strong>TND India</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.tndindia.com/sterlite-power-wins-rs-2250-crore-orders-in-q3fy25/amp/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on TND India <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "hero-future-gears-up-for-rs-3-500-crore-ipo-60",
+            "title": "Hero Future Gears up for Rs 3,500 crore IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-234.jpg",
+            "date": "Jan 29, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/hero-future-gears-up-for-rs-3500-crore-ipo/articleshow/117660710.cms?from=mdr",
+            "excerpt": "Economic Times coverage (Jan 29, 2025): Hero Future Gears up for Rs 3,500 crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Hero Future Gears up for Rs 3,500 crore IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jan 29, 2025):</strong> Published originally by <strong>Economic Times</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/markets/ipos/fpos/hero-future-gears-up-for-rs-3500-crore-ipo/articleshow/117660710.cms?from=mdr\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sebi-approves-ipo-papers-of-hexaware-pmea-solar-scoda-tubes-ajax-61",
+            "title": "SEBI approves IPO papers of Hexaware, PMEA Solar, Scoda Tubes, Ajax Engg, All Time Plastics, Vikran Engineering.",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-233.jpg",
+            "date": "Jan 20, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/sebi-approves-ipo-papers-of-hexaware-pmea-solar-scoda-tubes-ajax-engg-all-time-plastics-vikran-engineering-12914950.html/amp",
+            "excerpt": "Moneycontrol coverage (Jan 20, 2025): SEBI approves IPO papers of Hexaware, PMEA Solar, Scoda Tubes, Ajax Engg, All Time Plastics, Vikran Engineering.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">SEBI approves IPO papers of Hexaware, PMEA Solar, Scoda Tubes, Ajax Engg, All Time Plastics, Vikran Engineering..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jan 20, 2025):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/sebi-approves-ipo-papers-of-hexaware-pmea-solar-scoda-tubes-ajax-engg-all-time-plastics-vikran-engineering-12914950.html/amp\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "frick-india-mayekawa-forge-strategic-partnership-to-drive-energy-62",
+            "title": "Frick India & Mayekawa Forge Strategic Partnership to Drive Energy-Efficient Industrial Reg. Solution India",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-232.jpg",
+            "date": "Jan 16, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "LiveMint",
+            "sourceUrl": "https://www.livemint.com/brand-stories/frick-india-mayekawa-forge-strategic-partnership-to-drive-energy-efficient-industrial-refrigeration-solution-in-in-11737017800959.html",
+            "excerpt": "LiveMint coverage (Jan 16, 2025): Frick India & Mayekawa Forge Strategic Partnership to Drive Energy-Efficient Industrial Reg. Solution India. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Frick India &amp; Mayekawa Forge Strategic Partnership to Drive Energy-Efficient Industrial Reg. Solution India.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jan 16, 2025):</strong> Published originally by <strong>LiveMint</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.livemint.com/brand-stories/frick-india-mayekawa-forge-strategic-partnership-to-drive-energy-efficient-industrial-refrigeration-solution-in-in-11737017800959.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on LiveMint <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "zepto-receives-nclt-approval-to-reverse-flip-to-india-ahead-of-i-63",
+            "title": "Zepto receives NCLT approval to reverse flip to India ahead of IPO this year.",
+            "category": "Regulatory",
+            "image": "assets/resources/blog/b-231.jpg",
+            "date": "Jan 13, 2025",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/startup/zepto-receives-nclt-approval-to-reverse-flip-to-india-ahead-of-ipo-this-year-12908651.html",
+            "excerpt": "Moneycontrol coverage (Jan 13, 2025): Zepto receives NCLT approval to reverse flip to India ahead of IPO this year.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Zepto receives NCLT approval to reverse flip to India ahead of IPO this year..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jan 13, 2025):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>Regulatory</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/startup/zepto-receives-nclt-approval-to-reverse-flip-to-india-ahead-of-ipo-this-year-12908651.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "credila-financial-services-files-pre-filed-drhp-with-sebi-to-rai-64",
+            "title": "Credila Financial Services files pre-filed DRHP with SEBI to raise funds via IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-230.jpg",
+            "date": "Dec 28, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/credila-financial-services-files-pre-filed-drhp-with-sebi-to-raise-funds-via-ipo-12899352.html/amp",
+            "excerpt": "Moneycontrol coverage (Dec 28, 2024): Credila Financial Services files pre-filed DRHP with SEBI to raise funds via IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Credila Financial Services files pre-filed DRHP with SEBI to raise funds via IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Dec 28, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/credila-financial-services-files-pre-filed-drhp-with-sebi-to-raise-funds-via-ipo-12899352.html/amp\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "bollywood-ashish-kacholia-backed-lotus-developers-files-draft-pa-65",
+            "title": "Bollywood Ashish Kacholia-backed Lotus Developers files draft papers to raise Rs 792cr.",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-229.jpg",
+            "date": "Dec 25, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/bollywood-stars-and-ashish-kacholia-backed-lotus-developers-files-draft-papers-to-raise-rs-792-crore-via-ipo-12897589.html",
+            "excerpt": "Moneycontrol coverage (Dec 25, 2024): Bollywood Ashish Kacholia-backed Lotus Developers files draft papers to raise Rs 792cr.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Bollywood Ashish Kacholia-backed Lotus Developers files draft papers to raise Rs 792cr..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Dec 25, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/bollywood-stars-and-ashish-kacholia-backed-lotus-developers-files-draft-papers-to-raise-rs-792-crore-via-ipo-12897589.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "staragri-files-papers-to-raise-450-cr-via-ipo-66",
+            "title": "StarAgri files papers to raise ₹450 cr via IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-228.jpg",
+            "date": "Dec 13, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "The Hindu BusinessLine",
+            "sourceUrl": "https://www.thehindubusinessline.com/markets/staragri-files-papers-to-raise-450-cr-via-ipo/article68981643.ece",
+            "excerpt": "The Hindu BusinessLine coverage (Dec 13, 2024): StarAgri files papers to raise ₹450 cr via IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">StarAgri files papers to raise ₹450 cr via IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Dec 13, 2024):</strong> Published originally by <strong>The Hindu BusinessLine</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.thehindubusinessline.com/markets/staragri-files-papers-to-raise-450-cr-via-ipo/article68981643.ece\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on The Hindu BusinessLine <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sterlite-power-raises-rs-725-crore-to-fuel-gps-business-expansio-67",
+            "title": "Sterlite Power raises Rs 725 crore to fuel GPS business expansion",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-227.jpg",
+            "date": "Dec 12, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Business Standard",
+            "sourceUrl": "https://www.business-standard.com/companies/news/sterlite-power-raises-rs-725-crore-from-gef-capital-enam-holdings-124121201048_1.html",
+            "excerpt": "Business Standard coverage (Dec 12, 2024): Sterlite Power raises Rs 725 crore to fuel GPS business expansion. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Sterlite Power raises Rs 725 crore to fuel GPS business expansion.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Dec 12, 2024):</strong> Published originally by <strong>Business Standard</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.business-standard.com/companies/news/sterlite-power-raises-rs-725-crore-from-gef-capital-enam-holdings-124121201048_1.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Business Standard <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "jewellery-retailer-bluestone-s-board-clears-ipo-proposal-68",
+            "title": "Jewellery retailer Bluestone’s board clears IPO proposal",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-226.jpg",
+            "date": "Dec 06, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/tech/funding/jewellery-retailer-bluestone-plans-to-raise-rs-1000-crore-in-fresh-capital/articleshow/116015877.cms",
+            "excerpt": "Economic Times coverage (Dec 06, 2024): Jewellery retailer Bluestone’s board clears IPO proposal. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Jewellery retailer Bluestone’s board clears IPO proposal.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Dec 06, 2024):</strong> Published originally by <strong>Economic Times</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/tech/funding/jewellery-retailer-bluestone-plans-to-raise-rs-1000-crore-in-fresh-capital/articleshow/116015877.cms\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "tata-projects-may-list-in-18-months-to-get-fit-on-cash-front-by--69",
+            "title": "Tata Projects may list in 18 months, to get fit on cash front by then: CEO",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-225.jpg",
+            "date": "Dec 05, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-projects-plans-ipo-in-18-months-to-get-fit-on-cash-front-by-then-ceo/articleshow/115988611.cms?from=mdr",
+            "excerpt": "Economic Times coverage (Dec 05, 2024): Tata Projects may list in 18 months, to get fit on cash front by then: CEO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Tata Projects may list in 18 months, to get fit on cash front by then: CEO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Dec 05, 2024):</strong> Published originally by <strong>Economic Times</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/markets/ipos/fpos/tata-projects-plans-ipo-in-18-months-to-get-fit-on-cash-front-by-then-ceo/articleshow/115988611.cms?from=mdr\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "at-12-bn-brand-value-ipl-is-star-among-sports-leagues-70",
+            "title": "At $12 bn brand value, IPL is star among sports leagues",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-224.jpg",
+            "date": "Dec 04, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/news/sports/at-12-bn-brand-value-ipl-is-star-among-sports-leagues/articleshow/115946822.cms?from=mdr",
+            "excerpt": "Economic Times coverage (Dec 04, 2024): At $12 bn brand value, IPL is star among sports leagues. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">At $12 bn brand value, IPL is star among sports leagues.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Dec 04, 2024):</strong> Published originally by <strong>Economic Times</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/news/sports/at-12-bn-brand-value-ipl-is-star-among-sports-leagues/articleshow/115946822.cms?from=mdr\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "swiggy-revenue-jumps-40-to-rs-6-300-crore-in-h1fy25-says-prosus-71",
+            "title": "Swiggy revenue jumps 40% to Rs 6,300 crore in H1FY25, says Prosus",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-223.jpg",
+            "date": "Dec 02, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/startup/swiggy-revenue-jumps-40-to-rs-6300-crore-in-h1fy25-says-prosus-12881156.html",
+            "excerpt": "Moneycontrol coverage (Dec 02, 2024): Swiggy revenue jumps 40% to Rs 6,300 crore in H1FY25, says Prosus. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Swiggy revenue jumps 40% to Rs 6,300 crore in H1FY25, says Prosus.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Dec 02, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/startup/swiggy-revenue-jumps-40-to-rs-6300-crore-in-h1fy25-says-prosus-12881156.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "pag-to-acquire-manjushree-technopack-for-8-400-crore-74",
+            "title": "PAG to acquire Manjushree Technopack for ₹8,400 crore",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-220.jpg",
+            "date": "Nov 22, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "The Hindu BusinessLine",
+            "sourceUrl": "https://www.thehindubusinessline.com/companies/pag-to-acquire-manjushree-technopack-for-8400-crore/article68897938.ece",
+            "excerpt": "The Hindu BusinessLine coverage (Nov 22, 2024): PAG to acquire Manjushree Technopack for ₹8,400 crore. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">PAG to acquire Manjushree Technopack for ₹8,400 crore.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Nov 22, 2024):</strong> Published originally by <strong>The Hindu BusinessLine</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.thehindubusinessline.com/companies/pag-to-acquire-manjushree-technopack-for-8400-crore/article68897938.ece\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on The Hindu BusinessLine <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "infravision-sterlite-power-boost-india-s-transmission-infrastruc-73",
+            "title": "Infravision, Sterlite Power Boost India's Transmission Infrastructure",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-221.jpg",
+            "date": "Nov 15, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "SMEStreet",
+            "sourceUrl": "https://smestreet.in/sectors/infravision-sterlite-power-boost-indias-transmission-infrastructure-7582382s",
+            "excerpt": "SMEStreet coverage (Nov 15, 2024): Infravision, Sterlite Power Boost India's Transmission Infrastructure. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Infravision, Sterlite Power Boost India's Transmission Infrastructure.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Nov 15, 2024):</strong> Published originally by <strong>SMEStreet</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://smestreet.in/sectors/infravision-sterlite-power-boost-indias-transmission-infrastructure-7582382s\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on SMEStreet <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "exclusive-ola-moves-closer-to-ipo-sets-egm-for-nov-14-72",
+            "title": "Exclusive: Ola moves closer to IPO, sets EGM for Nov 14",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-222.jpg",
+            "date": "Nov 10, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Entrackr",
+            "sourceUrl": "https://entrackr.com/exclusive/exclusive-ola-moves-closer-to-ipo-sets-egm-for-nov-14-7569252",
+            "excerpt": "Entrackr coverage (Nov 10, 2024): Exclusive: Ola moves closer to IPO, sets EGM for Nov 14. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Exclusive: Ola moves closer to IPO, sets EGM for Nov 14.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Nov 10, 2024):</strong> Published originally by <strong>Entrackr</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://entrackr.com/exclusive/exclusive-ola-moves-closer-to-ipo-sets-egm-for-nov-14-7569252\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Entrackr <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "swiggy-sets-ipo-price-band-between-rs-371-390-per-share-75",
+            "title": "Swiggy sets IPO price band between Rs 371-390 per share",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-219.jpg",
+            "date": "Oct 29, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/tech/startups/swiggy-sets-ipo-price-band-between-rs-371-390-per-share/articleshow/114693097.cms",
+            "excerpt": "Economic Times coverage (Oct 29, 2024): Swiggy sets IPO price band between Rs 371-390 per share. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Swiggy sets IPO price band between Rs 371-390 per share.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Oct 29, 2024):</strong> Published originally by <strong>Economic Times</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/tech/startups/swiggy-sets-ipo-price-band-between-rs-371-390-per-share/articleshow/114693097.cms\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "swiggy-cuts-ipo-valuation-to-12-5-bn-13-5-bn-due-to-market-volat-76",
+            "title": "Swiggy cuts IPO valuation to $12.5 bn-$13.5 bn due to market volatility: Report",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-218.jpg",
+            "date": "Oct 24, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/startup/swiggy-cuts-valuation-target-for-ipo-to-12-5-billion-13-5-billion-due-to-market-volatility-report-12850238.html",
+            "excerpt": "Moneycontrol coverage (Oct 24, 2024): Swiggy cuts IPO valuation to $12.5 bn-$13.5 bn due to market volatility: Report. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Swiggy cuts IPO valuation to $12.5 bn-$13.5 bn due to market volatility: Report.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Oct 24, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/startup/swiggy-cuts-valuation-target-for-ipo-to-12-5-billion-13-5-billion-due-to-market-volatility-report-12850238.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "hyundai-swiggy-ntpc-green-energy-among-cos-looking-to-raise-sixt-77",
+            "title": "Hyundai, Swiggy, NTPC Green Energy among cos looking to raise Sixty cr in Oct-Nov.",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-217.jpg",
+            "date": "Sep 29, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/ipo-rush-hyundai-swiggy-ntpc-green-energy-among-cos-looking-to-raise-rs-60000-cr-in-oct-nov-12831809.html",
+            "excerpt": "Moneycontrol coverage (Sep 29, 2024): Hyundai, Swiggy, NTPC Green Energy among cos looking to raise Sixty cr in Oct-Nov.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Hyundai, Swiggy, NTPC Green Energy among cos looking to raise Sixty cr in Oct-Nov..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Sep 29, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/ipo-rush-hyundai-swiggy-ntpc-green-energy-among-cos-looking-to-raise-rs-60000-cr-in-oct-nov-12831809.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "property-share-files-for-353-cr-ipo-for-india-s-first-sm-reit-sc-78",
+            "title": "Property Share files for ₹353-cr IPO for India's first SM REIT scheme",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-216.jpg",
+            "date": "Sep 28, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Hindustan Times",
+            "sourceUrl": "https://www.hindustantimes.com/real-estate/property-share-files-for-rs-353-cr-ipo-for-indias-first-sm-reit-scheme-101727539322511.html",
+            "excerpt": "Hindustan Times coverage (Sep 28, 2024): Property Share files for ₹353-cr IPO for India's first SM REIT scheme. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Property Share files for ₹353-cr IPO for India's first SM REIT scheme.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Sep 28, 2024):</strong> Published originally by <strong>Hindustan Times</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.hindustantimes.com/real-estate/property-share-files-for-rs-353-cr-ipo-for-indias-first-sm-reit-scheme-101727539322511.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Hindustan Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sterlite-power-gets-green-light-for-demerger-to-split-into-two-e-79",
+            "title": "Sterlite Power gets green light for demerger, to split into two entities",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-215.jpg",
+            "date": "Sep 24, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://energy.economictimes.indiatimes.com/news/power/sterlite-power-gets-green-light-for-demerger-to-split-into-two-entities/110363827",
+            "excerpt": "Economic Times coverage (Sep 24, 2024): Sterlite Power gets green light for demerger, to split into two entities. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Sterlite Power gets green light for demerger, to split into two entities.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Sep 24, 2024):</strong> Published originally by <strong>Economic Times</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://energy.economictimes.indiatimes.com/news/power/sterlite-power-gets-green-light-for-demerger-to-split-into-two-entities/110363827\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "india-s-power-sector-has-potential-of-rs-40-trillion-investment--80",
+            "title": "India's power sector has potential of Rs 40 trillion investment next decade: Motilal Oswal",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-214.jpg",
+            "date": "Sep 24, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "ANI News",
+            "sourceUrl": "https://www.aninews.in/news/business/indias-power-sector-has-potential-of-rs-40-trillion-investment-over-next-decade-motilal-oswal20240924131449/#:~:text=Like%20China%2C%20Motilal%20Oswal%20believes,in%20the%20past%20two%20decades",
+            "excerpt": "ANI News coverage (Sep 24, 2024): India's power sector has potential of Rs 40 trillion investment next decade: Motilal Oswal. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">India's power sector has potential of Rs 40 trillion investment next decade: Motilal Oswal.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Sep 24, 2024):</strong> Published originally by <strong>ANI News</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.aninews.in/news/business/indias-power-sector-has-potential-of-rs-40-trillion-investment-over-next-decade-motilal-oswal20240924131449/#:~:text=Like%20China%2C%20Motilal%20Oswal%20believes,in%20the%20past%20two%20decades\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on ANI News <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "ntpc-green-energy-to-launch-10-000-crore-ipo-early-nov-plans-roa-81",
+            "title": "NTPC Green Energy to launch 10,000-crore IPO early Nov.plans roadshows in India & abroad",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-213.jpg",
+            "date": "Sep 23, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/ntpc-green-energy-to-launch-rs-10000-crore-ipo-in-early-november-plans-roadshows-in-india-and-abroad-12827901.html",
+            "excerpt": "Moneycontrol coverage (Sep 23, 2024): NTPC Green Energy to launch 10,000-crore IPO early Nov.plans roadshows in India & abroad. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">NTPC Green Energy to launch 10,000-crore IPO early Nov.plans roadshows in India &amp; abroad.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Sep 23, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/ntpc-green-energy-to-launch-rs-10000-crore-ipo-in-early-november-plans-roadshows-in-india-and-abroad-12827901.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "leela-palaces-to-file-for-rs-5-000-cr-ipo-soon-biggest-ever-in-h-82",
+            "title": "Leela Palaces to file for Rs 5,000-cr IPO soon; biggest ever in hotel segment",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-212.jpg",
+            "date": "Sep 20, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/brookfield-backed-the-leela-palaces-to-file-for-rs-5000-cr-ipo-soon-biggest-ever-in-hotel-segment-12826524.html",
+            "excerpt": "Moneycontrol coverage (Sep 20, 2024): Leela Palaces to file for Rs 5,000-cr IPO soon; biggest ever in hotel segment. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Leela Palaces to file for Rs 5,000-cr IPO soon; biggest ever in hotel segment.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Sep 20, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/brookfield-backed-the-leela-palaces-to-file-for-rs-5000-cr-ipo-soon-biggest-ever-in-hotel-segment-12826524.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "oyo-projects-three-fold-rise-in-fy25-pat-at-rs-700-cr-83",
+            "title": "OYO projects three-fold rise in FY25 PAT at Rs 700 cr.",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-211.jpg",
+            "date": "Aug 28, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Zee Business",
+            "sourceUrl": "https://www.zeebiz.com/companies/news-oyo-projects-three-fold-rise-in-fy25-pat-at-rs-700-cr-311448",
+            "excerpt": "Zee Business coverage (Aug 28, 2024): OYO projects three-fold rise in FY25 PAT at Rs 700 cr.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">OYO projects three-fold rise in FY25 PAT at Rs 700 cr..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Aug 28, 2024):</strong> Published originally by <strong>Zee Business</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.zeebiz.com/companies/news-oyo-projects-three-fold-rise-in-fy25-pat-at-rs-700-cr-311448\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Zee Business <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "solar-panel-maker-waaree-energies-ipo-delayed-over-deemed-public-84",
+            "title": "Solar panel maker Waaree Energies’ IPO delayed over deemed public non-compliance.",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-210.jpg",
+            "date": "Aug 27, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/indias-biggest-solar-panel-maker-waaree-energies-ipo-delayed-over-deemed-public-offer-non-compliance-12808038.html",
+            "excerpt": "Moneycontrol coverage (Aug 27, 2024): Solar panel maker Waaree Energies’ IPO delayed over deemed public non-compliance.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Solar panel maker Waaree Energies’ IPO delayed over deemed public non-compliance..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Aug 27, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/indias-biggest-solar-panel-maker-waaree-energies-ipo-delayed-over-deemed-public-offer-non-compliance-12808038.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "ipo-bound-mobikwik-in-the-black-for-fy24-with-rs-14-crore-profit-85",
+            "title": "IPO-bound MobiKwik in the black for FY24 with Rs 14 crore profit.",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-209.jpg",
+            "date": "Aug 20, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/technology/ipo-bound-mobikwik-in-the-black-for-fy24-with-rs-14-crore-profit-article-12802029.html",
+            "excerpt": "Moneycontrol coverage (Aug 20, 2024): IPO-bound MobiKwik in the black for FY24 with Rs 14 crore profit.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">IPO-bound MobiKwik in the black for FY24 with Rs 14 crore profit..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Aug 20, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/technology/ipo-bound-mobikwik-in-the-black-for-fy24-with-rs-14-crore-profit-article-12802029.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "oyo-clocks-first-ever-annual-profit-of-rs-229-crore-in-fy24-86",
+            "title": "OYO clocks first-ever annual profit of Rs 229 crore in FY24",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-208.jpg",
+            "date": "Aug 13, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/technology/oyo-clocks-first-ever-annual-profit-of-rs-229-crore-in-fy24-article-12796387.html",
+            "excerpt": "Moneycontrol coverage (Aug 13, 2024): OYO clocks first-ever annual profit of Rs 229 crore in FY24. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">OYO clocks first-ever annual profit of Rs 229 crore in FY24.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Aug 13, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/technology/oyo-clocks-first-ever-annual-profit-of-rs-229-crore-in-fy24-article-12796387.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "reliance-retail-ipo-on-the-cards-isha-ambani-s-company-bags-big--87",
+            "title": "Reliance Retail IPO on the cards? Isha Ambani’s company bags BIG funding from parent RIL – BIGGEST in 10 yrs",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-207.jpg",
+            "date": "Aug 13, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "MSN Money",
+            "sourceUrl": "https://www.msn.com/en-in/money/topstories/reliance-retail-ipo-on-the-cards-isha-ambani-s-company-bags-big-funding-from-parent-ril-biggest-in-10-yrs/ar-AA1oId8b?ocid=msedgntp&pc=U531&cvid=408d43578ab04dfd9e64388be60930c1&ei=36",
+            "excerpt": "MSN Money coverage (Aug 13, 2024): Reliance Retail IPO on the cards? Isha Ambani’s company bags BIG funding from parent RIL – BIGGEST in 10 yrs. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Reliance Retail IPO on the cards? Isha Ambani’s company bags BIG funding from parent RIL – BIGGEST in 10 yrs.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Aug 13, 2024):</strong> Published originally by <strong>MSN Money</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.msn.com/en-in/money/topstories/reliance-retail-ipo-on-the-cards-isha-ambani-s-company-bags-big-funding-from-parent-ril-biggest-in-10-yrs/ar-AA1oId8b?ocid=msedgntp&amp;pc=U531&amp;cvid=408d43578ab04dfd9e64388be60930c1&amp;ei=36\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on MSN Money <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "check-how-much-money-sachin-tendulkar-made-from-firstcry-listing-88",
+            "title": "Check how much money Sachin Tendulkar made from FirstCry listing; Ratan Tata earns 5-7x returns in IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-206.jpg",
+            "date": "Aug 13, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/markets/check-how-much-money-sachin-tendulkar-made-from-firstcry-listing-ratan-tata-earns-5-7x-returns-in-ipo-12795684.html",
+            "excerpt": "Moneycontrol coverage (Aug 13, 2024): Check how much money Sachin Tendulkar made from FirstCry listing; Ratan Tata earns 5-7x returns in IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Check how much money Sachin Tendulkar made from FirstCry listing; Ratan Tata earns 5-7x returns in IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Aug 13, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/markets/check-how-much-money-sachin-tendulkar-made-from-firstcry-listing-ratan-tata-earns-5-7x-returns-in-ipo-12795684.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "waaree-energies-bags-90-mw-solar-module-order-for-bikaner-projec-90",
+            "title": "Waaree Energies bags 90 MW solar module order for Bikaner project",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-204.jpg",
+            "date": "Aug 13, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://energy.economictimes.indiatimes.com//news/renewable/waaree-energies-bags-90-mw-solar-module-order-for-bikaner-project/112495737",
+            "excerpt": "Economic Times coverage (Aug 13, 2024): Waaree Energies bags 90 MW solar module order for Bikaner project. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Waaree Energies bags 90 MW solar module order for Bikaner project.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Aug 13, 2024):</strong> Published originally by <strong>Economic Times</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://energy.economictimes.indiatimes.com//news/renewable/waaree-energies-bags-90-mw-solar-module-order-for-bikaner-project/112495737\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "oyo-valuation-crashes-over-75-in-new-funding-89",
+            "title": "Oyo valuation crashes over 75% in new funding",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-205.jpg",
+            "date": "Aug 11, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2024/08/11/oyo-valuation-crashes-over-75-in-new-funding/?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS91cmw_cT1odHRwcyUzQSUyRiUyRnRlY2hjcnVuY2guY29tJTJGMjAyNCUyRjA4JTJGMTElMkZveW8tdmFsdWF0aW9uLWNyYXNoZXMtb3Zlci03NS1pbi1uZXctZnVuZGluZyUyRiZzYT1VJnNxaT0yJnZlZD0yYWhVS0V3ajItb0hPc1BLSEF4WHNTV3dHSFhDck5yQVFyX29ES0FCNkJBZ2dFQUUmdXNnPUFPdlZhdzNVS1pqcjdFMEhsUzhobElnRWxFMTE&guce_referrer_sig=AQAAAJM7aoWILhtonaTGl6j_ot5WFnutcLmpgPRjO4jwewilQ3y9nXNN4CBqSWRA_y783Q9o9qBDXqmHjOJi9t8C5OpsnszxebIlJVT3b-I2p1KCCx_6Rhs7wiOEEd7nwgQ_SVNX9KXG2K6eOu3U5I6F6rgXPZ-Vrmjrj28VF7qo3oNY",
+            "excerpt": "TechCrunch coverage (Aug 11, 2024): Oyo valuation crashes over 75% in new funding. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Oyo valuation crashes over 75% in new funding.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Aug 11, 2024):</strong> Published originally by <strong>TechCrunch</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://techcrunch.com/2024/08/11/oyo-valuation-crashes-over-75-in-new-funding/?guccounter=1&amp;guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS91cmw_cT1odHRwcyUzQSUyRiUyRnRlY2hjcnVuY2guY29tJTJGMjAyNCUyRjA4JTJGMTElMkZveW8tdmFsdWF0aW9uLWNyYXNoZXMtb3Zlci03NS1pbi1uZXctZnVuZGluZyUyRiZzYT1VJnNxaT0yJnZlZD0yYWhVS0V3ajItb0hPc1BLSEF4WHNTV3dHSFhDck5yQVFyX29ES0FCNkJBZ2dFQUUmdXNnPUFPdlZhdzNVS1pqcjdFMEhsUzhobElnRWxFMTE&amp;guce_referrer_sig=AQAAAJM7aoWILhtonaTGl6j_ot5WFnutcLmpgPRjO4jwewilQ3y9nXNN4CBqSWRA_y783Q9o9qBDXqmHjOJi9t8C5OpsnszxebIlJVT3b-I2p1KCCx_6Rhs7wiOEEd7nwgQ_SVNX9KXG2K6eOu3U5I6F6rgXPZ-Vrmjrj28VF7qo3oNY\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on TechCrunch <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sterlite-power-records-rs-1-500-crore-new-orders-in-q1fy25-92",
+            "title": "Sterlite Power records Rs.1,500-crore new orders in Q1FY25",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-202.jpg",
+            "date": "Aug 07, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "TND India",
+            "sourceUrl": "https://www.tndindia.com/sterlite-power-records-rs-1500-crore-new-orders-in-q1fy25/",
+            "excerpt": "TND India coverage (Aug 07, 2024): Sterlite Power records Rs.1,500-crore new orders in Q1FY25. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Sterlite Power records Rs.1,500-crore new orders in Q1FY25.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Aug 07, 2024):</strong> Published originally by <strong>TND India</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.tndindia.com/sterlite-power-records-rs-1500-crore-new-orders-in-q1fy25/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on TND India <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "studds-accessories-re-ignites-plans-for-ipo-91",
+            "title": "Studds Accessories re-ignites plans for IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-203.jpg",
+            "date": "Aug 04, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "The Hindu BusinessLine",
+            "sourceUrl": "https://www.thehindubusinessline.com/markets/studds-accessories-re-ignites-plans-for-ipo/article68484430.ece",
+            "excerpt": "The Hindu BusinessLine coverage (Aug 04, 2024): Studds Accessories re-ignites plans for IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Studds Accessories re-ignites plans for IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Aug 04, 2024):</strong> Published originally by <strong>The Hindu BusinessLine</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.thehindubusinessline.com/markets/studds-accessories-re-ignites-plans-for-ipo/article68484430.ece\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on The Hindu BusinessLine <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "ipo-bound-transrail-lighting-ashish-kacholia-shubham-bansal-vino-93",
+            "title": "IPO-bound Transrail Lighting: Ashish Kacholia, Shubham Bansal, Vinod Sethi among 9 investors investing Rs 65 cr",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-201.jpg",
+            "date": "Jul 25, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/ipo-bound-transrail-lighting-ashish-kacholia-shubham-bansal-vinod-sethi-among-9-investors-investing-rs-65-cr-12778485.html/amp",
+            "excerpt": "Moneycontrol coverage (Jul 25, 2024): IPO-bound Transrail Lighting: Ashish Kacholia, Shubham Bansal, Vinod Sethi among 9 investors investing Rs 65 cr. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">IPO-bound Transrail Lighting: Ashish Kacholia, Shubham Bansal, Vinod Sethi among 9 investors investing Rs 65 cr.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jul 25, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/ipo-bound-transrail-lighting-ashish-kacholia-shubham-bansal-vinod-sethi-among-9-investors-investing-rs-65-cr-12778485.html/amp\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "iffco-launches-campaign-to-promote-nano-fertilisers-94",
+            "title": "IFFCO launches campaign to promote nano fertilisers",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-200.jpg",
+            "date": "Jul 02, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "ThePrint",
+            "sourceUrl": "https://theprint.in/economy/iffco-launches-campaign-to-promote-nano-fertilisers/2157467/",
+            "excerpt": "ThePrint coverage (Jul 02, 2024): IFFCO launches campaign to promote nano fertilisers. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">IFFCO launches campaign to promote nano fertilisers.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jul 02, 2024):</strong> Published originally by <strong>ThePrint</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://theprint.in/economy/iffco-launches-campaign-to-promote-nano-fertilisers/2157467/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on ThePrint <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "capgemini-to-invest-1-000-crore-in-its-new-facility-in-chennai-95",
+            "title": "Capgemini to invest ₹1,000 crore in its new facility in Chennai",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-199.jpg",
+            "date": "Jul 02, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "The Hindu BusinessLine",
+            "sourceUrl": "https://www.thehindubusinessline.com/info-tech/capgemini-to-invest-1000-crore-in-its-new-facility-in-chennai/article68359059.ece",
+            "excerpt": "The Hindu BusinessLine coverage (Jul 02, 2024): Capgemini to invest ₹1,000 crore in its new facility in Chennai. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Capgemini to invest ₹1,000 crore in its new facility in Chennai.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jul 02, 2024):</strong> Published originally by <strong>The Hindu BusinessLine</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.thehindubusinessline.com/info-tech/capgemini-to-invest-1000-crore-in-its-new-facility-in-chennai/article68359059.ece\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on The Hindu BusinessLine <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "waaree-energies-supplies-68-mw-of-solar-modules-for-mahagenco-pr-96",
+            "title": "Waaree Energies Supplies 68 MW of Solar Modules for Mahagenco Project",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-198.jpg",
+            "date": "Jun 11, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://energy.economictimes.indiatimes.com/news/renewable/waaree-energies-supplies-68-mw-of-solar-modules-for-mahagenco-project/110903084",
+            "excerpt": "Economic Times coverage (Jun 11, 2024): Waaree Energies Supplies 68 MW of Solar Modules for Mahagenco Project. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Waaree Energies Supplies 68 MW of Solar Modules for Mahagenco Project.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jun 11, 2024):</strong> Published originally by <strong>Economic Times</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://energy.economictimes.indiatimes.com/news/renewable/waaree-energies-supplies-68-mw-of-solar-modules-for-mahagenco-project/110903084\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "tata-motors-fin-to-merge-with-tata-capital-via-nclt-scheme-of-ar-97",
+            "title": "Tata Motors Fin to merge with Tata Capital via NCLT scheme of arrangement",
+            "category": "Regulatory",
+            "image": "assets/resources/blog/b-197.jpg",
+            "date": "Jun 04, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Business Standard",
+            "sourceUrl": "https://www.business-standard.com/companies/news/tata-motors-fin-to-merge-with-tata-capital-via-nclt-scheme-of-arrangement-124060401614_1.html",
+            "excerpt": "Business Standard coverage (Jun 04, 2024): Tata Motors Fin to merge with Tata Capital via NCLT scheme of arrangement. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Tata Motors Fin to merge with Tata Capital via NCLT scheme of arrangement.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jun 04, 2024):</strong> Published originally by <strong>Business Standard</strong> under <strong>Regulatory</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.business-standard.com/companies/news/tata-motors-fin-to-merge-with-tata-capital-via-nclt-scheme-of-arrangement-124060401614_1.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Business Standard <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "hero-fincorp-approves-rs-4-000-crore-ipo-with-fresh-issue-and-of-98",
+            "title": "Hero FinCorp approves Rs 4,000 crore IPO with fresh issue and offer for sale",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-196.jpg",
+            "date": "May 30, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/hero-fincorp-approves-rs-4000-crore-ipo-with-fresh-issue-and-offer-for-sale-12736392.html",
+            "excerpt": "Moneycontrol coverage (May 30, 2024): Hero FinCorp approves Rs 4,000 crore IPO with fresh issue and offer for sale. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Hero FinCorp approves Rs 4,000 crore IPO with fresh issue and offer for sale.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (May 30, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/hero-fincorp-approves-rs-4000-crore-ipo-with-fresh-issue-and-offer-for-sale-12736392.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sterlite-power-to-build-4-billion-transmission-assets-in-jv-with-99",
+            "title": "Sterlite Power To Build $4-Billion Transmission Assets In JV With GIC, Says MD",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-195.jpg",
+            "date": "May 29, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "NDTV Profit",
+            "sourceUrl": "https://www.ndtvprofit.com/business/sterlite-power-to-build-4-billion-transmission-assets-in-jv-with-gic-says-md",
+            "excerpt": "NDTV Profit coverage (May 29, 2024): Sterlite Power To Build $4-Billion Transmission Assets In JV With GIC, Says MD. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Sterlite Power To Build $4-Billion Transmission Assets In JV With GIC, Says MD.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (May 29, 2024):</strong> Published originally by <strong>NDTV Profit</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.ndtvprofit.com/business/sterlite-power-to-build-4-billion-transmission-assets-in-jv-with-gic-says-md\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on NDTV Profit <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "shriram-life-insurance-posts-158-crore-pat-in-fy24-100",
+            "title": "Shriram Life Insurance posts ₹158-crore PAT in FY24",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-194.jpg",
+            "date": "May 23, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "The Hindu BusinessLine",
+            "sourceUrl": "https://www.thehindubusinessline.com/money-and-banking/shriram-life-insurance-results-pat-rises-to-158-crore-in-fy24-total-premium-income-surges-38/article68208332.ece",
+            "excerpt": "The Hindu BusinessLine coverage (May 23, 2024): Shriram Life Insurance posts ₹158-crore PAT in FY24. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Shriram Life Insurance posts ₹158-crore PAT in FY24.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (May 23, 2024):</strong> Published originally by <strong>The Hindu BusinessLine</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.thehindubusinessline.com/money-and-banking/shriram-life-insurance-results-pat-rises-to-158-crore-in-fy24-total-premium-income-surges-38/article68208332.ece\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on The Hindu BusinessLine <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "niva-bupa-likely-to-file-ipo-drhp-with-sebi-by-early-june-to-rai-104",
+            "title": "Niva Bupa likely to file IPO DRHP with Sebi by early June to raise up to Rs 3,000 cr: CNBC-TV18",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-190.jpg",
+            "date": "May 21, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/niva-bupa-likely-to-file-ipo-drhp-with-sebi-by-early-june-to-raise-up-to-rs-3000-cr-cnbc-tv18-12728221.html",
+            "excerpt": "Moneycontrol coverage (May 21, 2024): Niva Bupa likely to file IPO DRHP with Sebi by early June to raise up to Rs 3,000 cr: CNBC-TV18. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Niva Bupa likely to file IPO DRHP with Sebi by early June to raise up to Rs 3,000 cr: CNBC-TV18.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (May 21, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/niva-bupa-likely-to-file-ipo-drhp-with-sebi-by-early-june-to-raise-up-to-rs-3000-cr-cnbc-tv18-12728221.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "carlyle-promoted-hexaware-picks-5-i-banks-for-mega-ipo-at-5-6-bn-103",
+            "title": "Carlyle-promoted Hexaware picks 5 i-banks for mega IPO at $5-6-bn valuation, India's biggest in IT services since TCS",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-191.jpg",
+            "date": "May 14, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/carlye-promoted-hexaware-picks-5-i-banks-for-mega-ipo-at-5-6-bn-valuation-indias-biggest-in-it-services-since-tcs-12721605.html",
+            "excerpt": "Moneycontrol coverage (May 14, 2024): Carlyle-promoted Hexaware picks 5 i-banks for mega IPO at $5-6-bn valuation, India's biggest in IT services since TCS. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Carlyle-promoted Hexaware picks 5 i-banks for mega IPO at $5-6-bn valuation, India's biggest in IT services since TCS.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (May 14, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/carlye-promoted-hexaware-picks-5-i-banks-for-mega-ipo-at-5-6-bn-valuation-indias-biggest-in-it-services-since-tcs-12721605.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "hillhouse-said-to-consider-india-ipo-for-home-appliance-maker-102",
+            "title": "Hillhouse said to consider India IPO for home appliance maker",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-192.jpg",
+            "date": "May 03, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/hillhouse-said-to-consider-india-ipo-for-home-appliance-maker-12714097.html/amp",
+            "excerpt": "Moneycontrol coverage (May 03, 2024): Hillhouse said to consider India IPO for home appliance maker. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Hillhouse said to consider India IPO for home appliance maker.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (May 03, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/hillhouse-said-to-consider-india-ipo-for-home-appliance-maker-12714097.html/amp\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sterlite-power-bags-projects-worth-rs-2-500-crore-in-q4-101",
+            "title": "Sterlite Power bags projects worth Rs 2,500 crore in Q4",
+            "category": "Market Updates",
+            "image": "assets/resources/blog/b-193.jpg",
+            "date": "Apr 30, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/sterlite-power-bags-projects-worth-rs-2500-crore-in-q4-12711471.html",
+            "excerpt": "Moneycontrol coverage (Apr 30, 2024): Sterlite Power bags projects worth Rs 2,500 crore in Q4. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Sterlite Power bags projects worth Rs 2,500 crore in Q4.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Apr 30, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>Market Updates</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/sterlite-power-bags-projects-worth-rs-2500-crore-in-q4-12711471.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sterlite-power-transmission-may-consider-listing-post-demerger-m-106",
+            "title": "Sterlite Power Transmission may consider listing post demerger: MD",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-188.jpg",
+            "date": "Mar 27, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/companies/sterlite-power-gic-seal-jv-for-india-power-transmission-platform-12532301.html",
+            "excerpt": "Moneycontrol coverage (Mar 27, 2024): Sterlite Power Transmission may consider listing post demerger: MD. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Sterlite Power Transmission may consider listing post demerger: MD.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Mar 27, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/companies/sterlite-power-gic-seal-jv-for-india-power-transmission-platform-12532301.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "pn-gadgil-jewellers-files-drhp-with-sebi-for-rs-1-100-crore-ipo-107",
+            "title": "PN Gadgil Jewellers files DRHP with Sebi for Rs 1,100-crore IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-187.jpg",
+            "date": "Mar 27, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/pn-gadgil-jewellers-files-drhp-with-sebi-for-rs-1100-crore-ipo/articleshow/108820718.cms?from=mdr",
+            "excerpt": "Economic Times coverage (Mar 27, 2024): PN Gadgil Jewellers files DRHP with Sebi for Rs 1,100-crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">PN Gadgil Jewellers files DRHP with Sebi for Rs 1,100-crore IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Mar 27, 2024):</strong> Published originally by <strong>Economic Times</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/markets/ipos/fpos/pn-gadgil-jewellers-files-drhp-with-sebi-for-rs-1100-crore-ipo/articleshow/108820718.cms?from=mdr\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sterlite-power-transmission-may-consider-listing-post-demerger-m-108",
+            "title": "Sterlite Power Transmission may consider listing post demerger: MD",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-186.jpg",
+            "date": "Mar 24, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "LiveMint",
+            "sourceUrl": "https://www.livemint.com/companies/news/sterlite-power-transmission-may-consider-listing-post-demerger-md-11711279185334.html",
+            "excerpt": "LiveMint coverage (Mar 24, 2024): Sterlite Power Transmission may consider listing post demerger: MD. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Sterlite Power Transmission may consider listing post demerger: MD.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Mar 24, 2024):</strong> Published originally by <strong>LiveMint</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.livemint.com/companies/news/sterlite-power-transmission-may-consider-listing-post-demerger-md-11711279185334.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on LiveMint <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "hero-fincorp-targets-pat-of-rs-1-000-crore-in-fy25-says-ceo-abhi-109",
+            "title": "Hero FinCorp targets PAT of Rs 1,000 crore in FY25, says CEO Abhimanyu Munjal.",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-185.jpg",
+            "date": "Mar 07, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/hero-fincorp-targets-pat-of-rs-1000-crore-in-fy25-says-ceo-abhimanyu-munjal-12413851.html",
+            "excerpt": "Moneycontrol coverage (Mar 07, 2024): Hero FinCorp targets PAT of Rs 1,000 crore in FY25, says CEO Abhimanyu Munjal.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Hero FinCorp targets PAT of Rs 1,000 crore in FY25, says CEO Abhimanyu Munjal..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Mar 07, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/hero-fincorp-targets-pat-of-rs-1000-crore-in-fy25-says-ceo-abhimanyu-munjal-12413851.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "hdfc-bank-expects-to-start-ipo-process-of-hdb-financial-services-110",
+            "title": "HDFC Bank expects to start IPO process of HDB Financial Services in next few months,says CFO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-184.jpg",
+            "date": "Feb 17, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/hdfc-bank-expects-to-start-ipo-process-of-hdb-financial-services-in-next-few-months-says-cfo-12063201.html",
+            "excerpt": "Moneycontrol coverage (Feb 17, 2024): HDFC Bank expects to start IPO process of HDB Financial Services in next few months,says CFO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">HDFC Bank expects to start IPO process of HDB Financial Services in next few months,says CFO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Feb 17, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/hdfc-bank-expects-to-start-ipo-process-of-hdb-financial-services-in-next-few-months-says-cfo-12063201.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "bluestone-jewellery-plans-rs-2-000-crore-ipo-112",
+            "title": "BlueStone Jewellery plans Rs 2,000-crore IPO",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-182.jpg",
+            "date": "Feb 15, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/bluestone-jewellery-plans-rs-2000-crore-ipo/articleshow/107704174.cms?from=mdr",
+            "excerpt": "Economic Times coverage (Feb 15, 2024): BlueStone Jewellery plans Rs 2,000-crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">BlueStone Jewellery plans Rs 2,000-crore IPO.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Feb 15, 2024):</strong> Published originally by <strong>Economic Times</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/markets/ipos/fpos/bluestone-jewellery-plans-rs-2000-crore-ipo/articleshow/107704174.cms?from=mdr\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "cial-announces-agreement-with-bpcl-to-set-up-first-green-hydroge-111",
+            "title": "CIAL announces agreement with BPCL to set up first green hydrogen plant at Cochin airport",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-183.jpg",
+            "date": "Feb 14, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/industry/renewables/cial-announces-agreement-with-bpcl-to-set-up-first-green-hydrogen-plant-at-cochin-airport/articleshow/107689487.cms?from=mdr",
+            "excerpt": "Economic Times coverage (Feb 14, 2024): CIAL announces agreement with BPCL to set up first green hydrogen plant at Cochin airport. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">CIAL announces agreement with BPCL to set up first green hydrogen plant at Cochin airport.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Feb 14, 2024):</strong> Published originally by <strong>Economic Times</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/industry/renewables/cial-announces-agreement-with-bpcl-to-set-up-first-green-hydrogen-plant-at-cochin-airport/articleshow/107689487.cms?from=mdr\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sterlite-power-gets-rs-2-400-cr-funding-from-rec-arm-for-beawar--113",
+            "title": "Sterlite Power gets Rs 2,400 cr funding from REC arm for Beawar project",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-181.jpg",
+            "date": "Feb 13, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/industry/energy/power/sterlite-power-gets-rs-2400-cr-funding-from-rec-arm-for-beawar-project/articleshow/107653685.cms?from=mdr",
+            "excerpt": "Economic Times coverage (Feb 13, 2024): Sterlite Power gets Rs 2,400 cr funding from REC arm for Beawar project. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Sterlite Power gets Rs 2,400 cr funding from REC arm for Beawar project.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Feb 13, 2024):</strong> Published originally by <strong>Economic Times</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://economictimes.indiatimes.com/industry/energy/power/sterlite-power-gets-rs-2400-cr-funding-from-rec-arm-for-beawar-project/articleshow/107653685.cms?from=mdr\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Economic Times <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "capital-small-finance-bank-ipo-anchor-investors-buy-rs-157-cr-wo-114",
+            "title": "Capital Small Finance Bank IPO: Anchor investors buy Rs 157 cr worth shares ahead of February 7 opening.",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-180.jpg",
+            "date": "Feb 06, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/capital-small-finance-bank-ipo-anchor-investors-buy-rs-157-cr-worth-shares-ahead-of-february-7-opening-12206571.html",
+            "excerpt": "Moneycontrol coverage (Feb 06, 2024): Capital Small Finance Bank IPO: Anchor investors buy Rs 157 cr worth shares ahead of February 7 opening.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Capital Small Finance Bank IPO: Anchor investors buy Rs 157 cr worth shares ahead of February 7 opening..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Feb 06, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/capital-small-finance-bank-ipo-anchor-investors-buy-rs-157-cr-worth-shares-ahead-of-february-7-opening-12206571.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "oman-india-backed-capital-small-finance-bank-to-launch-rs-523-cr-115",
+            "title": "Oman India-backed Capital Small Finance Bank to launch Rs 523-crore IPO on Feb 7",
+            "category": "IPO",
+            "image": "assets/resources/blog/b-179.jpg",
+            "date": "Feb 02, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/oman-india-backed-capital-small-finance-bank-to-launch-rs-523-crore-ipo-on-feb-7-12177261.html",
+            "excerpt": "Moneycontrol coverage (Feb 02, 2024): Oman India-backed Capital Small Finance Bank to launch Rs 523-crore IPO on Feb 7. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Oman India-backed Capital Small Finance Bank to launch Rs 523-crore IPO on Feb 7.</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Feb 02, 2024):</strong> Published originally by <strong>Moneycontrol</strong> under <strong>IPO</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://www.moneycontrol.com/news/business/ipo/oman-india-backed-capital-small-finance-bank-to-launch-rs-523-crore-ipo-on-feb-7-12177261.html\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on Moneycontrol <span>&#8599;</span>\n                    </a>\n                </p>\n            "
+        },
+        {
+            "id": "sterlite-power-secures-1-400-crores-in-q3-fy-24-orders-focusing--116",
+            "title": "Sterlite Power Secures 1,400 Crores in Q3 FY’24 Orders, Focusing on Clean Energy Solutions and Global Expansion.",
+            "category": "Companies",
+            "image": "assets/resources/blog/b-178.jpg",
+            "date": "Jan 30, 2024",
+            "readTime": "3 min read",
+            "author": "Meera Associates Research Desk",
+            "featured": false,
+            "source": "SolarQuarter",
+            "sourceUrl": "https://solarquarter.com/2024/01/30/sterlite-power-secures-1400-crores-in-q3-fy24-orders-focusing-on-clean-energy-solutions-and-global-expansion/",
+            "excerpt": "SolarQuarter coverage (Jan 30, 2024): Sterlite Power Secures 1,400 Crores in Q3 FY’24 Orders, Focusing on Clean Energy Solutions and Global Expansion.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "content": "\n                <p class=\"lead-paragraph\">Sterlite Power Secures 1,400 Crores in Q3 FY’24 Orders, Focusing on Clean Energy Solutions and Global Expansion..</p>\n\n                <div class=\"blog-callout\">\n                    <div class=\"callout-icon\">📰</div>\n                    <div class=\"callout-text\">\n                        <strong>Curated Market Coverage (Jan 30, 2024):</strong> Published originally by <strong>SolarQuarter</strong> under <strong>Companies</strong> tracking for private-market and pre-IPO investors.\n                    </div>\n                </div>\n\n                <h3>Why Investors Track This Development</h3>\n                <p>Corporate filings, capital raises, SEBI observations, and strategic contracts play a central role in private-market price discovery before public listings. Meera Associates compiles notable industry dispatches across India's unlisted and pre-IPO ecosystem so investors stay informed on valuation milestones and governance updates.</p>\n\n                <p style=\"margin-top: 24px;\">\n                    <a href=\"https://solarquarter.com/2024/01/30/sterlite-power-secures-1400-crores-in-q3-fy24-orders-focusing-on-clean-energy-solutions-and-global-expansion/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-primary\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                        Read Full Report on SolarQuarter <span>&#8599;</span>\n                    </a>\n                </p>\n            "
         }
     ],
-
-    // --------------------------------------------------------------------------
-    // 2. NEWS REPOSITORY (Latest First)
-    // --------------------------------------------------------------------------
-    news: [
+    "news": [
         {
-            id: "sebi-unlisted-secondary-trading-framework",
-            headline: "SEBI Proposes Regulation of Grey Market for Unlisted Companies to Enhance Price Discovery",
-            image: "assets/resources/news_sebi.jpg",
-            summary: "Market regulator SEBI is preparing a regulatory framework for trading in unlisted and pre-IPO shares, aiming to introduce transparent price discovery, formal investor protections, and digital trade reporting.",
-            date: "Sep 30, 2026",
-            source: "Economic Times",
-            sourceUrl: "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-proposes-regulation-of-grey-market-for-unlisted-companies-to-enhance-price-discovery-and-tax-revenue/articleshow/123442039.cms",
-            category: "Unlisted Shares",
-            readTime: "3 min read"
+            "id": "sebi-regulated-platform-pre-ipo-shares-dec-2026",
+            "headline": "Goodbye Grey Market? SEBI Reportedly Plans A Regulated Platform For Pre-IPO Shares",
+            "image": "assets/resources/news/sebi-regulated-platform-pre-ipo-shares-dec-2026.jpg",
+            "summary": "SEBI is reportedly considering a regulated trading platform for pre-IPO and unlisted shares as growing unlisted shareholder bases trigger frequent private off-market transfers.",
+            "date": "Dec 14, 2026",
+            "source": "NDTV Profit",
+            "sourceUrl": "https://www.ndtvprofit.com/markets/goodbye-grey-market-sebi-reportedly-plans-a-regulated-platform-for-pre-ipo-shares-12463957",
+            "category": "Regulatory",
+            "readTime": "3 min read"
         },
         {
-            id: "nse-unlisted-shares-pre-ipo-guide",
-            headline: "Want NSE Shares Before the IPO? Here's How the Unlisted Market Works",
-            image: "assets/resources/news_nse.jpg",
-            summary: "With the National Stock Exchange (NSE) moving closer to its mega public listing, institutional and private investors evaluate buying unlisted shares through off-market transfers versus waiting for public bidding.",
-            date: "Sep 28, 2026",
-            source: "Economic Times",
-            sourceUrl: "https://economictimes.indiatimes.com/markets/ipos/fpos/want-nse-shares-before-the-ipo-heres-how-the-unlisted-market-works/articleshow/133656338.cms",
-            category: "Pre-IPO",
-            readTime: "4 min read"
+            "id": "sbi-general-targets-18-000-crore-premium-by-fy27-eyes-20-annual--1",
+            "headline": "SBI General targets ₹18,000 crore premium by FY27, eyes 20% annual growth",
+            "image": "assets/resources/blog/b-293.jpg",
+            "summary": "Business Standard coverage (Dec 14, 2026): SBI General targets ₹18,000 crore premium by FY27, eyes 20% annual growth. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Dec 14, 2026",
+            "source": "Business Standard",
+            "sourceUrl": "https://www.business-standard.com/finance/insurance/sbi-general-targets-18-000-crore-premium-by-fy28-eyes-20-annual-growth-126120901122_1.html",
+            "category": "Market Updates",
+            "readTime": "3 min read"
         },
         {
-            id: "tata-capital-unlisted-shares-valuation",
-            headline: "Tata Capital IPO: What Its Unlisted Share Trajectory Indicates for Investors",
-            image: "assets/resources/news_volumes.jpg",
-            summary: "Tata Capital launches its ₹17,200 crore issue, providing critical valuation signals for investors tracking unlisted shares and pre-IPO performance multiples across the NBFC sector.",
-            date: "Sep 25, 2026",
-            source: "Economic Times",
-            sourceUrl: "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-capital-to-open-ipo-for-retail-investors-on-october-6/articleshow/124162101.cms",
-            category: "Companies",
-            readTime: "4 min read"
+            "id": "regulated-pre-ipo-market-diminish-grey-market-dec-2026",
+            "headline": "Regulated pre-IPO market would diminish grey market, organise it, say experts",
+            "image": "assets/resources/news/regulated-pre-ipo-market-diminish-grey-market-dec-2026.jpg",
+            "summary": "SEBI's proposed regulated pre-IPO exchange framework aims to organize unlisted securities trading, improve price discovery transparency, and boost investor safety.",
+            "date": "Dec 03, 2026",
+            "source": "Financial Express",
+            "sourceUrl": "https://www.financialexpress.com/market/ipo-news-regulated-pre-ipo-market-would-diminish-grey-market-organise-it-say-experts-4400945/",
+            "category": "Regulatory",
+            "readTime": "4 min read"
         },
         {
-            id: "zepto-pre-ipo-unlisted-valuation",
-            headline: "Zepto Pre-IPO Shares See High Demand and Valuation Adjustments Ahead of Listing",
-            image: "assets/resources/news_zepto.jpg",
-            summary: "Quick-commerce unicorn Zepto navigates unlisted share price dynamics, SEBI pre-filing procedures, and private market liquidity as domestic institutions evaluate tech unicorn valuations.",
-            date: "Sep 22, 2026",
-            source: "Economic Times",
-            sourceUrl: "https://economictimes.indiatimes.com/markets/stocks/news/zepto-shares-crash-30-in-unlisted-market-despite-sebi-nod-for-ipo-whats-cooking/articleshow/131418875.cms",
-            category: "Pre-IPO",
-            readTime: "3 min read"
+            "id": "sebi-weighs-exchange-platform-pre-ipo-nov-2026",
+            "headline": "SEBI Weighs Exchange Platform For Pre-IPO Shares",
+            "image": "assets/resources/news/sebi-weighs-exchange-platform-pre-ipo-nov-2026.png",
+            "summary": "SEBI evaluates creating an exchange-backed venue for pre-IPO equities as unlisted share investors currently lack stock-exchange grievance redressal mechanisms.",
+            "date": "Nov 29, 2026",
+            "source": "NDTV Profit",
+            "sourceUrl": "https://www.ndtvprofit.com/markets/sebi-weighs-exchange-platform-for-pre-ipo-shares-12391289",
+            "category": "Regulatory",
+            "readTime": "3 min read"
         },
         {
-            id: "boat-imagine-marketing-udrhp-filing",
-            headline: "boAt Parent Files Updated UDRHP to Raise ₹1,500 Crore via Mainboard IPO",
-            image: "assets/resources/news_defense.jpg",
-            summary: "Wearables and audio brand Imagine Marketing (boAt) files updated pre-filing draft papers with SEBI, detailing a ₹500 crore fresh issue and ₹1,000 crore OFS, backed by a return to profitability.",
-            date: "Sep 18, 2026",
-            source: "Economic Times",
-            sourceUrl: "https://economictimes.indiatimes.com/tech/startups/boats-parent-cuts-ipo-size-to-rs-1500-crore-shows-udrhp/articleshow/124894892.cms",
-            category: "IPO",
-            readTime: "3 min read"
+            "id": "ananya-birla-led-svatantra-microfin-gets-sebi-nod-for-rs-3-000-c-2",
+            "headline": "Ananya Birla-led Svatantra Microfin gets SEBI nod for Rs 3,000-crore IPO",
+            "image": "assets/resources/blog/b-292.jpg",
+            "summary": "Moneycontrol coverage (Nov 27, 2026): Ananya Birla-led Svatantra Microfin gets SEBI nod for Rs 3,000-crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Nov 27, 2026",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/banks/ananya-birla-led-svatantra-microfin-gets-sebi-observations-for-rs-3-000-crore-ipo-14090462.html",
+            "category": "IPO",
+            "readTime": "3 min read"
         },
         {
-            id: "hero-motors-ipo-drhp-valuation",
-            headline: "Hero Motors Public Issue: Key DRHP Details, Pre-IPO Valuations and Issue Status",
-            image: "assets/resources/news_hero.jpg",
-            summary: "Hero Motors advances its initial public offering roadmap, seeing strong subscription demand and unofficial grey market interest to fund manufacturing capacity expansion and debt reduction.",
-            date: "Sep 15, 2026",
-            source: "Economic Times",
-            sourceUrl: "https://economictimes.indiatimes.com/markets/ipos/fpos/hero-motors-ipo-day-3-gmp-at-7-check-subscription-status-and-key-details-should-you-subscribe/articleshow/134324730.cms",
-            category: "Companies",
-            readTime: "4 min read"
+            "id": "sterlite-electric-beauty-garage-nobel-hygiene-svatantra-microfin-3",
+            "headline": "Sterlite Electric, Beauty Garage, Nobel Hygiene, Svatantra Microfin among 8 companies to receive SEBI nod for IPOs",
+            "image": "assets/resources/blog/b-291.jpg",
+            "summary": "Moneycontrol coverage (Nov 27, 2026): Sterlite Electric, Beauty Garage, Nobel Hygiene, Svatantra Microfin among 8 companies to receive SEBI nod for IPOs. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Nov 27, 2026",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/sterlite-electric-beauty-garage-noble-hygiene-svatantra-microfin-among-8-companies-to-receive-sebi-nod-for-ipos-14090454.html",
+            "category": "Market Updates",
+            "readTime": "3 min read"
         },
         {
-            id: "unlisted-shares-pre-ipo-essential-rules",
-            headline: "3 Rules Every Investor Must Know Before Buying Unlisted Shares of Pre-IPO Companies",
-            image: "assets/resources/news_rbi.jpg",
-            summary: "Financial Express outlines essential due-diligence rules before purchasing unlisted shares of IPO-bound firms like Tata Capital and NSE, focusing on lock-in periods, liquidity, and intrinsic valuations.",
-            date: "Sep 10, 2026",
-            source: "Financial Express",
-            sourceUrl: "https://www.financialexpress.com/market/ipo-news-investment-alert-three-rules-every-investor-must-know-before-buying-unlisted-shares-of-tata-capital-ipo-nse-ipo-3956291/",
-            category: "Private Markets",
-            readTime: "4 min read"
+            "id": "ask-asset-management-company-announces-appointment-of-akhil-chat-6",
+            "headline": "ASK Asset Management Company announces appointment of Akhil Chaturvedi as Chief Executive Officer",
+            "image": "assets/resources/blog/b-288.jpg",
+            "summary": "Economic Times coverage (Nov 19, 2026): ASK Asset Management Company announces appointment of Akhil Chaturvedi as Chief Executive Officer. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Nov 19, 2026",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/mf/mf-news/ask-asset-management-company-announces-appointment-of-akhil-chaturvedi-as-chief-executive-officer/articleshow/135981872.cms?from=mdr",
+            "category": "Market Updates",
+            "readTime": "3 min read"
         },
         {
-            id: "how-to-buy-unlisted-shares-guide",
-            headline: "How to Buy Unlisted Shares of Pre-IPO Companies: Process, Due Diligence & Risks",
-            image: "assets/resources/news_mca.jpg",
-            summary: "A detailed institutional breakdown by LiveMint on how investors participate in pre-IPO equity, demat credit verification, off-market counterparty mechanisms, and balancing risk vs reward.",
-            date: "Sep 05, 2026",
-            source: "LiveMint",
-            sourceUrl: "https://www.livemint.com/market/stock-market-news/how-to-buy-unlisted-shares-of-pre-ipo-companies-11626156030978.html",
-            category: "Market Updates",
-            readTime: "4 min read"
+            "id": "gamma-rotors-unveils-jam-resistant-nighthawk-drone-5",
+            "headline": "Gamma Rotors Unveils Jam-Resistant Nighthawk Drone",
+            "image": "assets/resources/blog/b-289.jpg",
+            "summary": "TimesTech coverage (Nov 18, 2026): Gamma Rotors Unveils Jam-Resistant Nighthawk Drone. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Nov 18, 2026",
+            "source": "TimesTech",
+            "sourceUrl": "https://timestech.in/gamma-rotors-unveils-jam-resistant-nighthawk-drone",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "tata-sons-listing-rbi-comply-nov-2026",
+            "headline": "Tata Sons listing: RBI makes its stand clear again, asks the company to comply",
+            "image": "assets/resources/news/tata-sons-listing-rbi-comply-nov-2026.png",
+            "summary": "RBI reiterated its upper-layer NBFC listing requirement for unlisted holding giant Tata Sons after earlier rejecting its CIC registration surrender plea.",
+            "date": "Nov 17, 2026",
+            "source": "Business Today",
+            "sourceUrl": "https://www.businesstoday.in/latest/corporate/story/tata-sons-listing-rbi-makes-its-stand-clear-again-asks-the-company-to-comply-567742-2026-11-17",
+            "category": "Regulatory",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "transline-technologies-ipo-revenue-rises-31-6-in-fy26-pat-jumps--4",
+            "headline": "Transline Technologies IPO: Revenue Rises 31.6% in FY26, PAT Jumps 45.4%",
+            "image": "assets/resources/blog/b-290.jpg",
+            "summary": "DSIJ coverage (Nov 17, 2026): Transline Technologies IPO: Revenue Rises 31.6% in FY26, PAT Jumps 45.4%. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Nov 17, 2026",
+            "source": "DSIJ",
+            "sourceUrl": "https://insights.dsij.in/dsijarticledetail/transline-technologies-ipo-revenue-rises-316-in-fy26-pat-jumps-454",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "rbi-flags-listing-requirement-tata-sons-nov-2026",
+            "headline": "RBI Flags Listing Requirement In Letter To Tata Sons, Says Comply With Upper Layer NBFC Rules",
+            "image": "assets/resources/news/rbi-flags-listing-requirement-tata-sons-nov-2026.jpg",
+            "summary": "In response to Tata Sons seeking regulatory compliance guidance, the RBI formally flagged mandatory public listing norms under upper-layer NBFC regulations.",
+            "date": "Nov 16, 2026",
+            "source": "NDTV Profit",
+            "sourceUrl": "https://www.ndtvprofit.com/business/rbi-flags-listing-requirement-in-letter-to-tata-sons-says-comply-with-upper-layer-nbfc-rules-12335262",
+            "category": "Regulatory",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "tata-sons-infuses-1100-cr-tata-electronics-oct-2026",
+            "headline": "Tata Sons Infuses Rs 1,100 Crore Into Tata Electronics Amid Restructuring Push",
+            "image": "assets/resources/news/tata-sons-infuses-1100-cr-tata-electronics-oct-2026.jpg",
+            "summary": "Unlisted holding giant Tata Sons infused Rs 1,100 crore into unlisted semiconductor and electronics arm Tata Electronics, taking total 2026 investments to Rs 2,600 crore.",
+            "date": "Oct 30, 2026",
+            "source": "NDTV Profit",
+            "sourceUrl": "https://www.ndtvprofit.com/business/tata-sons-infuses-rs-1-100-crore-into-tata-electronics-amid-restructuring-push-12260078",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "renewable-energy-platform-inox-clean-energy-files-draft-papers-f-8",
+            "headline": "Renewable energy platform Inox Clean Energy files draft papers for Rs 10,000-crore IPO",
+            "image": "assets/resources/blog/b-286.jpg",
+            "summary": "Moneycontrol coverage (Sep 30, 2026): Renewable energy platform Inox Clean Energy files draft papers for Rs 10,000-crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Sep 30, 2026",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/renewable-energy-platform-inox-clean-energy-files-draft-papers-for-rs-10-000-crore-ipo-14041463.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sebi-unlisted-secondary-trading-framework",
+            "headline": "SEBI Proposes Regulation of Grey Market for Unlisted Companies to Enhance Price Discovery",
+            "image": "assets/resources/news_sebi.jpg",
+            "summary": "Market regulator SEBI is preparing a regulatory framework for trading in unlisted and pre-IPO shares, aiming to introduce transparent price discovery, formal investor protections, and digital trade reporting.",
+            "date": "Sep 30, 2026",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-proposes-regulation-of-grey-market-for-unlisted-companies-to-enhance-price-discovery-and-tax-revenue/articleshow/123442039.cms",
+            "category": "Unlisted Shares",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "stockgro-parent-assetgro-fintech-files-confidential-pre-filed-ip-7",
+            "headline": "StockGro parent AssetGro Fintech files confidential pre-filed IPO papers with Sebi.",
+            "image": "assets/resources/blog/b-287.jpg",
+            "summary": "Economic Times coverage (Sep 29, 2026): StockGro parent AssetGro Fintech files confidential pre-filed IPO papers with Sebi.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Sep 29, 2026",
+            "source": "Economic Times",
+            "sourceUrl": "https://bfsi.economictimes.indiatimes.com/amp/articles/stockgro-parent-assetgro-fintech-files-confidential-pre-filed-ipo-papers-with-sebi/134561016",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "nse-unlisted-shares-pre-ipo-guide",
+            "headline": "Want NSE Shares Before the IPO? Here's How the Unlisted Market Works",
+            "image": "assets/resources/news_nse.jpg",
+            "summary": "With the National Stock Exchange (NSE) moving closer to its mega public listing, institutional and private investors evaluate buying unlisted shares through off-market transfers versus waiting for public bidding.",
+            "date": "Sep 28, 2026",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/want-nse-shares-before-the-ipo-heres-how-the-unlisted-market-works/articleshow/133656338.cms",
+            "category": "Pre-IPO",
+            "readTime": "4 min read"
+        },
+        {
+            "id": "tata-capital-unlisted-shares-valuation",
+            "headline": "Tata Capital IPO: What Its Unlisted Share Trajectory Indicates for Investors",
+            "image": "assets/resources/news_volumes.jpg",
+            "summary": "Tata Capital launches its ₹17,200 crore issue, providing critical valuation signals for investors tracking unlisted shares and pre-IPO performance multiples across the NBFC sector.",
+            "date": "Sep 25, 2026",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-capital-to-open-ipo-for-retail-investors-on-october-6/articleshow/124162101.cms",
+            "category": "Companies",
+            "readTime": "4 min read"
+        },
+        {
+            "id": "zepto-pre-ipo-unlisted-valuation",
+            "headline": "Zepto Pre-IPO Shares See High Demand and Valuation Adjustments Ahead of Listing",
+            "image": "assets/resources/news_zepto.jpg",
+            "summary": "Quick-commerce unicorn Zepto navigates unlisted share price dynamics, SEBI pre-filing procedures, and private market liquidity as domestic institutions evaluate tech unicorn valuations.",
+            "date": "Sep 22, 2026",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/zepto-shares-crash-30-in-unlisted-market-despite-sebi-nod-for-ipo-whats-cooking/articleshow/131418875.cms",
+            "category": "Pre-IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "boat-imagine-marketing-udrhp-filing",
+            "headline": "boAt Parent Files Updated UDRHP to Raise ₹1,500 Crore via Mainboard IPO",
+            "image": "assets/resources/news_defense.jpg",
+            "summary": "Wearables and audio brand Imagine Marketing (boAt) files updated pre-filing draft papers with SEBI, detailing a ₹500 crore fresh issue and ₹1,000 crore OFS, backed by a return to profitability.",
+            "date": "Sep 18, 2026",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/tech/startups/boats-parent-cuts-ipo-size-to-rs-1500-crore-shows-udrhp/articleshow/124894892.cms",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "tata-sons-ipo-tata-trusts-unlisted-sep-2026",
+            "headline": "Tata Sons IPO: Tata Trusts cites Ratan Tata era decision to keep company unlisted",
+            "image": "assets/resources/news/tata-sons-ipo-tata-trusts-unlisted-sep-2026.png",
+            "summary": "Tata Trusts reiterated it has not agreed to listing Tata Sons, citing a March 2024 decision to preserve the group’s unlisted holding company structure.",
+            "date": "Sep 17, 2026",
+            "source": "Business Today",
+            "sourceUrl": "https://www.businesstoday.in/latest/corporate/story/tata-sons-ipo-tata-trusts-cites-ratan-tata-era-decision-to-keep-company-unlisted-556291-2026-09-17",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "hero-motors-ipo-drhp-valuation",
+            "headline": "Hero Motors Public Issue: Key DRHP Details, Pre-IPO Valuations and Issue Status",
+            "image": "assets/resources/news_hero.jpg",
+            "summary": "Hero Motors advances its initial public offering roadmap, seeing strong subscription demand and unofficial grey market interest to fund manufacturing capacity expansion and debt reduction.",
+            "date": "Sep 15, 2026",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/hero-motors-ipo-day-3-gmp-at-7-check-subscription-status-and-key-details-should-you-subscribe/articleshow/134324730.cms",
+            "category": "Companies",
+            "readTime": "4 min read"
+        },
+        {
+            "id": "unlisted-shares-pre-ipo-essential-rules",
+            "headline": "3 Rules Every Investor Must Know Before Buying Unlisted Shares of Pre-IPO Companies",
+            "image": "assets/resources/news_rbi.jpg",
+            "summary": "Financial Express outlines essential due-diligence rules before purchasing unlisted shares of IPO-bound firms like Tata Capital and NSE, focusing on lock-in periods, liquidity, and intrinsic valuations.",
+            "date": "Sep 10, 2026",
+            "source": "Financial Express",
+            "sourceUrl": "https://www.financialexpress.com/market/ipo-news-investment-alert-three-rules-every-investor-must-know-before-buying-unlisted-shares-of-tata-capital-ipo-nse-ipo-3956291/",
+            "category": "Private Markets",
+            "readTime": "4 min read"
+        },
+        {
+            "id": "how-to-buy-unlisted-shares-guide",
+            "headline": "How to Buy Unlisted Shares of Pre-IPO Companies: Process, Due Diligence & Risks",
+            "image": "assets/resources/news_mca.jpg",
+            "summary": "A detailed institutional breakdown by LiveMint on how investors participate in pre-IPO equity, demat credit verification, off-market counterparty mechanisms, and balancing risk vs reward.",
+            "date": "Sep 05, 2026",
+            "source": "LiveMint",
+            "sourceUrl": "https://www.livemint.com/market/stock-market-news/how-to-buy-unlisted-shares-of-pre-ipo-companies-11626156030978.html",
+            "category": "Market Updates",
+            "readTime": "4 min read"
+        },
+        {
+            "id": "zerodha-gets-sebi-nod-for-merchant-banking-bets-on-low-cost-no-h-9",
+            "headline": "Zerodha gets SEBI nod for merchant banking; bets on low-cost, no-hard-selling model",
+            "image": "assets/resources/blog/b-285.jpg",
+            "summary": "Moneycontrol coverage (Sep 02, 2026): Zerodha gets SEBI nod for merchant banking; bets on low-cost, no-hard-selling model. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Sep 02, 2026",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/markets/zerodha-gets-sebi-approval-to-enter-merchant-banking-formal-registration-in-process-sources-14020704.html",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "bollywood-cricket-stars-nse-unlisted-shares-aug-2026",
+            "headline": "Bollywood, cricket stars pile into NSE shares ahead of IPO",
+            "image": "assets/resources/news/bollywood-cricket-stars-nse-unlisted-shares-aug-2026.jpg",
+            "summary": "High-profile investors including top Bollywood actors and Indian cricket legends acquired unlisted NSE shares ahead of the exchange’s landmark public listing.",
+            "date": "Aug 12, 2026",
+            "source": "LiveMint",
+            "sourceUrl": "https://www.livemint.com/market/bollywood-cricket-stars-pile-into-nse-shares-ahead-of-ipo-11786454139772.html",
+            "category": "Pre-IPO",
+            "readTime": "4 min read"
+        },
+        {
+            "id": "sebi-warns-unauthorised-unlisted-share-platforms-5-tips-aug-2026",
+            "headline": "SEBI warns investors against unauthorised unlisted share platforms. Check these 5 tips",
+            "image": "assets/resources/news/sebi-warns-unauthorised-unlisted-share-platforms-5-tips-aug-2026.jpg",
+            "summary": "Amid surging retail demand for pre-IPO equities, Mint outlines five essential verification checks following SEBI warnings against unauthorised unlisted trading portals.",
+            "date": "Aug 04, 2026",
+            "source": "LiveMint",
+            "sourceUrl": "https://www.livemint.com/money/personal-finance/sebi-warns-investors-against-unauthorised-unlisted-share-platforms-check-these-5-tips-11785831158774.html",
+            "category": "Regulatory",
+            "readTime": "4 min read"
+        },
+        {
+            "id": "nse-ipo-timeline-mega-issue-jul-2026",
+            "headline": "NSE IPO likely by September before Shradh; check the possible timeline for the mega issue",
+            "image": "assets/resources/news/nse-ipo-timeline-mega-issue-jul-2026.jpg",
+            "summary": "Following key SEBI regulatory clearances, NSE’s Rs 28,000–30,000 crore pure-OFS mega issue draws close attention across India’s pre-IPO and unlisted equity desks.",
+            "date": "Jul 31, 2026",
+            "source": "Business Today",
+            "sourceUrl": "https://www.businesstoday.in/markets/ipo-corner/story/nse-ipo-likely-by-september-before-shradh-check-the-possible-timeline-for-the-mega-issue-546499-2026-07-31",
+            "category": "Pre-IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "zepto-ipo-unlisted-shares-valuation-reset-jul-2026",
+            "headline": "Zepto IPO: Unlisted shares tumble as listing plans stall; experts flag valuation reset",
+            "image": "assets/resources/news/zepto-ipo-unlisted-shares-valuation-reset-jul-2026.png",
+            "summary": "Quick-commerce major Zepto's unlisted shares declined after reports of delayed IPO timelines, prompting analysts to highlight a broader private-market valuation reset.",
+            "date": "Jul 31, 2026",
+            "source": "Business Today",
+            "sourceUrl": "https://www.businesstoday.in/markets/ipo-corner/story/zepto-ipo-unlisted-shares-tumble-as-listing-plans-stall-experts-flag-valuation-reset-546468-2026-07-31",
+            "category": "Pre-IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "oyo-parent-prism-files-public-ipo-papers-for-rs-6-650-crore-fres-10",
+            "headline": "Oyo parent Prism files public IPO papers for Rs 6,650-crore fresh issue",
+            "image": "assets/resources/blog/b-284.jpg",
+            "summary": "Moneycontrol coverage (Jun 30, 2026): Oyo parent Prism files public IPO papers for Rs 6,650-crore fresh issue. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jun 30, 2026",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/oyo-parent-prism-files-public-ipo-papers-for-rs-6-650-crore-fresh-issue-13961768.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sbi-mutual-fund-unlisted-shares-rally-sebi-nod-jun-2026",
+            "headline": "SBI Mutual Fund IPO: Unlisted shares rally after SEBI nod for stock market debut",
+            "image": "assets/resources/news/sbi-mutual-fund-unlisted-shares-rally-sebi-nod-jun-2026.png",
+            "summary": "SBI Mutual Fund's unlisted shares surged following SEBI's IPO clearance, highlighting valuation benchmarks for India's largest asset management company.",
+            "date": "Jun 23, 2026",
+            "source": "Business Today",
+            "sourceUrl": "https://www.businesstoday.in/markets/ipo-corner/story/sbi-mutual-fund-ipo-unlisted-shares-rally-after-sebi-nod-for-stock-market-debut-538698-2026-06-23",
+            "category": "Pre-IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sebi-warns-trading-unlisted-shares-unauthorised-jun-2026",
+            "headline": "SEBI warns investors against trading unlisted shares on unauthorised platforms",
+            "image": "assets/resources/news/sebi-warns-trading-unlisted-shares-unauthorised-jun-2026.png",
+            "summary": "SEBI cautioned retail investors that buying or selling unlisted public company shares via unauthorised digital platforms falls outside regulatory oversight.",
+            "date": "Jun 17, 2026",
+            "source": "Business Today",
+            "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/sebi-warns-investors-against-trading-unlisted-shares-on-unauthorised-platforms-537513-2026-06-17",
+            "category": "Regulatory",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "ahead-of-nse-ipo-sebi-warns-unlisted-shares-jun-2026",
+            "headline": "Ahead Of NSE IPO, SEBI Warns Investors Against Trading In Unlisted Shares Through Unauthorised Platforms",
+            "image": "assets/resources/news/ahead-of-nse-ipo-sebi-warns-unlisted-shares-jun-2026.png",
+            "summary": "Ahead of the marquee NSE IPO, SEBI emphasized that only recognised stock exchanges are authorised to provide trading venues and formal investor protection.",
+            "date": "Jun 17, 2026",
+            "source": "NDTV Profit",
+            "sourceUrl": "https://www.ndtvprofit.com/markets/ahead-of-nse-ipo-sebi-warns-investors-against-trading-in-unlisted-shares-11649346",
+            "category": "Regulatory",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "india-just-launched-weather-derivatives-on-mumbai-rain-you-can-n-11",
+            "headline": "India just launched weather derivatives on Mumbai rain — you can now trade the monsoon",
+            "image": "assets/resources/blog/b-283.jpg",
+            "summary": "Business Upturn coverage (May 20, 2026): India just launched weather derivatives on Mumbai rain — you can now trade the monsoon. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "May 20, 2026",
+            "source": "Business Upturn",
+            "sourceUrl": "https://www.businessupturn.com/finance/stock-market/india-just-launched-weather-derivatives-on-mumbai-rain-you-can-now-trade-the-monsoon/",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "trading-volumes-unlisted-shares-plunge-70-may-2026",
+            "headline": "Trading volumes in unlisted shares plunge up to 70%",
+            "image": "assets/resources/news/trading-volumes-unlisted-shares-plunge-70-may-2026.jpg",
+            "summary": "Economic Times reports secondary market unlisted share trading volumes declined 40% to 70% amid valuation resets, even as marquee names like NSE and CSK retained demand.",
+            "date": "May 14, 2026",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/trading-volumes-in-unlisted-shares-plunge-up-to-70/articleshow/131079676.cms",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "zepto-gets-sebi-nod-for-ipo-issue-size-pegged-at-rs-8-000-9-000--12",
+            "headline": "Zepto gets Sebi nod for IPO; issue size pegged at Rs 8,000-9,000 crore: sources",
+            "image": "assets/resources/blog/b-282.jpg",
+            "summary": "Economic Times coverage (May 08, 2026): Zepto gets Sebi nod for IPO; issue size pegged at Rs 8,000-9,000 crore: sources. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "May 08, 2026",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/tech/startups/zepto-secures-sebi-approval-for-ipo-sources/articleshow/130958356.cms",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "ipo-bound-nse-unlisted-shares-q4-dividend-may-2026",
+            "headline": "How IPO bound NSE's unlisted shares are faring post Q4 results, 3500% dividend",
+            "image": "assets/resources/news/ipo-bound-nse-unlisted-shares-q4-dividend-may-2026.png",
+            "summary": "IPO-bound NSE posted 19% QoQ net profit growth to Rs 2,871 crore and declared a 3500% dividend for March 2026 quarter, supporting steady unlisted share demand.",
+            "date": "May 06, 2026",
+            "source": "Business Today",
+            "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/how-ipo-bound-nses-unlisted-shares-are-faring-post-q4-results-3500-dividend-530109-2026-05-06",
+            "category": "Pre-IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sbi-mutual-fund-ipo-india-s-largest-amc-with-rs-12-7-lakh-crore--13",
+            "headline": "SBI Mutual Fund IPO: India’s largest AMC with Rs 12.7 lakh crore AUM plans D’Street foray; Check valuations, key risks",
+            "image": "assets/resources/blog/b-281.jpg",
+            "summary": "Financial Express coverage (Apr 29, 2026): SBI Mutual Fund IPO: India’s largest AMC with Rs 12.7 lakh crore AUM plans D’Street foray; Check valuations, key risks. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Apr 29, 2026",
+            "source": "Financial Express",
+            "sourceUrl": "https://www.financialexpress.com/market/ipo-news-sbi-mutual-fund-ipo-indias-largest-amc-with-rs-12-7-lakh-crore-aum-to-list-check-valuations-key-risks-4220577/",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sterlite-electric-ties-up-with-spanish-company-for-smart-cable-s-14",
+            "headline": "Sterlite electric ties up with Spanish company for smart cable systems",
+            "image": "assets/resources/blog/b-280.jpg",
+            "summary": "Economic Times coverage (Apr 23, 2026): Sterlite electric ties up with Spanish company for smart cable systems. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Apr 23, 2026",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/industry/renewables/sterlite-electric-ties-up-with-spanish-company-for-smart-cable-systems/articleshow/130450122.cms?from=mdr",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "inox-clean-energy-in-talks-for-750-million-boviet-solar-deal-to--15",
+            "headline": "Inox Clean Energy in talks for $750-million Boviet Solar deal to enter US market: Report",
+            "image": "assets/resources/blog/b-279.jpg",
+            "summary": "Moneycontrol coverage (Apr 23, 2026): Inox Clean Energy in talks for $750-million Boviet Solar deal to enter US market: Report. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Apr 23, 2026",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/inox-clean-energy-in-talks-for-750-million-boviet-solar-deal-to-enter-us-market-report-13897072.html",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "zepto-gets-in-principle-sebi-nod-for-ipo-testing-investor-appeti-16",
+            "headline": "Zepto Gets In-Principle SEBI Nod for IPO, Testing Investor Appetite | Profit Exclusive",
+            "image": "assets/resources/blog/b-277.jpg",
+            "summary": "NDTV Profit coverage (Apr 07, 2026): Zepto Gets In-Principle SEBI Nod for IPO, Testing Investor Appetite | Profit Exclusive. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Apr 07, 2026",
+            "source": "NDTV Profit",
+            "sourceUrl": "https://www.ndtvprofit.com/markets/exclusive-zepto-receives-sebi-approval-for-1-2-billion-ipo-11321978",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sbi-mutual-fund-ipo-buzz-unlisted-shares-zoom-3x-in-3-yrs-rs-1-2-17",
+            "headline": "SBI Mutual Fund IPO buzz: Unlisted shares zoom 3x in 3 yrs; Rs 1.25 lakh cr valuation eyed",
+            "image": "assets/resources/blog/b-278.jpg",
+            "summary": "Business Today coverage (Apr 07, 2026): SBI Mutual Fund IPO buzz: Unlisted shares zoom 3x in 3 yrs; Rs 1.25 lakh cr valuation eyed. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Apr 07, 2026",
+            "source": "Business Today",
+            "sourceUrl": "https://www.businesstoday.in/markets/ipo-corner/story/sbi-mutual-fund-ipo-buzz-unlisted-shares-zoom-3x-in-3-yrs-rs-125-lakh-cr-valuation-eyed-524438-2026-04-07",
+            "category": "Pre-IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "consortium-of-birla-blitzer-blackstone-and-times-of-india-emerge-18",
+            "headline": "Consortium of Birla, Blitzer, Blackstone and Times of India emerges lead contender to acquire Royal Challengers Bengaluru",
+            "image": "assets/resources/blog/b-276.jpg",
+            "summary": "Moneycontrol coverage (Mar 24, 2026): Consortium of Birla, Blitzer, Blackstone and Times of India emerges lead contender to acquire Royal Challengers Bengaluru. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Mar 24, 2026",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/companies/consortium-of-birla-blitzer-blackstone-and-others-emerges-lead-contender-to-acquire-royal-challengers-bengaluru-13869529.html",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "temasek-and-dr-ranjan-pai-backed-manipal-hospitals-files-for-meg-19",
+            "headline": "Temasek- and Dr Ranjan Pai-backed Manipal Hospitals files for mega $1 bn-plus IPO; biggest ever in Indian Healthcare.",
+            "image": "assets/resources/blog/b-275.jpg",
+            "summary": "Moneycontrol coverage (Mar 24, 2026): Temasek- and Dr Ranjan Pai-backed Manipal Hospitals files for mega $1 bn-plus IPO; biggest ever in Indian Healthcare.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Mar 24, 2026",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/manipal-health-enterprises-files-draft-papers-for-rs-8-000-crore-ipo-13869060.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "upcoming-ipos-sebi-issues-nod-to-incred-holdings-ardee-industrie-20",
+            "headline": "Upcoming IPOs: SEBI Issues Nod To InCred Holdings, Ardee Industries For Floating Public Issues.",
+            "image": "assets/resources/blog/b-274.jpg",
+            "summary": "NDTV Profit coverage (Feb 06, 2026): Upcoming IPOs: SEBI Issues Nod To InCred Holdings, Ardee Industries For Floating Public Issues.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Feb 06, 2026",
+            "source": "NDTV Profit",
+            "sourceUrl": "https://www.ndtvprofit.com/markets/upcoming-ipos-sebi-approves-incred-holdings-ardee-industries-for-floating-public-issues-10959429",
+            "category": "Regulatory",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "nse-board-approves-ipo-via-ofs-forms-a-committee-to-drive-listin-21",
+            "headline": "NSE Board approves IPO via OFS, forms a committee to drive listing process.",
+            "image": "assets/resources/blog/b-273.jpg",
+            "summary": "Economic Times coverage (Feb 06, 2026): NSE Board approves IPO via OFS, forms a committee to drive listing process.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Feb 06, 2026",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/nse-board-approves-ipo-via-ofs-forms-a-committee-to-drive-listing-process/articleshow/127993789.cms",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "nse-set-to-kick-off-ipo-process-after-sebi-nod-board-meeting-on--22",
+            "headline": "NSE set to kick off IPO process after SEBI nod, board meeting on Friday to approve financials and form IPO.",
+            "image": "assets/resources/blog/b-272.jpg",
+            "summary": "Moneycontrol coverage (Feb 03, 2026): NSE set to kick off IPO process after SEBI nod, board meeting on Friday to approve financials and form IPO.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Feb 03, 2026",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/markets/nse-set-to-kick-off-ipo-process-after-sebi-nod-board-meeting-on-friday-to-approve-financials-and-form-ipo-panel-13808244.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "blackstone-backed-bengaluru-developer-bagmane-to-soon-file-drhp--23",
+            "headline": "Blackstone-backed Bengaluru developer Bagmane to soon file DRHP for Rs 4,000 cr REIT IPO",
+            "image": "assets/resources/blog/b-271.jpg",
+            "summary": "Moneycontrol coverage (Dec 30, 2025): Blackstone-backed Bengaluru developer Bagmane to soon file DRHP for Rs 4,000 cr REIT IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Dec 30, 2025",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/blackstone-backed-bengaluru-developer-bagmane-to-soon-file-drhp-for-rs-4-000-cr-reit-ipo-13748706.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "boat-s-parent-gets-sebi-nod-for-rs-1-500-crore-ipo-24",
+            "headline": "boAt's parent gets SEBI nod for Rs 1,500-crore IPO",
+            "image": "assets/resources/blog/b-270.jpg",
+            "summary": "Moneycontrol coverage (Oct 29, 2025): boAt's parent gets SEBI nod for Rs 1,500-crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Oct 29, 2025",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/boat-s-parent-gets-sebi-nod-for-rs-1-500-crore-ipo-13639739.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "bira-91-loses-control-of-the-beer-cafe-after-lenders-kirin-holdi-25",
+            "headline": "Bira 91 loses control of The Beer Cafe after lenders, Kirin Holdings seize pledged shares",
+            "image": "assets/resources/blog/b-269.jpg",
+            "summary": "Moneycontrol coverage (Oct 29, 2025): Bira 91 loses control of The Beer Cafe after lenders, Kirin Holdings seize pledged shares. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Oct 29, 2025",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/bira-91-loses-control-of-the-beer-cafe-after-lenders-kirin-holdings-seize-pledged-shares-report-13638797.html",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "tata-capital-to-launch-2025-s-biggest-ipo-between-october-6-8-27",
+            "headline": "Tata Capital to launch 2025's biggest IPO between October 6-8",
+            "image": "assets/resources/blog/b-267.jpg",
+            "summary": "Moneycontrol coverage (Oct 03, 2025): Tata Capital to launch 2025's biggest IPO between October 6-8. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Oct 03, 2025",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/tata-capital-to-open-ipo-for-retail-investors-on-october-6-13584888.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sterlite-electric-files-ipo-paper-with-sebi-aims-to-raise-around-26",
+            "headline": "Sterlite Electric files IPO paper with SEBI; aims to raise around ₹1,500 crore",
+            "image": "assets/resources/blog/b-268.jpg",
+            "summary": "Upstox coverage (Oct 01, 2025): Sterlite Electric files IPO paper with SEBI; aims to raise around ₹1,500 crore. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Oct 01, 2025",
+            "source": "Upstox",
+            "sourceUrl": "https://upstox.com/news/market-news/ipo/sterlite-electric-files-ipo-paper-with-sebi-aims-to-raise-around-1-500-crore/article-182341/",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "video-surveillance-and-biometric-solutions-provider-transline-te-28",
+            "headline": "Video surveillance and biometric solutions provider Transline Technologies files IPO",
+            "image": "assets/resources/blog/b-266.jpg",
+            "summary": "Moneycontrol coverage (Aug 07, 2025): Video surveillance and biometric solutions provider Transline Technologies files IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Aug 07, 2025",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/video-surveillance-and-biometric-solutions-provider-transline-technologies-files-ipo-papers-13417069.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "msei-exchange-to-raise-rs-1000-crore-venture-funds-brokers-aifs--29",
+            "headline": "MSEI Exchange to raise Rs 1000 crore; venture funds, brokers, AIFs to invest",
+            "image": "assets/resources/blog/b-265.jpg",
+            "summary": "Moneycontrol coverage (Jul 08, 2025): MSEI Exchange to raise Rs 1000 crore; venture funds, brokers, AIFs to invest. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jul 08, 2025",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/markets/msei-exchange-to-raise-rs-1000-crore-venture-funds-brokers-aifs-to-invest-13245276.html",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "mcx-to-launch-electricity-futures-contract-one-day-before-nse-on-30",
+            "headline": "MCX To Launch Electricity Futures Contract One Day Before NSE On July 10",
+            "image": "assets/resources/blog/b-264.jpg",
+            "summary": "NDTV Profit coverage (Jul 08, 2025): MCX To Launch Electricity Futures Contract One Day Before NSE On July 10. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jul 08, 2025",
+            "source": "NDTV Profit",
+            "sourceUrl": "https://www.ndtvprofit.com/markets/mcx-to-launch-electricity-futures-contract-one-day-before-nse-on-july-10",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "nse-ipo-this-fiscal-unlisted-share-price-mcap-motilal-oswal-view-31",
+            "headline": "NSE IPO this fiscal? Unlisted share price, mcap, Motilal Oswal views & expected timeline",
+            "image": "assets/resources/blog/b-263.jpg",
+            "summary": "Business Today coverage (Jul 07, 2025): NSE IPO this fiscal? Unlisted share price, mcap, Motilal Oswal views & expected timeline. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jul 07, 2025",
+            "source": "Business Today",
+            "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/nse-ipo-this-fiscal-unlisted-share-price-motilal-oswal-views-expected-issue-timeline-483100-2025-07-04",
+            "category": "Pre-IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "private-power-players-brace-for-high-capex-as-maharashtra-opens--32",
+            "headline": "Private power players brace for high capex as Maharashtra opens up distribution",
+            "image": "assets/resources/blog/b-262.jpg",
+            "summary": "CNBC-TV18 coverage (Jun 27, 2025): Private power players brace for high capex as Maharashtra opens up distribution. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jun 27, 2025",
+            "source": "CNBC-TV18",
+            "sourceUrl": "https://www.cnbctv18.com/business/companies/torrent-adani-tata-mmr-discom-maharashtra-power-market-19627978.html",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "cotton-yarns-maker-shree-ram-twistex-files-draft-papers-for-ipo-33",
+            "headline": "Cotton yarns maker Shree Ram Twistex files draft papers for IPO",
+            "image": "assets/resources/blog/b-261.jpg",
+            "summary": "Moneycontrol coverage (Jun 27, 2025): Cotton yarns maker Shree Ram Twistex files draft papers for IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jun 27, 2025",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/cotton-yarns-maker-shree-ram-twistex-files-draft-papers-for-ipo-13194828.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "cordelia-cruises-plans-to-tap-capital-markets-files-draft-papers-35",
+            "headline": "Cordelia Cruises plans to tap capital markets, files draft papers for Rs 727-crore IPO.",
+            "image": "assets/resources/blog/b-259.jpg",
+            "summary": "Moneycontrol coverage (Jun 15, 2025): Cordelia Cruises plans to tap capital markets, files draft papers for Rs 727-crore IPO.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jun 15, 2025",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/cordelia-cruises-plans-to-tap-capital-markets-files-draft-papers-for-rs-727-crore-ipo-13122644.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "nbfc-hero-fincorp-gets-rs-260-crore-in-pre-ipo-round-reduces-fre-34",
+            "headline": "NBFC Hero FinCorp gets Rs 260 crore in pre-IPO round, reduces fresh issue size",
+            "image": "assets/resources/blog/b-260.jpg",
+            "summary": "Moneycontrol coverage (Jun 14, 2025): NBFC Hero FinCorp gets Rs 260 crore in pre-IPO round, reduces fresh issue size. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jun 14, 2025",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/nbfc-hero-fincorp-gets-rs-260-crore-in-pre-ipo-round-reduces-fresh-issue-size-13121533.html#google_vignette",
+            "category": "Pre-IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "the-leela-palaces-hotels-and-resorts-to-be-a-debt-free-company-p-37",
+            "headline": "The Leela Palaces Hotels and Resorts to be a debt-free company post IPO",
+            "image": "assets/resources/blog/b-257.jpg",
+            "summary": "Business Standard coverage (May 22, 2025): The Leela Palaces Hotels and Resorts to be a debt-free company post IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "May 22, 2025",
+            "source": "Business Standard",
+            "sourceUrl": "https://www.business-standard.com/markets/ipo/schloss-bangalore-to-be-debt-free-after-rs-3500-cr-ipo-says-ceo-125052101712_1.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sterlite-electric-bags-2-400-cr-in-q4-orders-fy-25-total-reaches-36",
+            "headline": "Sterlite Electric bags ₹2,400 cr in Q4 orders; FY’25 total reaches ₹7,500 cr",
+            "image": "assets/resources/blog/b-258.jpg",
+            "summary": "Economic Times coverage (May 21, 2025): Sterlite Electric bags ₹2,400 cr in Q4 orders; FY’25 total reaches ₹7,500 cr. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "May 21, 2025",
+            "source": "Economic Times",
+            "sourceUrl": "https://energy.economictimes.indiatimes.com/news/power/sterlite-electric-bags-2400-cr-in-q4-orders-fy25-total-reaches-7500-cr/121309863",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "zomato-and-temasek-backed-shiprocket-pre-files-drhp-with-sebi-fo-38",
+            "headline": "Zomato and Temasek-backed Shiprocket pre-files DRHP with Sebi for IPO",
+            "image": "assets/resources/blog/b-256.jpg",
+            "summary": "Economic Times coverage (May 21, 2025): Zomato and Temasek-backed Shiprocket pre-files DRHP with Sebi for IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "May 21, 2025",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/zomato-and-temasek-backed-shiprocket-pre-files-drhp-with-sebi-for-ipo/articleshow/121313644.cms?from=mdr",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "more-retail-plans-rs-2-000-cr-ipo-in-2026-to-aid-expansion-reduc-39",
+            "headline": "More Retail plans Rs 2,000-cr IPO in 2026 to aid expansion, reduce debt",
+            "image": "assets/resources/blog/b-255.jpg",
+            "summary": "Economic Times coverage (May 12, 2025): More Retail plans Rs 2,000-cr IPO in 2026 to aid expansion, reduce debt. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "May 12, 2025",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/more-retail-plans-rs-2000-cr-ipo-in-2026-to-aid-expansion-reduce-debt/articleshow/121110356.cms?from=mdr",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "nse-receives-in-principle-approval-from-sebi-for-electricity-der-41",
+            "headline": "NSE receives in-principle approval from Sebi for electricity derivatives",
+            "image": "assets/resources/blog/b-253.jpg",
+            "summary": "Business Standard coverage (May 07, 2025): NSE receives in-principle approval from Sebi for electricity derivatives. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "May 07, 2025",
+            "source": "Business Standard",
+            "sourceUrl": "https://www.business-standard.com/markets/news/nse-gets-sebi-nod-to-launch-electricity-derivatives-at-nascent-stage-125050701634_1.html",
+            "category": "Regulatory",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "mouri-tech-files-rs-1-500-crore-ipo-papers-details-here-42",
+            "headline": "Mouri Tech Files Rs 1,500-Crore IPO Papers; Details Here",
+            "image": "assets/resources/blog/b-252.jpg",
+            "summary": "News18 coverage (May 07, 2025): Mouri Tech Files Rs 1,500-Crore IPO Papers; Details Here. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "May 07, 2025",
+            "source": "News18",
+            "sourceUrl": "https://www.news18.com/business/ipo/mouri-tech-files-rs-1500-crore-ipo-papers-details-here-9327253.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "mufg-is-back-at-hdb-table-with-12-000-crore-cheque-43",
+            "headline": "MUFG is back at HDB table, with ₹12,000 crore cheque",
+            "image": "assets/resources/blog/b-251.jpg",
+            "summary": "Economic Times coverage (May 07, 2025): MUFG is back at HDB table, with ₹12,000 crore cheque. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "May 07, 2025",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/industry/banking/finance/banking/mufg-is-back-at-hdb-table-with-12000-crore-cheque/articleshow/120947275.cms?from=mdr",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "brookfield-backed-avaada-plans-rs-4-000-cr-ipo-for-solar-module--44",
+            "headline": "Brookfield-backed Avaada plans Rs 4,000-cr IPO for solar module manufacturing arm",
+            "image": "assets/resources/blog/b-250.jpg",
+            "summary": "Moneycontrol coverage (May 05, 2025): Brookfield-backed Avaada plans Rs 4,000-cr IPO for solar module manufacturing arm. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "May 05, 2025",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/brookfield-backed-avaada-planning-rs-4-000-cr-ipo-for-solar-module-manufacturing-arm-13013308.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "kkr-backed-incred-is-said-to-be-in-talks-with-advisers-on-rs-4-0-40",
+            "headline": "KKR-backed InCred is said to be in talks with advisers on Rs 4,000 crore IPO",
+            "image": "assets/resources/blog/b-254.jpg",
+            "summary": "Economic Times coverage (Apr 29, 2025): KKR-backed InCred is said to be in talks with advisers on Rs 4,000 crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Apr 29, 2025",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-is-said-to-be-in-talks-with-advisers-on-rs-4000-crore-ipo/articleshow/120714358.cms?from=mdr",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "philips-eyes-strong-double-digit-growth-as-india-nears-top-five--45",
+            "headline": "Philips eyes strong double-digit growth as India nears top-five market spot",
+            "image": "assets/resources/blog/b-249.jpg",
+            "summary": "Business Standard coverage (Apr 29, 2025): Philips eyes strong double-digit growth as India nears top-five market spot. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Apr 29, 2025",
+            "source": "Business Standard",
+            "sourceUrl": "https://www.business-standard.com/companies/news/philips-eyes-strong-double-digit-growth-as-india-nears-top-five-market-spot-125042901292_1.html",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "airport-lounge-player-travel-food-services-gets-sebi-nod-for-rs--46",
+            "headline": "Airport lounge player Travel Food Services gets Sebi nod for Rs 2,000 crore IPO",
+            "image": "assets/resources/blog/b-248.jpg",
+            "summary": "Economic Times coverage (Apr 29, 2025): Airport lounge player Travel Food Services gets Sebi nod for Rs 2,000 crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Apr 29, 2025",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/airport-lounge-player-travel-food-services-gets-sebi-nod-for-rs-2000-crore-ipo/articleshow/120731145.cms?from=mdr",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sael-waste-to-energy-firm-plans-ipo-in-2024-47",
+            "headline": "SAEL: Waste-to-Energy Firm Plans IPO in 2024",
+            "image": "assets/resources/blog/b-247.jpg",
+            "summary": "Rediff coverage (Apr 13, 2025): SAEL: Waste-to-Energy Firm Plans IPO in 2024. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Apr 13, 2025",
+            "source": "Rediff",
+            "sourceUrl": "https://money.rediff.com/news/market/sael-waste-to-energy-firm-plans-ipo-in-2024/25086520250413",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "tata-capital-files-confidential-drhp-for-mega-rs-15-000-crore-ip-48",
+            "headline": "Tata Capital files confidential DRHP for mega Rs 15,000 crore IPO",
+            "image": "assets/resources/blog/b-246.jpg",
+            "summary": "Economic Times coverage (Apr 05, 2025): Tata Capital files confidential DRHP for mega Rs 15,000 crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Apr 05, 2025",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-capital-files-confidential-drhp-for-mega-rs-15000-crore-ipo/articleshow/120004691.cms",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "kkr-may-get-exit-window-as-logistics-portfolio-firm-revives-ipo--49",
+            "headline": "KKR May Get Exit Window as Logistics Portfolio Firm Revives IPO Plan",
+            "image": "assets/resources/blog/b-245.jpg",
+            "summary": "VCCircle coverage (Apr 03, 2025): KKR May Get Exit Window as Logistics Portfolio Firm Revives IPO Plan. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Apr 03, 2025",
+            "source": "VCCircle",
+            "sourceUrl": "https://www.vccircle.com/kkrmay-get-an-exit-window-as-logistics-portfolio-firm-revives-ipo-plan",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "how-hdfc-real-s-estate-pe-unit-valued-mumbai-developer-runwal-in-50",
+            "headline": "How HDFC Real's Estate PE Unit Valued Mumbai Developer runwal in Pre-Ipo Deal.",
+            "image": "assets/resources/blog/b-244.jpg",
+            "summary": "VCCircle coverage (Apr 02, 2025): How HDFC Real's Estate PE Unit Valued Mumbai Developer runwal in Pre-Ipo Deal.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Apr 02, 2025",
+            "source": "VCCircle",
+            "sourceUrl": "https://www.vccircle.com/howhdfc-s-real-estate-pe-unit-valued-mumbai-developer-runwal-in-pre-ipo-deal",
+            "category": "Pre-IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sterlite-power-bags-transmission-project-to-evacuate-4-5-gw-rene-51",
+            "headline": "Sterlite Power bags transmission project to evacuate 4.5 GW renewable energy",
+            "image": "assets/resources/blog/b-243.jpg",
+            "summary": "Mercom India coverage (Apr 01, 2025): Sterlite Power bags transmission project to evacuate 4.5 GW renewable energy. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Apr 01, 2025",
+            "source": "Mercom India",
+            "sourceUrl": "https://www.mercomindia.com/sterlite-power-bags-transmission-project-to-evacuate-4-5-gw-renewable-energy",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "studds-ipo-helmet-maker-retries-market-debut-after-seven-years-52",
+            "headline": "Studds IPO: Helmet maker retries market debut after seven years",
+            "image": "assets/resources/blog/b-242.jpg",
+            "summary": "NDTV Profit coverage (Mar 27, 2025): Studds IPO: Helmet maker retries market debut after seven years. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Mar 27, 2025",
+            "source": "NDTV Profit",
+            "sourceUrl": "https://www.ndtvprofit.com/markets/studds-ipo-helmet-maker-retries-market-debut-after-seven-years",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "excelsoft-esds-software-to-file-drhp-this-week-to-raise-upto-rs--53",
+            "headline": "Excelsoft ESDS Software to file DRHP this week to raise upto Rs 700 crore through IPO",
+            "image": "assets/resources/blog/b-241.jpg",
+            "summary": "Economic Times coverage (Mar 23, 2025): Excelsoft ESDS Software to file DRHP this week to raise upto Rs 700 crore through IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Mar 23, 2025",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/esds-software-to-file-drhp-this-week-to-raise-upto-rs-700-crore-through-ipo/articleshow/119381085.cms",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "excelsoft-technologies-plans-to-raise-rs-700-crore-via-ipo-files-54",
+            "headline": "Excelsoft Technologies plans to raise Rs 700 crore via IPO, files draft papers with SEBI",
+            "image": "assets/resources/blog/b-240.jpg",
+            "summary": "Moneycontrol coverage (Mar 01, 2025): Excelsoft Technologies plans to raise Rs 700 crore via IPO, files draft papers with SEBI. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Mar 01, 2025",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/excelsoft-technologies-plans-to-raise-rs-700-crore-via-ipo-files-draft-papers-with-sebi-12953889.html/amp",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sterlite-power-unveils-2-new-corporate-brands-resonia-and-sterli-55",
+            "headline": "Sterlite Power unveils 2 new corporate brands Resonia and Sterlite",
+            "image": "assets/resources/blog/b-239.jpg",
+            "summary": "Times of India coverage (Feb 24, 2025): Sterlite Power unveils 2 new corporate brands Resonia and Sterlite. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Feb 24, 2025",
+            "source": "Times of India",
+            "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/sterlite-power-unveils-2-new-corporate-brands-resonia-and-sterlite/amp_articleshow/118530572.cms",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "nsdl-aims-to-launch-rs-3-000-cr-ipo-by-next-month-official-56",
+            "headline": "NSDL aims to launch Rs 3,000-cr IPO by next month: Official",
+            "image": "assets/resources/blog/b-238.jpg",
+            "summary": "Moneycontrol coverage (Feb 20, 2025): NSDL aims to launch Rs 3,000-cr IPO by next month: Official. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Feb 20, 2025",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/nsdl-aims-to-launch-rs-3-000-cr-ipo-by-next-month-official-12946735.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "a-name-change-takes-the-fizz-out-of-bira-s-earnings-57",
+            "headline": "A name change takes the fizz out of Bira's earnings",
+            "image": "assets/resources/blog/b-237.jpg",
+            "summary": "Economic Times coverage (Feb 17, 2025): A name change takes the fizz out of Bira's earnings. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Feb 17, 2025",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/industry/cons-products/liquor/a-name-change-takes-the-fizz-out-of-biras-earnings/articleshow/118308497.cms?from=mdr",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "ncdex-diversifies-beyond-agri-enters-equity-derivatives-with-rs--58",
+            "headline": "NCDEX diversifies beyond agri, enters equity & derivatives with Rs 400-600 crore investment",
+            "image": "assets/resources/blog/b-236.jpg",
+            "summary": "Moneycontrol coverage (Feb 13, 2025): NCDEX diversifies beyond agri, enters equity & derivatives with Rs 400-600 crore investment. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Feb 13, 2025",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/markets/ncdex-diversifies-beyond-agri-enters-equity-derivatives-with-rs-400-600-crore-investment-12939093.html",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sterlite-power-wins-rs-2-250-crore-orders-in-q3fy25-59",
+            "headline": "Sterlite Power wins Rs.2,250 crore orders in Q3FY25",
+            "image": "assets/resources/blog/b-235.jpg",
+            "summary": "TND India coverage (Feb 11, 2025): Sterlite Power wins Rs.2,250 crore orders in Q3FY25. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Feb 11, 2025",
+            "source": "TND India",
+            "sourceUrl": "https://www.tndindia.com/sterlite-power-wins-rs-2250-crore-orders-in-q3fy25/amp/",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "hero-future-gears-up-for-rs-3-500-crore-ipo-60",
+            "headline": "Hero Future Gears up for Rs 3,500 crore IPO",
+            "image": "assets/resources/blog/b-234.jpg",
+            "summary": "Economic Times coverage (Jan 29, 2025): Hero Future Gears up for Rs 3,500 crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jan 29, 2025",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/hero-future-gears-up-for-rs-3500-crore-ipo/articleshow/117660710.cms?from=mdr",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sebi-approves-ipo-papers-of-hexaware-pmea-solar-scoda-tubes-ajax-61",
+            "headline": "SEBI approves IPO papers of Hexaware, PMEA Solar, Scoda Tubes, Ajax Engg, All Time Plastics, Vikran Engineering.",
+            "image": "assets/resources/blog/b-233.jpg",
+            "summary": "Moneycontrol coverage (Jan 20, 2025): SEBI approves IPO papers of Hexaware, PMEA Solar, Scoda Tubes, Ajax Engg, All Time Plastics, Vikran Engineering.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jan 20, 2025",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/sebi-approves-ipo-papers-of-hexaware-pmea-solar-scoda-tubes-ajax-engg-all-time-plastics-vikran-engineering-12914950.html/amp",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "frick-india-mayekawa-forge-strategic-partnership-to-drive-energy-62",
+            "headline": "Frick India & Mayekawa Forge Strategic Partnership to Drive Energy-Efficient Industrial Reg. Solution India",
+            "image": "assets/resources/blog/b-232.jpg",
+            "summary": "LiveMint coverage (Jan 16, 2025): Frick India & Mayekawa Forge Strategic Partnership to Drive Energy-Efficient Industrial Reg. Solution India. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jan 16, 2025",
+            "source": "LiveMint",
+            "sourceUrl": "https://www.livemint.com/brand-stories/frick-india-mayekawa-forge-strategic-partnership-to-drive-energy-efficient-industrial-refrigeration-solution-in-in-11737017800959.html",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "zepto-receives-nclt-approval-to-reverse-flip-to-india-ahead-of-i-63",
+            "headline": "Zepto receives NCLT approval to reverse flip to India ahead of IPO this year.",
+            "image": "assets/resources/blog/b-231.jpg",
+            "summary": "Moneycontrol coverage (Jan 13, 2025): Zepto receives NCLT approval to reverse flip to India ahead of IPO this year.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jan 13, 2025",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/startup/zepto-receives-nclt-approval-to-reverse-flip-to-india-ahead-of-ipo-this-year-12908651.html",
+            "category": "Regulatory",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "credila-financial-services-files-pre-filed-drhp-with-sebi-to-rai-64",
+            "headline": "Credila Financial Services files pre-filed DRHP with SEBI to raise funds via IPO",
+            "image": "assets/resources/blog/b-230.jpg",
+            "summary": "Moneycontrol coverage (Dec 28, 2024): Credila Financial Services files pre-filed DRHP with SEBI to raise funds via IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Dec 28, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/credila-financial-services-files-pre-filed-drhp-with-sebi-to-raise-funds-via-ipo-12899352.html/amp",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "bollywood-ashish-kacholia-backed-lotus-developers-files-draft-pa-65",
+            "headline": "Bollywood Ashish Kacholia-backed Lotus Developers files draft papers to raise Rs 792cr.",
+            "image": "assets/resources/blog/b-229.jpg",
+            "summary": "Moneycontrol coverage (Dec 25, 2024): Bollywood Ashish Kacholia-backed Lotus Developers files draft papers to raise Rs 792cr.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Dec 25, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/bollywood-stars-and-ashish-kacholia-backed-lotus-developers-files-draft-papers-to-raise-rs-792-crore-via-ipo-12897589.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "staragri-files-papers-to-raise-450-cr-via-ipo-66",
+            "headline": "StarAgri files papers to raise ₹450 cr via IPO",
+            "image": "assets/resources/blog/b-228.jpg",
+            "summary": "The Hindu BusinessLine coverage (Dec 13, 2024): StarAgri files papers to raise ₹450 cr via IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Dec 13, 2024",
+            "source": "The Hindu BusinessLine",
+            "sourceUrl": "https://www.thehindubusinessline.com/markets/staragri-files-papers-to-raise-450-cr-via-ipo/article68981643.ece",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sterlite-power-raises-rs-725-crore-to-fuel-gps-business-expansio-67",
+            "headline": "Sterlite Power raises Rs 725 crore to fuel GPS business expansion",
+            "image": "assets/resources/blog/b-227.jpg",
+            "summary": "Business Standard coverage (Dec 12, 2024): Sterlite Power raises Rs 725 crore to fuel GPS business expansion. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Dec 12, 2024",
+            "source": "Business Standard",
+            "sourceUrl": "https://www.business-standard.com/companies/news/sterlite-power-raises-rs-725-crore-from-gef-capital-enam-holdings-124121201048_1.html",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "jewellery-retailer-bluestone-s-board-clears-ipo-proposal-68",
+            "headline": "Jewellery retailer Bluestone’s board clears IPO proposal",
+            "image": "assets/resources/blog/b-226.jpg",
+            "summary": "Economic Times coverage (Dec 06, 2024): Jewellery retailer Bluestone’s board clears IPO proposal. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Dec 06, 2024",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/tech/funding/jewellery-retailer-bluestone-plans-to-raise-rs-1000-crore-in-fresh-capital/articleshow/116015877.cms",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "tata-projects-may-list-in-18-months-to-get-fit-on-cash-front-by--69",
+            "headline": "Tata Projects may list in 18 months, to get fit on cash front by then: CEO",
+            "image": "assets/resources/blog/b-225.jpg",
+            "summary": "Economic Times coverage (Dec 05, 2024): Tata Projects may list in 18 months, to get fit on cash front by then: CEO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Dec 05, 2024",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-projects-plans-ipo-in-18-months-to-get-fit-on-cash-front-by-then-ceo/articleshow/115988611.cms?from=mdr",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "at-12-bn-brand-value-ipl-is-star-among-sports-leagues-70",
+            "headline": "At $12 bn brand value, IPL is star among sports leagues",
+            "image": "assets/resources/blog/b-224.jpg",
+            "summary": "Economic Times coverage (Dec 04, 2024): At $12 bn brand value, IPL is star among sports leagues. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Dec 04, 2024",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/news/sports/at-12-bn-brand-value-ipl-is-star-among-sports-leagues/articleshow/115946822.cms?from=mdr",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "swiggy-revenue-jumps-40-to-rs-6-300-crore-in-h1fy25-says-prosus-71",
+            "headline": "Swiggy revenue jumps 40% to Rs 6,300 crore in H1FY25, says Prosus",
+            "image": "assets/resources/blog/b-223.jpg",
+            "summary": "Moneycontrol coverage (Dec 02, 2024): Swiggy revenue jumps 40% to Rs 6,300 crore in H1FY25, says Prosus. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Dec 02, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/startup/swiggy-revenue-jumps-40-to-rs-6300-crore-in-h1fy25-says-prosus-12881156.html",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "pag-to-acquire-manjushree-technopack-for-8-400-crore-74",
+            "headline": "PAG to acquire Manjushree Technopack for ₹8,400 crore",
+            "image": "assets/resources/blog/b-220.jpg",
+            "summary": "The Hindu BusinessLine coverage (Nov 22, 2024): PAG to acquire Manjushree Technopack for ₹8,400 crore. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Nov 22, 2024",
+            "source": "The Hindu BusinessLine",
+            "sourceUrl": "https://www.thehindubusinessline.com/companies/pag-to-acquire-manjushree-technopack-for-8400-crore/article68897938.ece",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "infravision-sterlite-power-boost-india-s-transmission-infrastruc-73",
+            "headline": "Infravision, Sterlite Power Boost India's Transmission Infrastructure",
+            "image": "assets/resources/blog/b-221.jpg",
+            "summary": "SMEStreet coverage (Nov 15, 2024): Infravision, Sterlite Power Boost India's Transmission Infrastructure. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Nov 15, 2024",
+            "source": "SMEStreet",
+            "sourceUrl": "https://smestreet.in/sectors/infravision-sterlite-power-boost-indias-transmission-infrastructure-7582382s",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "exclusive-ola-moves-closer-to-ipo-sets-egm-for-nov-14-72",
+            "headline": "Exclusive: Ola moves closer to IPO, sets EGM for Nov 14",
+            "image": "assets/resources/blog/b-222.jpg",
+            "summary": "Entrackr coverage (Nov 10, 2024): Exclusive: Ola moves closer to IPO, sets EGM for Nov 14. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Nov 10, 2024",
+            "source": "Entrackr",
+            "sourceUrl": "https://entrackr.com/exclusive/exclusive-ola-moves-closer-to-ipo-sets-egm-for-nov-14-7569252",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "swiggy-sets-ipo-price-band-between-rs-371-390-per-share-75",
+            "headline": "Swiggy sets IPO price band between Rs 371-390 per share",
+            "image": "assets/resources/blog/b-219.jpg",
+            "summary": "Economic Times coverage (Oct 29, 2024): Swiggy sets IPO price band between Rs 371-390 per share. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Oct 29, 2024",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/tech/startups/swiggy-sets-ipo-price-band-between-rs-371-390-per-share/articleshow/114693097.cms",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "swiggy-cuts-ipo-valuation-to-12-5-bn-13-5-bn-due-to-market-volat-76",
+            "headline": "Swiggy cuts IPO valuation to $12.5 bn-$13.5 bn due to market volatility: Report",
+            "image": "assets/resources/blog/b-218.jpg",
+            "summary": "Moneycontrol coverage (Oct 24, 2024): Swiggy cuts IPO valuation to $12.5 bn-$13.5 bn due to market volatility: Report. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Oct 24, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/startup/swiggy-cuts-valuation-target-for-ipo-to-12-5-billion-13-5-billion-due-to-market-volatility-report-12850238.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "hyundai-swiggy-ntpc-green-energy-among-cos-looking-to-raise-sixt-77",
+            "headline": "Hyundai, Swiggy, NTPC Green Energy among cos looking to raise Sixty cr in Oct-Nov.",
+            "image": "assets/resources/blog/b-217.jpg",
+            "summary": "Moneycontrol coverage (Sep 29, 2024): Hyundai, Swiggy, NTPC Green Energy among cos looking to raise Sixty cr in Oct-Nov.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Sep 29, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/ipo-rush-hyundai-swiggy-ntpc-green-energy-among-cos-looking-to-raise-rs-60000-cr-in-oct-nov-12831809.html",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "property-share-files-for-353-cr-ipo-for-india-s-first-sm-reit-sc-78",
+            "headline": "Property Share files for ₹353-cr IPO for India's first SM REIT scheme",
+            "image": "assets/resources/blog/b-216.jpg",
+            "summary": "Hindustan Times coverage (Sep 28, 2024): Property Share files for ₹353-cr IPO for India's first SM REIT scheme. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Sep 28, 2024",
+            "source": "Hindustan Times",
+            "sourceUrl": "https://www.hindustantimes.com/real-estate/property-share-files-for-rs-353-cr-ipo-for-indias-first-sm-reit-scheme-101727539322511.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sterlite-power-gets-green-light-for-demerger-to-split-into-two-e-79",
+            "headline": "Sterlite Power gets green light for demerger, to split into two entities",
+            "image": "assets/resources/blog/b-215.jpg",
+            "summary": "Economic Times coverage (Sep 24, 2024): Sterlite Power gets green light for demerger, to split into two entities. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Sep 24, 2024",
+            "source": "Economic Times",
+            "sourceUrl": "https://energy.economictimes.indiatimes.com/news/power/sterlite-power-gets-green-light-for-demerger-to-split-into-two-entities/110363827",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "india-s-power-sector-has-potential-of-rs-40-trillion-investment--80",
+            "headline": "India's power sector has potential of Rs 40 trillion investment next decade: Motilal Oswal",
+            "image": "assets/resources/blog/b-214.jpg",
+            "summary": "ANI News coverage (Sep 24, 2024): India's power sector has potential of Rs 40 trillion investment next decade: Motilal Oswal. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Sep 24, 2024",
+            "source": "ANI News",
+            "sourceUrl": "https://www.aninews.in/news/business/indias-power-sector-has-potential-of-rs-40-trillion-investment-over-next-decade-motilal-oswal20240924131449/#:~:text=Like%20China%2C%20Motilal%20Oswal%20believes,in%20the%20past%20two%20decades",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "ntpc-green-energy-to-launch-10-000-crore-ipo-early-nov-plans-roa-81",
+            "headline": "NTPC Green Energy to launch 10,000-crore IPO early Nov.plans roadshows in India & abroad",
+            "image": "assets/resources/blog/b-213.jpg",
+            "summary": "Moneycontrol coverage (Sep 23, 2024): NTPC Green Energy to launch 10,000-crore IPO early Nov.plans roadshows in India & abroad. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Sep 23, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/ntpc-green-energy-to-launch-rs-10000-crore-ipo-in-early-november-plans-roadshows-in-india-and-abroad-12827901.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "leela-palaces-to-file-for-rs-5-000-cr-ipo-soon-biggest-ever-in-h-82",
+            "headline": "Leela Palaces to file for Rs 5,000-cr IPO soon; biggest ever in hotel segment",
+            "image": "assets/resources/blog/b-212.jpg",
+            "summary": "Moneycontrol coverage (Sep 20, 2024): Leela Palaces to file for Rs 5,000-cr IPO soon; biggest ever in hotel segment. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Sep 20, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/brookfield-backed-the-leela-palaces-to-file-for-rs-5000-cr-ipo-soon-biggest-ever-in-hotel-segment-12826524.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "oyo-projects-three-fold-rise-in-fy25-pat-at-rs-700-cr-83",
+            "headline": "OYO projects three-fold rise in FY25 PAT at Rs 700 cr.",
+            "image": "assets/resources/blog/b-211.jpg",
+            "summary": "Zee Business coverage (Aug 28, 2024): OYO projects three-fold rise in FY25 PAT at Rs 700 cr.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Aug 28, 2024",
+            "source": "Zee Business",
+            "sourceUrl": "https://www.zeebiz.com/companies/news-oyo-projects-three-fold-rise-in-fy25-pat-at-rs-700-cr-311448",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "solar-panel-maker-waaree-energies-ipo-delayed-over-deemed-public-84",
+            "headline": "Solar panel maker Waaree Energies’ IPO delayed over deemed public non-compliance.",
+            "image": "assets/resources/blog/b-210.jpg",
+            "summary": "Moneycontrol coverage (Aug 27, 2024): Solar panel maker Waaree Energies’ IPO delayed over deemed public non-compliance.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Aug 27, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/indias-biggest-solar-panel-maker-waaree-energies-ipo-delayed-over-deemed-public-offer-non-compliance-12808038.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "ipo-bound-mobikwik-in-the-black-for-fy24-with-rs-14-crore-profit-85",
+            "headline": "IPO-bound MobiKwik in the black for FY24 with Rs 14 crore profit.",
+            "image": "assets/resources/blog/b-209.jpg",
+            "summary": "Moneycontrol coverage (Aug 20, 2024): IPO-bound MobiKwik in the black for FY24 with Rs 14 crore profit.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Aug 20, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/technology/ipo-bound-mobikwik-in-the-black-for-fy24-with-rs-14-crore-profit-article-12802029.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "oyo-clocks-first-ever-annual-profit-of-rs-229-crore-in-fy24-86",
+            "headline": "OYO clocks first-ever annual profit of Rs 229 crore in FY24",
+            "image": "assets/resources/blog/b-208.jpg",
+            "summary": "Moneycontrol coverage (Aug 13, 2024): OYO clocks first-ever annual profit of Rs 229 crore in FY24. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Aug 13, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/technology/oyo-clocks-first-ever-annual-profit-of-rs-229-crore-in-fy24-article-12796387.html",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "reliance-retail-ipo-on-the-cards-isha-ambani-s-company-bags-big--87",
+            "headline": "Reliance Retail IPO on the cards? Isha Ambani’s company bags BIG funding from parent RIL – BIGGEST in 10 yrs",
+            "image": "assets/resources/blog/b-207.jpg",
+            "summary": "MSN Money coverage (Aug 13, 2024): Reliance Retail IPO on the cards? Isha Ambani’s company bags BIG funding from parent RIL – BIGGEST in 10 yrs. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Aug 13, 2024",
+            "source": "MSN Money",
+            "sourceUrl": "https://www.msn.com/en-in/money/topstories/reliance-retail-ipo-on-the-cards-isha-ambani-s-company-bags-big-funding-from-parent-ril-biggest-in-10-yrs/ar-AA1oId8b?ocid=msedgntp&pc=U531&cvid=408d43578ab04dfd9e64388be60930c1&ei=36",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "check-how-much-money-sachin-tendulkar-made-from-firstcry-listing-88",
+            "headline": "Check how much money Sachin Tendulkar made from FirstCry listing; Ratan Tata earns 5-7x returns in IPO",
+            "image": "assets/resources/blog/b-206.jpg",
+            "summary": "Moneycontrol coverage (Aug 13, 2024): Check how much money Sachin Tendulkar made from FirstCry listing; Ratan Tata earns 5-7x returns in IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Aug 13, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/markets/check-how-much-money-sachin-tendulkar-made-from-firstcry-listing-ratan-tata-earns-5-7x-returns-in-ipo-12795684.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "waaree-energies-bags-90-mw-solar-module-order-for-bikaner-projec-90",
+            "headline": "Waaree Energies bags 90 MW solar module order for Bikaner project",
+            "image": "assets/resources/blog/b-204.jpg",
+            "summary": "Economic Times coverage (Aug 13, 2024): Waaree Energies bags 90 MW solar module order for Bikaner project. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Aug 13, 2024",
+            "source": "Economic Times",
+            "sourceUrl": "https://energy.economictimes.indiatimes.com//news/renewable/waaree-energies-bags-90-mw-solar-module-order-for-bikaner-project/112495737",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "oyo-valuation-crashes-over-75-in-new-funding-89",
+            "headline": "Oyo valuation crashes over 75% in new funding",
+            "image": "assets/resources/blog/b-205.jpg",
+            "summary": "TechCrunch coverage (Aug 11, 2024): Oyo valuation crashes over 75% in new funding. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Aug 11, 2024",
+            "source": "TechCrunch",
+            "sourceUrl": "https://techcrunch.com/2024/08/11/oyo-valuation-crashes-over-75-in-new-funding/?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS91cmw_cT1odHRwcyUzQSUyRiUyRnRlY2hjcnVuY2guY29tJTJGMjAyNCUyRjA4JTJGMTElMkZveW8tdmFsdWF0aW9uLWNyYXNoZXMtb3Zlci03NS1pbi1uZXctZnVuZGluZyUyRiZzYT1VJnNxaT0yJnZlZD0yYWhVS0V3ajItb0hPc1BLSEF4WHNTV3dHSFhDck5yQVFyX29ES0FCNkJBZ2dFQUUmdXNnPUFPdlZhdzNVS1pqcjdFMEhsUzhobElnRWxFMTE&guce_referrer_sig=AQAAAJM7aoWILhtonaTGl6j_ot5WFnutcLmpgPRjO4jwewilQ3y9nXNN4CBqSWRA_y783Q9o9qBDXqmHjOJi9t8C5OpsnszxebIlJVT3b-I2p1KCCx_6Rhs7wiOEEd7nwgQ_SVNX9KXG2K6eOu3U5I6F6rgXPZ-Vrmjrj28VF7qo3oNY",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sterlite-power-records-rs-1-500-crore-new-orders-in-q1fy25-92",
+            "headline": "Sterlite Power records Rs.1,500-crore new orders in Q1FY25",
+            "image": "assets/resources/blog/b-202.jpg",
+            "summary": "TND India coverage (Aug 07, 2024): Sterlite Power records Rs.1,500-crore new orders in Q1FY25. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Aug 07, 2024",
+            "source": "TND India",
+            "sourceUrl": "https://www.tndindia.com/sterlite-power-records-rs-1500-crore-new-orders-in-q1fy25/",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "studds-accessories-re-ignites-plans-for-ipo-91",
+            "headline": "Studds Accessories re-ignites plans for IPO",
+            "image": "assets/resources/blog/b-203.jpg",
+            "summary": "The Hindu BusinessLine coverage (Aug 04, 2024): Studds Accessories re-ignites plans for IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Aug 04, 2024",
+            "source": "The Hindu BusinessLine",
+            "sourceUrl": "https://www.thehindubusinessline.com/markets/studds-accessories-re-ignites-plans-for-ipo/article68484430.ece",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "ipo-bound-transrail-lighting-ashish-kacholia-shubham-bansal-vino-93",
+            "headline": "IPO-bound Transrail Lighting: Ashish Kacholia, Shubham Bansal, Vinod Sethi among 9 investors investing Rs 65 cr",
+            "image": "assets/resources/blog/b-201.jpg",
+            "summary": "Moneycontrol coverage (Jul 25, 2024): IPO-bound Transrail Lighting: Ashish Kacholia, Shubham Bansal, Vinod Sethi among 9 investors investing Rs 65 cr. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jul 25, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/ipo-bound-transrail-lighting-ashish-kacholia-shubham-bansal-vinod-sethi-among-9-investors-investing-rs-65-cr-12778485.html/amp",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "iffco-launches-campaign-to-promote-nano-fertilisers-94",
+            "headline": "IFFCO launches campaign to promote nano fertilisers",
+            "image": "assets/resources/blog/b-200.jpg",
+            "summary": "ThePrint coverage (Jul 02, 2024): IFFCO launches campaign to promote nano fertilisers. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jul 02, 2024",
+            "source": "ThePrint",
+            "sourceUrl": "https://theprint.in/economy/iffco-launches-campaign-to-promote-nano-fertilisers/2157467/",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "capgemini-to-invest-1-000-crore-in-its-new-facility-in-chennai-95",
+            "headline": "Capgemini to invest ₹1,000 crore in its new facility in Chennai",
+            "image": "assets/resources/blog/b-199.jpg",
+            "summary": "The Hindu BusinessLine coverage (Jul 02, 2024): Capgemini to invest ₹1,000 crore in its new facility in Chennai. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jul 02, 2024",
+            "source": "The Hindu BusinessLine",
+            "sourceUrl": "https://www.thehindubusinessline.com/info-tech/capgemini-to-invest-1000-crore-in-its-new-facility-in-chennai/article68359059.ece",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "waaree-energies-supplies-68-mw-of-solar-modules-for-mahagenco-pr-96",
+            "headline": "Waaree Energies Supplies 68 MW of Solar Modules for Mahagenco Project",
+            "image": "assets/resources/blog/b-198.jpg",
+            "summary": "Economic Times coverage (Jun 11, 2024): Waaree Energies Supplies 68 MW of Solar Modules for Mahagenco Project. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jun 11, 2024",
+            "source": "Economic Times",
+            "sourceUrl": "https://energy.economictimes.indiatimes.com/news/renewable/waaree-energies-supplies-68-mw-of-solar-modules-for-mahagenco-project/110903084",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "tata-motors-fin-to-merge-with-tata-capital-via-nclt-scheme-of-ar-97",
+            "headline": "Tata Motors Fin to merge with Tata Capital via NCLT scheme of arrangement",
+            "image": "assets/resources/blog/b-197.jpg",
+            "summary": "Business Standard coverage (Jun 04, 2024): Tata Motors Fin to merge with Tata Capital via NCLT scheme of arrangement. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jun 04, 2024",
+            "source": "Business Standard",
+            "sourceUrl": "https://www.business-standard.com/companies/news/tata-motors-fin-to-merge-with-tata-capital-via-nclt-scheme-of-arrangement-124060401614_1.html",
+            "category": "Regulatory",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "hero-fincorp-approves-rs-4-000-crore-ipo-with-fresh-issue-and-of-98",
+            "headline": "Hero FinCorp approves Rs 4,000 crore IPO with fresh issue and offer for sale",
+            "image": "assets/resources/blog/b-196.jpg",
+            "summary": "Moneycontrol coverage (May 30, 2024): Hero FinCorp approves Rs 4,000 crore IPO with fresh issue and offer for sale. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "May 30, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/hero-fincorp-approves-rs-4000-crore-ipo-with-fresh-issue-and-offer-for-sale-12736392.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sterlite-power-to-build-4-billion-transmission-assets-in-jv-with-99",
+            "headline": "Sterlite Power To Build $4-Billion Transmission Assets In JV With GIC, Says MD",
+            "image": "assets/resources/blog/b-195.jpg",
+            "summary": "NDTV Profit coverage (May 29, 2024): Sterlite Power To Build $4-Billion Transmission Assets In JV With GIC, Says MD. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "May 29, 2024",
+            "source": "NDTV Profit",
+            "sourceUrl": "https://www.ndtvprofit.com/business/sterlite-power-to-build-4-billion-transmission-assets-in-jv-with-gic-says-md",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "shriram-life-insurance-posts-158-crore-pat-in-fy24-100",
+            "headline": "Shriram Life Insurance posts ₹158-crore PAT in FY24",
+            "image": "assets/resources/blog/b-194.jpg",
+            "summary": "The Hindu BusinessLine coverage (May 23, 2024): Shriram Life Insurance posts ₹158-crore PAT in FY24. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "May 23, 2024",
+            "source": "The Hindu BusinessLine",
+            "sourceUrl": "https://www.thehindubusinessline.com/money-and-banking/shriram-life-insurance-results-pat-rises-to-158-crore-in-fy24-total-premium-income-surges-38/article68208332.ece",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "niva-bupa-likely-to-file-ipo-drhp-with-sebi-by-early-june-to-rai-104",
+            "headline": "Niva Bupa likely to file IPO DRHP with Sebi by early June to raise up to Rs 3,000 cr: CNBC-TV18",
+            "image": "assets/resources/blog/b-190.jpg",
+            "summary": "Moneycontrol coverage (May 21, 2024): Niva Bupa likely to file IPO DRHP with Sebi by early June to raise up to Rs 3,000 cr: CNBC-TV18. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "May 21, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/niva-bupa-likely-to-file-ipo-drhp-with-sebi-by-early-june-to-raise-up-to-rs-3000-cr-cnbc-tv18-12728221.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "carlyle-promoted-hexaware-picks-5-i-banks-for-mega-ipo-at-5-6-bn-103",
+            "headline": "Carlyle-promoted Hexaware picks 5 i-banks for mega IPO at $5-6-bn valuation, India's biggest in IT services since TCS",
+            "image": "assets/resources/blog/b-191.jpg",
+            "summary": "Moneycontrol coverage (May 14, 2024): Carlyle-promoted Hexaware picks 5 i-banks for mega IPO at $5-6-bn valuation, India's biggest in IT services since TCS. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "May 14, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/carlye-promoted-hexaware-picks-5-i-banks-for-mega-ipo-at-5-6-bn-valuation-indias-biggest-in-it-services-since-tcs-12721605.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "hillhouse-said-to-consider-india-ipo-for-home-appliance-maker-102",
+            "headline": "Hillhouse said to consider India IPO for home appliance maker",
+            "image": "assets/resources/blog/b-192.jpg",
+            "summary": "Moneycontrol coverage (May 03, 2024): Hillhouse said to consider India IPO for home appliance maker. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "May 03, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/hillhouse-said-to-consider-india-ipo-for-home-appliance-maker-12714097.html/amp",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sterlite-power-bags-projects-worth-rs-2-500-crore-in-q4-101",
+            "headline": "Sterlite Power bags projects worth Rs 2,500 crore in Q4",
+            "image": "assets/resources/blog/b-193.jpg",
+            "summary": "Moneycontrol coverage (Apr 30, 2024): Sterlite Power bags projects worth Rs 2,500 crore in Q4. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Apr 30, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/sterlite-power-bags-projects-worth-rs-2500-crore-in-q4-12711471.html",
+            "category": "Market Updates",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sterlite-power-transmission-may-consider-listing-post-demerger-m-106",
+            "headline": "Sterlite Power Transmission may consider listing post demerger: MD",
+            "image": "assets/resources/blog/b-188.jpg",
+            "summary": "Moneycontrol coverage (Mar 27, 2024): Sterlite Power Transmission may consider listing post demerger: MD. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Mar 27, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/companies/sterlite-power-gic-seal-jv-for-india-power-transmission-platform-12532301.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "pn-gadgil-jewellers-files-drhp-with-sebi-for-rs-1-100-crore-ipo-107",
+            "headline": "PN Gadgil Jewellers files DRHP with Sebi for Rs 1,100-crore IPO",
+            "image": "assets/resources/blog/b-187.jpg",
+            "summary": "Economic Times coverage (Mar 27, 2024): PN Gadgil Jewellers files DRHP with Sebi for Rs 1,100-crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Mar 27, 2024",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/pn-gadgil-jewellers-files-drhp-with-sebi-for-rs-1100-crore-ipo/articleshow/108820718.cms?from=mdr",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sterlite-power-transmission-may-consider-listing-post-demerger-m-108",
+            "headline": "Sterlite Power Transmission may consider listing post demerger: MD",
+            "image": "assets/resources/blog/b-186.jpg",
+            "summary": "LiveMint coverage (Mar 24, 2024): Sterlite Power Transmission may consider listing post demerger: MD. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Mar 24, 2024",
+            "source": "LiveMint",
+            "sourceUrl": "https://www.livemint.com/companies/news/sterlite-power-transmission-may-consider-listing-post-demerger-md-11711279185334.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "hero-fincorp-targets-pat-of-rs-1-000-crore-in-fy25-says-ceo-abhi-109",
+            "headline": "Hero FinCorp targets PAT of Rs 1,000 crore in FY25, says CEO Abhimanyu Munjal.",
+            "image": "assets/resources/blog/b-185.jpg",
+            "summary": "Moneycontrol coverage (Mar 07, 2024): Hero FinCorp targets PAT of Rs 1,000 crore in FY25, says CEO Abhimanyu Munjal.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Mar 07, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/hero-fincorp-targets-pat-of-rs-1000-crore-in-fy25-says-ceo-abhimanyu-munjal-12413851.html",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "hdfc-bank-expects-to-start-ipo-process-of-hdb-financial-services-110",
+            "headline": "HDFC Bank expects to start IPO process of HDB Financial Services in next few months,says CFO",
+            "image": "assets/resources/blog/b-184.jpg",
+            "summary": "Moneycontrol coverage (Feb 17, 2024): HDFC Bank expects to start IPO process of HDB Financial Services in next few months,says CFO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Feb 17, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/hdfc-bank-expects-to-start-ipo-process-of-hdb-financial-services-in-next-few-months-says-cfo-12063201.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "bluestone-jewellery-plans-rs-2-000-crore-ipo-112",
+            "headline": "BlueStone Jewellery plans Rs 2,000-crore IPO",
+            "image": "assets/resources/blog/b-182.jpg",
+            "summary": "Economic Times coverage (Feb 15, 2024): BlueStone Jewellery plans Rs 2,000-crore IPO. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Feb 15, 2024",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/markets/ipos/fpos/bluestone-jewellery-plans-rs-2000-crore-ipo/articleshow/107704174.cms?from=mdr",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "cial-announces-agreement-with-bpcl-to-set-up-first-green-hydroge-111",
+            "headline": "CIAL announces agreement with BPCL to set up first green hydrogen plant at Cochin airport",
+            "image": "assets/resources/blog/b-183.jpg",
+            "summary": "Economic Times coverage (Feb 14, 2024): CIAL announces agreement with BPCL to set up first green hydrogen plant at Cochin airport. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Feb 14, 2024",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/industry/renewables/cial-announces-agreement-with-bpcl-to-set-up-first-green-hydrogen-plant-at-cochin-airport/articleshow/107689487.cms?from=mdr",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sterlite-power-gets-rs-2-400-cr-funding-from-rec-arm-for-beawar--113",
+            "headline": "Sterlite Power gets Rs 2,400 cr funding from REC arm for Beawar project",
+            "image": "assets/resources/blog/b-181.jpg",
+            "summary": "Economic Times coverage (Feb 13, 2024): Sterlite Power gets Rs 2,400 cr funding from REC arm for Beawar project. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Feb 13, 2024",
+            "source": "Economic Times",
+            "sourceUrl": "https://economictimes.indiatimes.com/industry/energy/power/sterlite-power-gets-rs-2400-cr-funding-from-rec-arm-for-beawar-project/articleshow/107653685.cms?from=mdr",
+            "category": "Companies",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "capital-small-finance-bank-ipo-anchor-investors-buy-rs-157-cr-wo-114",
+            "headline": "Capital Small Finance Bank IPO: Anchor investors buy Rs 157 cr worth shares ahead of February 7 opening.",
+            "image": "assets/resources/blog/b-180.jpg",
+            "summary": "Moneycontrol coverage (Feb 06, 2024): Capital Small Finance Bank IPO: Anchor investors buy Rs 157 cr worth shares ahead of February 7 opening.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Feb 06, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/capital-small-finance-bank-ipo-anchor-investors-buy-rs-157-cr-worth-shares-ahead-of-february-7-opening-12206571.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "oman-india-backed-capital-small-finance-bank-to-launch-rs-523-cr-115",
+            "headline": "Oman India-backed Capital Small Finance Bank to launch Rs 523-crore IPO on Feb 7",
+            "image": "assets/resources/blog/b-179.jpg",
+            "summary": "Moneycontrol coverage (Feb 02, 2024): Oman India-backed Capital Small Finance Bank to launch Rs 523-crore IPO on Feb 7. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Feb 02, 2024",
+            "source": "Moneycontrol",
+            "sourceUrl": "https://www.moneycontrol.com/news/business/ipo/oman-india-backed-capital-small-finance-bank-to-launch-rs-523-crore-ipo-on-feb-7-12177261.html",
+            "category": "IPO",
+            "readTime": "3 min read"
+        },
+        {
+            "id": "sterlite-power-secures-1-400-crores-in-q3-fy-24-orders-focusing--116",
+            "headline": "Sterlite Power Secures 1,400 Crores in Q3 FY’24 Orders, Focusing on Clean Energy Solutions and Global Expansion.",
+            "image": "assets/resources/blog/b-178.jpg",
+            "summary": "SolarQuarter coverage (Jan 30, 2024): Sterlite Power Secures 1,400 Crores in Q3 FY’24 Orders, Focusing on Clean Energy Solutions and Global Expansion.. Track corporate milestones, valuation developments, and pre-IPO market signals curated by Meera Associates Research Desk.",
+            "date": "Jan 30, 2024",
+            "source": "SolarQuarter",
+            "sourceUrl": "https://solarquarter.com/2024/01/30/sterlite-power-secures-1400-crores-in-q3-fy24-orders-focusing-on-clean-energy-solutions-and-global-expansion/",
+            "category": "Companies",
+            "readTime": "3 min read"
         }
     ],
-
-    // --------------------------------------------------------------------------
-    // 3. VIDEOS REPOSITORY (Official Meera Associates YouTube Channel)
-    // Channel: https://youtube.com/@meeraassociates-j2z
-    // --------------------------------------------------------------------------
-    videos: [
-        // ----------------------------------------------------------------------
-        // SET 1: 3 Long Videos + 1 Short
-        // ----------------------------------------------------------------------
+    "videos": [
         {
-            id: "bfGEgWXLpK8",
-            type: "long",
-            title: "Inside JSR Dynamics: Nagpur's Defense Tech & Guided Weapons Pioneer",
-            duration: "3:29",
-            date: "Oct 2026",
-            category: "Defense & Tech",
-            description: "Comprehensive institutional review of JSR Dynamics, developing indigenous guided weapons, missile sub-systems, and aerospace hardware.",
-            youtubeUrl: "https://www.youtube.com/watch?v=bfGEgWXLpK8"
+            "id": "bfGEgWXLpK8",
+            "type": "long",
+            "title": "Inside JSR Dynamics: Nagpur's Defense Tech & Guided Weapons Pioneer",
+            "duration": "3:29",
+            "date": "Oct 2026",
+            "category": "Defense & Tech",
+            "description": "Comprehensive institutional review of JSR Dynamics, developing indigenous guided weapons, missile sub-systems, and aerospace hardware.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=bfGEgWXLpK8"
         },
         {
-            id: "AD8UBjdWxh0",
-            type: "long",
-            title: "InCred Capital Unlisted Shares Review | What Does InCred Capital Do?",
-            duration: "3:10",
-            date: "Sep 2026",
-            category: "NBFC & Financials",
-            description: "Detailed breakdown of InCred Capital's financial ecosystem, merchant banking footprint, wealth management AUM, and valuation multiples.",
-            youtubeUrl: "https://www.youtube.com/watch?v=AD8UBjdWxh0"
+            "id": "AD8UBjdWxh0",
+            "type": "long",
+            "title": "InCred Capital Unlisted Shares Review | What Does InCred Capital Do?",
+            "duration": "3:10",
+            "date": "Sep 2026",
+            "category": "NBFC & Financials",
+            "description": "Detailed breakdown of InCred Capital's financial ecosystem, merchant banking footprint, wealth management AUM, and valuation multiples.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=AD8UBjdWxh0"
         },
         {
-            id: "t36saugd_d4",
-            type: "long",
-            title: "Indian Gold Metaverse Share Price | Gold-Tech Stock Analysis",
-            duration: "3:26",
-            date: "Sep 2026",
-            category: "Technology",
-            description: "Deep dive into Indian Gold Metaverse, evaluating digital bullion registry platforms, tokenized precious metals infrastructure, and demand.",
-            youtubeUrl: "https://www.youtube.com/watch?v=t36saugd_d4"
+            "id": "t36saugd_d4",
+            "type": "long",
+            "title": "Indian Gold Metaverse Share Price | Gold-Tech Stock Analysis",
+            "duration": "3:26",
+            "date": "Sep 2026",
+            "category": "Technology",
+            "description": "Deep dive into Indian Gold Metaverse, evaluating digital bullion registry platforms, tokenized precious metals infrastructure, and demand.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=t36saugd_d4"
         },
         {
-            id: "MF44ImcIPic",
-            type: "short",
-            title: "Do Unlisted Shares Give Dividends? Payouts & Profit Rules 💰",
-            duration: "0:45",
-            date: "Oct 2026",
-            category: "Dividends & Payouts",
-            description: "Do unlisted companies pay dividends? Learn how payouts, corporate actions, and profit distributions work for unlisted equity holders.",
-            youtubeUrl: "https://youtube.com/shorts/MF44ImcIPic?feature=share"
-        },
-
-        // ----------------------------------------------------------------------
-        // SET 2: 3 Long Videos + 1 Short
-        // ----------------------------------------------------------------------
-        {
-            id: "Zk-UwLQQgaA",
-            type: "long",
-            title: "Greenzo Energy Share Price | Green Hydrogen & Solar EPC",
-            duration: "4:18",
-            date: "Sep 2026",
-            category: "Renewables & Solar",
-            description: "Exploring Greenzo Energy's indigenous hydrogen electrolyzer innovations, expanding solar EPC pipeline, and pre-IPO valuation metrics.",
-            youtubeUrl: "https://www.youtube.com/watch?v=Zk-UwLQQgaA"
+            "id": "MF44ImcIPic",
+            "type": "short",
+            "title": "Do Unlisted Shares Give Dividends? Payouts & Profit Rules 💰",
+            "duration": "0:45",
+            "date": "Oct 2026",
+            "category": "Dividends & Payouts",
+            "description": "Do unlisted companies pay dividends? Learn how payouts, corporate actions, and profit distributions work for unlisted equity holders.",
+            "youtubeUrl": "https://youtube.com/shorts/MF44ImcIPic?feature=share"
         },
         {
-            id: "LHUHCWqXshA",
-            type: "long",
-            title: "World's 1st Fully Solar Airport! CIAL Business Model & Unlisted Shares",
-            duration: "3:39",
-            date: "Sep 2026",
-            category: "Infrastructure",
-            description: "Analysis of Cochin International Airport Limited (CIAL), its historic 100% solar energy self-sufficiency, dividend track record, and liquidity.",
-            youtubeUrl: "https://www.youtube.com/watch?v=LHUHCWqXshA"
+            "id": "Zk-UwLQQgaA",
+            "type": "long",
+            "title": "Greenzo Energy Share Price | Green Hydrogen & Solar EPC",
+            "duration": "4:18",
+            "date": "Sep 2026",
+            "category": "Renewables & Solar",
+            "description": "Exploring Greenzo Energy's indigenous hydrogen electrolyzer innovations, expanding solar EPC pipeline, and pre-IPO valuation metrics.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=Zk-UwLQQgaA"
         },
         {
-            id: "Ul_j7yuh15w",
-            type: "long",
-            title: "Prisma AI Share Price | Visual AI & Deep Learning Stock",
-            duration: "4:14",
-            date: "Aug 2026",
-            category: "Defense & Tech",
-            description: "An overview of Prisma AI's computer vision algorithms, enterprise security analytics, behavioural surveillance deployments, and financials.",
-            youtubeUrl: "https://www.youtube.com/watch?v=Ul_j7yuh15w"
+            "id": "LHUHCWqXshA",
+            "type": "long",
+            "title": "World's 1st Fully Solar Airport! CIAL Business Model & Unlisted Shares",
+            "duration": "3:39",
+            "date": "Sep 2026",
+            "category": "Infrastructure",
+            "description": "Analysis of Cochin International Airport Limited (CIAL), its historic 100% solar energy self-sufficiency, dividend track record, and liquidity.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=LHUHCWqXshA"
         },
         {
-            id: "FuB7xBiXixc",
-            type: "short",
-            title: "NRI Investment in Unlisted & Pre-IPO Shares: FEMA Rules 🌐",
-            duration: "0:52",
-            date: "Oct 2026",
-            category: "NRI Advisory",
-            description: "Can NRIs invest in Indian unlisted equities? FEMA compliance, NRE/NRO Demat account regulations, and repatriation guidelines explained.",
-            youtubeUrl: "https://youtube.com/shorts/FuB7xBiXixc?feature=share"
-        },
-
-        // ----------------------------------------------------------------------
-        // SET 3: 3 Long Videos + 1 Short
-        // ----------------------------------------------------------------------
-        {
-            id: "43Fei-XOr6A",
-            type: "long",
-            title: "Hinduja Leyland Finance Share Price | Top Vehicle NBFC",
-            duration: "4:37",
-            date: "Aug 2026",
-            category: "NBFC & Financials",
-            description: "Evaluating Hinduja Leyland Finance's commercial vehicle financing book, branch distribution, asset quality ratios, and IPO preparations.",
-            youtubeUrl: "https://www.youtube.com/watch?v=43Fei-XOr6A"
+            "id": "Ul_j7yuh15w",
+            "type": "long",
+            "title": "Prisma AI Share Price | Visual AI & Deep Learning Stock",
+            "duration": "4:14",
+            "date": "Aug 2026",
+            "category": "Defense & Tech",
+            "description": "An overview of Prisma AI's computer vision algorithms, enterprise security analytics, behavioural surveillance deployments, and financials.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=Ul_j7yuh15w"
         },
         {
-            id: "G5sez6qJ1kQ",
-            type: "long",
-            title: "Onix Renewable Share Price Today | Pre-IPO Review",
-            duration: "3:39",
-            date: "Aug 2026",
-            category: "Renewables & Solar",
-            description: "Detailed look at Onix Renewable's integrated wind and solar generation capacity, transmission connectivity, and pre-IPO trading interest.",
-            youtubeUrl: "https://www.youtube.com/watch?v=G5sez6qJ1kQ"
+            "id": "FuB7xBiXixc",
+            "type": "short",
+            "title": "NRI Investment in Unlisted & Pre-IPO Shares: FEMA Rules 🌐",
+            "duration": "0:52",
+            "date": "Oct 2026",
+            "category": "NRI Advisory",
+            "description": "Can NRIs invest in Indian unlisted equities? FEMA compliance, NRE/NRO Demat account regulations, and repatriation guidelines explained.",
+            "youtubeUrl": "https://youtube.com/shorts/FuB7xBiXixc?feature=share"
         },
         {
-            id: "nb3RZxsgaQM",
-            type: "long",
-            title: "Carrier Air Conditioning Share Price Today | Pre-IPO",
-            duration: "4:02",
-            date: "Aug 2026",
-            category: "Consumer Durables",
-            description: "HVAC industry market leader Carrier Air Conditioning: balance sheet health, institutional heritage, manufacturing capabilities, and trading dynamics.",
-            youtubeUrl: "https://www.youtube.com/watch?v=nb3RZxsgaQM"
+            "id": "43Fei-XOr6A",
+            "type": "long",
+            "title": "Hinduja Leyland Finance Share Price | Top Vehicle NBFC",
+            "duration": "4:37",
+            "date": "Aug 2026",
+            "category": "NBFC & Financials",
+            "description": "Evaluating Hinduja Leyland Finance's commercial vehicle financing book, branch distribution, asset quality ratios, and IPO preparations.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=43Fei-XOr6A"
         },
         {
-            id: "8wTUSUvhBK8",
-            type: "short",
-            title: "Volatility in Unlisted Shares: Risk & Price Movements Explained 📉",
-            duration: "0:48",
-            date: "Sep 2026",
-            category: "Risk & Volatility",
-            description: "How volatile are unlisted shares compared to public markets? Institutional analysis of liquidity, bid-ask spreads, and price stability.",
-            youtubeUrl: "https://youtube.com/shorts/8wTUSUvhBK8?feature=share"
-        },
-
-        // ----------------------------------------------------------------------
-        // SET 4: 3 Long Videos + 1 Short
-        // ----------------------------------------------------------------------
-        {
-            id: "VEBVgBZyD-Y",
-            type: "long",
-            title: "Inox Clean Energy Pre-IPO Shares | How to Buy Safely",
-            duration: "3:52",
-            date: "Aug 2026",
-            category: "Renewables & Solar",
-            description: "Step-by-step institutional guide on understanding Inox Clean Energy's power generation portfolio, tariff stability, and off-market DIS transfer.",
-            youtubeUrl: "https://www.youtube.com/watch?v=VEBVgBZyD-Y"
+            "id": "G5sez6qJ1kQ",
+            "type": "long",
+            "title": "Onix Renewable Share Price Today | Pre-IPO Review",
+            "duration": "3:39",
+            "date": "Aug 2026",
+            "category": "Renewables & Solar",
+            "description": "Detailed look at Onix Renewable's integrated wind and solar generation capacity, transmission connectivity, and pre-IPO trading interest.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=G5sez6qJ1kQ"
         },
         {
-            id: "0zQ-m8UtV1s",
-            type: "long",
-            title: "Goa Shipyard Share Price Today | Defence PSU Stock",
-            duration: "4:08",
-            date: "Jul 2026",
-            category: "Defense & Tech",
-            description: "Defence public sector enterprise Goa Shipyard: order book execution for the Indian Navy & Coast Guard, and unlisted share value discovery.",
-            youtubeUrl: "https://www.youtube.com/watch?v=0zQ-m8UtV1s"
+            "id": "nb3RZxsgaQM",
+            "type": "long",
+            "title": "Carrier Air Conditioning Share Price Today | Pre-IPO",
+            "duration": "4:02",
+            "date": "Aug 2026",
+            "category": "Consumer Durables",
+            "description": "HVAC industry market leader Carrier Air Conditioning: balance sheet health, institutional heritage, manufacturing capabilities, and trading dynamics.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=nb3RZxsgaQM"
         },
         {
-            id: "3ZXpxKfiaME",
-            type: "long",
-            title: "Hero FinCorp Share Price Today | Pre-IPO Stock",
-            duration: "4:10",
-            date: "Jul 2026",
-            category: "NBFC & Financials",
-            description: "Examining Hero FinCorp's retail lending franchise, two-wheeler financing market leadership, SME loan book, and upcoming mega public issue.",
-            youtubeUrl: "https://www.youtube.com/watch?v=3ZXpxKfiaME"
+            "id": "8wTUSUvhBK8",
+            "type": "short",
+            "title": "Volatility in Unlisted Shares: Risk & Price Movements Explained 📉",
+            "duration": "0:48",
+            "date": "Sep 2026",
+            "category": "Risk & Volatility",
+            "description": "How volatile are unlisted shares compared to public markets? Institutional analysis of liquidity, bid-ask spreads, and price stability.",
+            "youtubeUrl": "https://youtube.com/shorts/8wTUSUvhBK8?feature=share"
         },
         {
-            id: "u1XOrgdxSyA",
-            type: "short",
-            title: "What Is Price Discovery in Unlisted Shares? How Pricing Works 📈",
-            duration: "0:50",
-            date: "Sep 2026",
-            category: "Market Education",
-            description: "Without a live stock exchange ticker, how are pre-IPO share prices determined? Valuation multiples, peer comparisons, and secondary deals.",
-            youtubeUrl: "https://youtube.com/shorts/u1XOrgdxSyA?feature=share"
-        },
-
-        // ----------------------------------------------------------------------
-        // SET 5: 3 Long Videos + 1 Short
-        // ----------------------------------------------------------------------
-        {
-            id: "wYAjen3so68",
-            type: "long",
-            title: "Hero Motors Share Price Today | Pre-IPO Stock",
-            duration: "4:48",
-            date: "Jul 2026",
-            category: "Auto & Engineering",
-            description: "Auto-component and e-mobility powertrain specialist Hero Motors: global OEM partnerships, export margins, and listing roadmap.",
-            youtubeUrl: "https://www.youtube.com/watch?v=wYAjen3so68"
+            "id": "VEBVgBZyD-Y",
+            "type": "long",
+            "title": "Inox Clean Energy Pre-IPO Shares | How to Buy Safely",
+            "duration": "3:52",
+            "date": "Aug 2026",
+            "category": "Renewables & Solar",
+            "description": "Step-by-step institutional guide on understanding Inox Clean Energy's power generation portfolio, tariff stability, and off-market DIS transfer.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=VEBVgBZyD-Y"
         },
         {
-            id: "ccBXVB-5d14",
-            type: "long",
-            title: "ASK Investment Share Price Today | PMS & AIF Stock",
-            duration: "4:46",
-            date: "Jul 2026",
-            category: "NBFC & Financials",
-            description: "Asset & wealth management powerhouse ASK Investment Managers: discretionary PMS growth, AIF deployments, and unlisted valuation multiples.",
-            youtubeUrl: "https://www.youtube.com/watch?v=ccBXVB-5d14"
+            "id": "0zQ-m8UtV1s",
+            "type": "long",
+            "title": "Goa Shipyard Share Price Today | Defence PSU Stock",
+            "duration": "4:08",
+            "date": "Jul 2026",
+            "category": "Defense & Tech",
+            "description": "Defence public sector enterprise Goa Shipyard: order book execution for the Indian Navy & Coast Guard, and unlisted share value discovery.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=0zQ-m8UtV1s"
         },
         {
-            id: "uvJ211ACW-Y",
-            type: "long",
-            title: "Zepto Share Price Today | Quick Commerce Pre-IPO",
-            duration: "3:39",
-            date: "Jun 2026",
-            category: "Technology",
-            description: "Quick-commerce unicorn Zepto: dark-store micro-fulfillment economics, GMV scaling, institutional funding, and domestic IPO roadmap.",
-            youtubeUrl: "https://www.youtube.com/watch?v=uvJ211ACW-Y"
+            "id": "3ZXpxKfiaME",
+            "type": "long",
+            "title": "Hero FinCorp Share Price Today | Pre-IPO Stock",
+            "duration": "4:10",
+            "date": "Jul 2026",
+            "category": "NBFC & Financials",
+            "description": "Examining Hero FinCorp's retail lending franchise, two-wheeler financing market leadership, SME loan book, and upcoming mega public issue.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=3ZXpxKfiaME"
         },
         {
-            id: "HqMcDMYlj9A",
-            type: "short",
-            title: "Why Do Big HNIs & Anchor Investors Choose Unlisted Shares? 💼",
-            duration: "0:55",
-            date: "Sep 2026",
-            category: "HNI & Institutional",
-            description: "Why family offices, private equity funds, and ultra-HNIs allocate heavily to late-stage pre-IPO equities before public listings.",
-            youtubeUrl: "https://youtube.com/shorts/HqMcDMYlj9A?feature=share"
-        },
-
-        // ----------------------------------------------------------------------
-        // SET 6: 3 Long Videos + 1 Short
-        // ----------------------------------------------------------------------
-        {
-            id: "xYWFVTdmJlY",
-            type: "long",
-            title: "Indian Gas Exchange Share Price Today | Pre-IPO Stock",
-            duration: "4:26",
-            date: "Jun 2026",
-            category: "Infrastructure",
-            description: "India's premier automated gas delivery platform: natural gas trading volume expansions, monopoly market dynamics, and unlisted price movements.",
-            youtubeUrl: "https://www.youtube.com/watch?v=xYWFVTdmJlY"
+            "id": "u1XOrgdxSyA",
+            "type": "short",
+            "title": "What Is Price Discovery in Unlisted Shares? How Pricing Works 📈",
+            "duration": "0:50",
+            "date": "Sep 2026",
+            "category": "Market Education",
+            "description": "Without a live stock exchange ticker, how are pre-IPO share prices determined? Valuation multiples, peer comparisons, and secondary deals.",
+            "youtubeUrl": "https://youtube.com/shorts/u1XOrgdxSyA?feature=share"
         },
         {
-            id: "3C24-s3DXWM",
-            type: "long",
-            title: "Garuda Aerospace Share Price Today | Pre-IPO Drone Stock",
-            duration: "3:39",
-            date: "Jun 2026",
-            category: "Defense & Tech",
-            description: "Agri-drone and defense UAV pioneer Garuda Aerospace: DGCA type certifications, defense supply contracts, and pre-IPO valuation metrics.",
-            youtubeUrl: "https://www.youtube.com/watch?v=3C24-s3DXWM"
+            "id": "wYAjen3so68",
+            "type": "long",
+            "title": "Hero Motors Share Price Today | Pre-IPO Stock",
+            "duration": "4:48",
+            "date": "Jul 2026",
+            "category": "Auto & Engineering",
+            "description": "Auto-component and e-mobility powertrain specialist Hero Motors: global OEM partnerships, export margins, and listing roadmap.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=wYAjen3so68"
         },
         {
-            id: "pft7YBLy9ug",
-            type: "long",
-            title: "HDFC Securities Share Price Today | Pre-IPO Stock",
-            duration: "3:36",
-            date: "May 2026",
-            category: "NBFC & Financials",
-            description: "HDFC Group's equity broking powerhouse: active trader base, digital investment platforms, dividend payouts, and unlisted market demand.",
-            youtubeUrl: "https://www.youtube.com/watch?v=pft7YBLy9ug"
+            "id": "ccBXVB-5d14",
+            "type": "long",
+            "title": "ASK Investment Share Price Today | PMS & AIF Stock",
+            "duration": "4:46",
+            "date": "Jul 2026",
+            "category": "NBFC & Financials",
+            "description": "Asset & wealth management powerhouse ASK Investment Managers: discretionary PMS growth, AIF deployments, and unlisted valuation multiples.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=ccBXVB-5d14"
         },
         {
-            id: "njOnyFt8koM",
-            type: "short",
-            title: "What Are Unlisted Shares? Pre-IPO & Private Market Basics 📚",
-            duration: "0:45",
-            date: "Aug 2026",
-            category: "Unlisted Basics",
-            description: "A clear beginner's guide to unlisted shares, private equity market fundamentals, and how retail investors can safely participate.",
-            youtubeUrl: "https://youtube.com/shorts/njOnyFt8koM?feature=share"
-        },
-
-        // ----------------------------------------------------------------------
-        // SET 7: 3 Long Videos + 1 Short
-        // ----------------------------------------------------------------------
-        {
-            id: "0zQ-m8UtV1s",
-            type: "long",
-            title: "Mohan Meakin Limited | Heritage Brewery & FMCG Analysis",
-            duration: "4:15",
-            date: "May 2026",
-            category: "Consumer Durables",
-            description: "Heritage FMCG brand Mohan Meakin (Old Monk, Golden Eagle): zero debt balance sheet, real estate assets, and steady unlisted market demand.",
-            youtubeUrl: "https://www.youtube.com/watch?v=0zQ-m8UtV1s"
+            "id": "uvJ211ACW-Y",
+            "type": "long",
+            "title": "Zepto Share Price Today | Quick Commerce Pre-IPO",
+            "duration": "3:39",
+            "date": "Jun 2026",
+            "category": "Technology",
+            "description": "Quick-commerce unicorn Zepto: dark-store micro-fulfillment economics, GMV scaling, institutional funding, and domestic IPO roadmap.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=uvJ211ACW-Y"
         },
         {
-            id: "AD8UBjdWxh0",
-            type: "long",
-            title: "Manipal Housing Finance (MHFSL) Unlisted Shares Review",
-            duration: "3:50",
-            date: "May 2026",
-            category: "NBFC & Financials",
-            description: "Affordable housing finance provider backed by the Manipal Group: loan book asset quality, net interest margins, and pre-IPO share trade rates.",
-            youtubeUrl: "https://www.youtube.com/watch?v=AD8UBjdWxh0"
+            "id": "HqMcDMYlj9A",
+            "type": "short",
+            "title": "Why Do Big HNIs & Anchor Investors Choose Unlisted Shares? 💼",
+            "duration": "0:55",
+            "date": "Sep 2026",
+            "category": "HNI & Institutional",
+            "description": "Why family offices, private equity funds, and ultra-HNIs allocate heavily to late-stage pre-IPO equities before public listings.",
+            "youtubeUrl": "https://youtube.com/shorts/HqMcDMYlj9A?feature=share"
         },
         {
-            id: "bfGEgWXLpK8",
-            type: "long",
-            title: "Goodluck Defence & Aerospace Unlisted Share Valuation",
-            duration: "4:25",
-            date: "Apr 2026",
-            category: "Defense & Tech",
-            description: "High-precision forged defense components, aerospace sub-assemblies, artillery programs, and unlisted secondary market order depth.",
-            youtubeUrl: "https://www.youtube.com/watch?v=bfGEgWXLpK8"
+            "id": "xYWFVTdmJlY",
+            "type": "long",
+            "title": "Indian Gas Exchange Share Price Today | Pre-IPO Stock",
+            "duration": "4:26",
+            "date": "Jun 2026",
+            "category": "Infrastructure",
+            "description": "India's premier automated gas delivery platform: natural gas trading volume expansions, monopoly market dynamics, and unlisted price movements.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=xYWFVTdmJlY"
         },
         {
-            id: "LJUMBeM4ekU",
-            type: "short",
-            title: "What Should You Know Before Investing in Pre-IPO Shares? ⚠️",
-            duration: "0:58",
-            date: "Aug 2026",
-            category: "Due Diligence",
-            description: "Essential checklist before buying unlisted shares: DRHP filings, lock-in periods, promoter holding, and authentic DIS Demat transfers.",
-            youtubeUrl: "https://youtube.com/shorts/LJUMBeM4ekU?feature=share"
-        },
-
-        // ----------------------------------------------------------------------
-        // SET 8: 3 Long Videos + 1 Short
-        // ----------------------------------------------------------------------
-        {
-            id: "wYAjen3so68",
-            type: "long",
-            title: "Tata Technologies Pre-IPO Journey & Lessons for Investors",
-            duration: "4:50",
-            date: "Apr 2026",
-            category: "Auto & Engineering",
-            description: "A retrospective case study on Tata Technologies: ER&D growth, anchor institutional book building, and historic listing day returns for unlisted holders.",
-            youtubeUrl: "https://www.youtube.com/watch?v=wYAjen3so68"
+            "id": "3C24-s3DXWM",
+            "type": "long",
+            "title": "Garuda Aerospace Share Price Today | Pre-IPO Drone Stock",
+            "duration": "3:39",
+            "date": "Jun 2026",
+            "category": "Defense & Tech",
+            "description": "Agri-drone and defense UAV pioneer Garuda Aerospace: DGCA type certifications, defense supply contracts, and pre-IPO valuation metrics.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=3C24-s3DXWM"
         },
         {
-            id: "ccBXVB-5d14",
-            type: "long",
-            title: "SBI Funds Management Unlisted Shares & AMC Economics",
-            duration: "3:58",
-            date: "Apr 2026",
-            category: "NBFC & Financials",
-            description: "India's largest asset management company: recurring equity SIP inflows, AUM market share, profitability margins, and upcoming mega IPO.",
-            youtubeUrl: "https://www.youtube.com/watch?v=ccBXVB-5d14"
+            "id": "pft7YBLy9ug",
+            "type": "long",
+            "title": "HDFC Securities Share Price Today | Pre-IPO Stock",
+            "duration": "3:36",
+            "date": "May 2026",
+            "category": "NBFC & Financials",
+            "description": "HDFC Group's equity broking powerhouse: active trader base, digital investment platforms, dividend payouts, and unlisted market demand.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=pft7YBLy9ug"
         },
         {
-            id: "xYWFVTdmJlY",
-            type: "long",
-            title: "National Stock Exchange (NSE) Unlisted Shares Monopoly Analysis",
-            duration: "4:32",
-            date: "Mar 2026",
-            category: "Infrastructure",
-            description: "The world's largest derivatives exchange: high return on equity, market share dominance, clearing corporation revenues, and off-market block lots.",
-            youtubeUrl: "https://www.youtube.com/watch?v=xYWFVTdmJlY"
+            "id": "njOnyFt8koM",
+            "type": "short",
+            "title": "What Are Unlisted Shares? Pre-IPO & Private Market Basics 📚",
+            "duration": "0:45",
+            "date": "Aug 2026",
+            "category": "Unlisted Basics",
+            "description": "A clear beginner's guide to unlisted shares, private equity market fundamentals, and how retail investors can safely participate.",
+            "youtubeUrl": "https://youtube.com/shorts/njOnyFt8koM?feature=share"
         },
         {
-            id: "HqMcDMYlj9A",
-            type: "short",
-            title: "Why Big HNIs & Anchor Investors Choose Pre-IPO Equities 🚀",
-            duration: "0:55",
-            date: "Aug 2026",
-            category: "Wealth Advisory",
-            description: "Strategic capital allocation, entry valuation discipline, and how institutional investors evaluate exit multiples before IPO day.",
-            youtubeUrl: "https://youtube.com/shorts/HqMcDMYlj9A?feature=share"
+            "id": "0zQ-m8UtV1s",
+            "type": "long",
+            "title": "Mohan Meakin Limited | Heritage Brewery & FMCG Analysis",
+            "duration": "4:15",
+            "date": "May 2026",
+            "category": "Consumer Durables",
+            "description": "Heritage FMCG brand Mohan Meakin (Old Monk, Golden Eagle): zero debt balance sheet, real estate assets, and steady unlisted market demand.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=0zQ-m8UtV1s"
+        },
+        {
+            "id": "AD8UBjdWxh0",
+            "type": "long",
+            "title": "Manipal Housing Finance (MHFSL) Unlisted Shares Review",
+            "duration": "3:50",
+            "date": "May 2026",
+            "category": "NBFC & Financials",
+            "description": "Affordable housing finance provider backed by the Manipal Group: loan book asset quality, net interest margins, and pre-IPO share trade rates.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=AD8UBjdWxh0"
+        },
+        {
+            "id": "bfGEgWXLpK8",
+            "type": "long",
+            "title": "Goodluck Defence & Aerospace Unlisted Share Valuation",
+            "duration": "4:25",
+            "date": "Apr 2026",
+            "category": "Defense & Tech",
+            "description": "High-precision forged defense components, aerospace sub-assemblies, artillery programs, and unlisted secondary market order depth.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=bfGEgWXLpK8"
+        },
+        {
+            "id": "LJUMBeM4ekU",
+            "type": "short",
+            "title": "What Should You Know Before Investing in Pre-IPO Shares? ⚠️",
+            "duration": "0:58",
+            "date": "Aug 2026",
+            "category": "Due Diligence",
+            "description": "Essential checklist before buying unlisted shares: DRHP filings, lock-in periods, promoter holding, and authentic DIS Demat transfers.",
+            "youtubeUrl": "https://youtube.com/shorts/LJUMBeM4ekU?feature=share"
+        },
+        {
+            "id": "wYAjen3so68",
+            "type": "long",
+            "title": "Tata Technologies Pre-IPO Journey & Lessons for Investors",
+            "duration": "4:50",
+            "date": "Apr 2026",
+            "category": "Auto & Engineering",
+            "description": "A retrospective case study on Tata Technologies: ER&D growth, anchor institutional book building, and historic listing day returns for unlisted holders.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=wYAjen3so68"
+        },
+        {
+            "id": "ccBXVB-5d14",
+            "type": "long",
+            "title": "SBI Funds Management Unlisted Shares & AMC Economics",
+            "duration": "3:58",
+            "date": "Apr 2026",
+            "category": "NBFC & Financials",
+            "description": "India's largest asset management company: recurring equity SIP inflows, AUM market share, profitability margins, and upcoming mega IPO.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=ccBXVB-5d14"
+        },
+        {
+            "id": "xYWFVTdmJlY",
+            "type": "long",
+            "title": "National Stock Exchange (NSE) Unlisted Shares Monopoly Analysis",
+            "duration": "4:32",
+            "date": "Mar 2026",
+            "category": "Infrastructure",
+            "description": "The world's largest derivatives exchange: high return on equity, market share dominance, clearing corporation revenues, and off-market block lots.",
+            "youtubeUrl": "https://www.youtube.com/watch?v=xYWFVTdmJlY"
+        },
+        {
+            "id": "HqMcDMYlj9A",
+            "type": "short",
+            "title": "Why Big HNIs & Anchor Investors Choose Pre-IPO Equities 🚀",
+            "duration": "0:55",
+            "date": "Aug 2026",
+            "category": "Wealth Advisory",
+            "description": "Strategic capital allocation, entry valuation discipline, and how institutional investors evaluate exit multiples before IPO day.",
+            "youtubeUrl": "https://youtube.com/shorts/HqMcDMYlj9A?feature=share"
         }
     ]
 };

@@ -4426,6 +4426,10 @@ body.disclaimer-open {
     margin-bottom: 4px;
 }
 
+.contact-card-content a[href^="tel:"]:not(:last-child) {
+    margin-bottom: 12px;
+}
+
 .contact-card-content a:hover {
     color: #0369a1;
 }

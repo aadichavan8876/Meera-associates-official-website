@@ -650,6 +650,35 @@ body.disclaimer-open .meera-wa-floating-stack {
     margin-bottom: 10px;
 }
 
+.chat-company-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.chat-company-logo-wrap {
+    width: 52px;
+    height: 38px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 3px 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.company-logo-img--chat {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
 .chat-company-title {
     font-size: 15px;
     font-weight: 800;

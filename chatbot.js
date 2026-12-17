@@ -915,11 +915,18 @@ Transactions require an active NRE (repatriable) or NRO (non-repatriable) Demat 
 
         handleCompanyProfile(company) {
             const text = `Here is the available company information and transaction process for **${company.name}**:`;
+            const hasLogo = window.CompanyLogo && window.CompanyLogo.getEntry({ isin: company.isin, id: company.id, name: company.name });
+            const logoBlock = hasLogo
+                ? `<div class="chat-company-logo-wrap">${window.CompanyLogo.renderHtml({ isin: company.isin, id: company.id, name: company.name, variant: 'chat' })}</div>`
+                : '';
 
             const cardHTML = `
                 <div class="chat-company-card">
                     <div class="chat-company-header">
-                        <div class="chat-company-title">${company.name}</div>
+                        <div class="chat-company-top">
+                            ${logoBlock}
+                            <div class="chat-company-title">${company.name}</div>
+                        </div>
                         <span class="chat-company-badge">${company.industry}</span>
                     </div>
 

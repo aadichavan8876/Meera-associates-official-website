@@ -1766,3 +1766,91 @@
 @media (max-width: 768px) { .fin-chart-canvas-wrapper { min-height: 300px; } }
 
 .sidebar-disclaimer-card { padding: 20px; border-radius: 16px; font-size: 0.8rem; color: #475569; line-height: 1.58; }
+
+
+/* === CANONICAL BOX 2 TRADE DESK PARITY === */
+.sidebar-trade-card {
+    background: linear-gradient(145deg, #071320 0%, #0c2033 100%);
+    border: 1px solid rgba(2, 132, 199, 0.35);
+    border-radius: 16px;
+    padding: 24px;
+    color: #ffffff;
+    box-shadow: 0 8px 30px -4px rgba(7, 23, 40, 0.3);
+}
+
+.sidebar-trade-tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: #4ade80;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.sidebar-trade-title {
+    font-size: 1.18rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 8px;
+    line-height: 1.35;
+}
+
+.sidebar-trade-desc {
+    font-size: 0.84rem;
+    color: #cbd5e1;
+    line-height: 1.55;
+    margin-bottom: 20px;
+}
+
+.sidebar-btn-wa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 12px 18px;
+    background: #25d366;
+    color: #ffffff;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 14px rgba(37, 211, 102, 0.3);
+}
+
+.sidebar-btn-wa:hover {
+    background: #22c55e;
+    transform: translateY(-1px);
+}
+
+.sidebar-btn-call {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 10px 18px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    font-size: 0.86rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    margin-bottom: 14px;
+}
+
+.sidebar-btn-call:hover {
+    background: rgba(255, 255, 255, 0.18);
+    border-color: rgba(255, 255, 255, 0.35);
+}
+
+.sidebar-trade-footer {
+    text-align: center;
+    font-size: 0.76rem;
+    color: #94a3b8;
+}

@@ -1,0 +1,980 @@
+/* ==========================================================================
+   MEERA ASSOCIATES - STANDARDIZED SCRIP DETAIL STYLESHEET
+   Exact Structural & Design Parity with scripts/ncdex/ncdex.html & ncdex.css
+   ========================================================================== */
+
+.scrip-page-wrap {
+    padding-bottom: 70px;
+    background: linear-gradient(180deg, #cbd5e1 0%, #b4c2d4 100%) !important;
+}
+
+/* High-Impact Hero Command Bar (Exact NCDEX Parity) */
+.scrip-hero {
+    background: linear-gradient(135deg, #071320 0%, #0c2033 50%, #082d49 100%);
+    color: #ffffff;
+    padding: calc(var(--nav-height) + 32px) 0 48px;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(2, 132, 199, 0.25);
+}
+
+.scrip-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(circle at 18% 28%, rgba(2, 132, 199, 0.2) 0%, transparent 50%),
+        radial-gradient(circle at 82% 72%, rgba(14, 165, 233, 0.15) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.scrip-hero-container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 24px;
+    position: relative;
+    z-index: 2;
+}
+
+.scrip-breadcrumbs {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.86rem;
+    color: #94a3b8;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+.scrip-breadcrumbs a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.scrip-breadcrumbs a:hover {
+    color: #38bdf8;
+}
+
+.scrip-breadcrumbs .crumb-sep {
+    color: #64748b;
+}
+
+.scrip-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(2, 132, 199, 0.22);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #7dd3fc;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.scrip-hero-badge .pulse-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #38bdf8;
+    box-shadow: 0 0 10px #38bdf8;
+    animation: pulseScrip 2s infinite;
+}
+
+@keyframes pulseScrip {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.25); }
+}
+
+.scrip-hero-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #ffffff;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+.scrip-hero-subtitle {
+    font-size: 1.08rem;
+    color: #cbd5e1;
+    max-width: 880px;
+    line-height: 1.65;
+    margin-bottom: 28px;
+}
+
+/* 3-KPI Metric Strip in Hero */
+.scrip-metrics-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.scrip-metric-card {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.scrip-metric-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(56, 189, 248, 0.4);
+    background: rgba(255, 255, 255, 0.09);
+}
+
+.scrip-metric-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #94a3b8;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.scrip-metric-value {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: -0.3px;
+}
+
+.scrip-metric-sub {
+    font-size: 0.78rem;
+    color: #7dd3fc;
+    font-weight: 600;
+}
+
+/* Asymmetric Split-Grid Layout (Main 68% / Sidebar 32%) */
+.scrip-main-grid {
+    max-width: 1240px;
+    margin: 36px auto 0;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 32px;
+    align-items: start;
+}
+
+.scrip-content-col {
+    min-width: 0;
+    width: 100%;
+}
+
+/* Common Card Architecture (Exact Slate Signature Block Parity) */
+.scrip-card,
+.sidebar-brand-card,
+.sidebar-credentials-card,
+.sidebar-peers-card,
+.sidebar-disclaimer-card {
+    background: #ffffff;
+    border: 1px solid #94a3b8;
+    border-top: 3px solid #0284c7;
+    border-radius: 16px;
+    box-shadow: 0 10px 24px -4px rgba(15, 23, 42, 0.16), 0 4px 10px -2px rgba(15, 23, 42, 0.08);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.scrip-card {
+    padding: 28px;
+    margin-bottom: 28px;
+}
+
+.scrip-card:hover,
+.sidebar-brand-card:hover,
+.sidebar-credentials-card:hover,
+.sidebar-peers-card:hover {
+    border-color: #38bdf8;
+    border-top-color: #00f0ff;
+    box-shadow: 0 14px 28px -6px rgba(2, 132, 199, 0.22), 0 4px 10px rgba(15, 23, 42, 0.08);
+}
+
+.scrip-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #f1f5f9;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.scrip-card-title {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+}
+
+.scrip-card-title-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: #e0f2fe;
+    color: #0284c7;
+    border-radius: 8px;
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.scrip-card-tag {
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: #f1f5f9;
+    color: #475569;
+}
+
+/* Master Data Table */
+.scrip-table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.scrip-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.scrip-table tr {
+    border-bottom: 1px solid #f1f5f9;
+    transition: background 0.15s ease;
+}
+
+.scrip-table tr:last-child {
+    border-bottom: none;
+}
+
+.scrip-table tr:hover {
+    background: #f8fafc;
+}
+
+.scrip-table td {
+    padding: 13px 14px;
+    font-size: 0.93rem;
+    vertical-align: middle;
+}
+
+.scrip-table .td-label {
+    width: 32%;
+    min-width: 210px;
+    font-weight: 600;
+    color: #475569;
+    white-space: nowrap;
+}
+
+.scrip-table .td-val {
+    width: 68%;
+    font-weight: 700;
+    color: #0f172a;
+    word-break: break-word;
+}
+
+.scrip-fin-table th {
+    background: #0f2942;
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+.scrip-fin-table td {
+    padding: 10px 12px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #0f172a;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* ISIN Interactive Copy Badge */
+.isin-copy-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #0f172a;
+    color: #38bdf8;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border: 1px solid #334155;
+    transition: all 0.2s ease;
+}
+
+.isin-copy-badge:hover {
+    background: #1e293b;
+    color: #7dd3fc;
+    border-color: #0284c7;
+}
+
+.isin-copy-badge:active {
+    transform: scale(0.97);
+}
+
+.copy-hint {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+.scrip-link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #0284c7;
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.2s ease;
+}
+
+.scrip-link-btn:hover {
+    color: #0369a1;
+    text-decoration: underline;
+}
+
+/* Board of Directors Grid (Exact NCDEX Pattern) */
+.directors-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.director-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px 18px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.director-card:hover {
+    transform: translateY(-2px);
+    border-color: #0284c7;
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.08);
+}
+
+.director-check {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #dbeafe;
+    color: #0284c7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    font-weight: 800;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.director-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.director-name {
+    font-size: 0.95rem;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.3;
+}
+
+.director-role {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #0284c7;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.director-bio {
+    font-size: 0.82rem;
+    color: #475569;
+    line-height: 1.45;
+    margin-top: 2px;
+}
+
+/* Prose */
+.scrip-prose {
+    color: #334155;
+    font-size: 0.97rem;
+    line-height: 1.75;
+}
+
+.scrip-prose p {
+    margin-bottom: 16px;
+}
+
+.scrip-prose p:last-child {
+    margin-bottom: 0;
+}
+
+/* Financial Card Additions */
+.scrip-card .fin-card-title {
+    color: #0f2942;
+}
+
+.scrip-card .fin-kpi-card {
+    background: #f8fafc;
+    border-color: #e2e8f0;
+}
+
+.scrip-card .fin-kpi-card:hover {
+    border-color: #0284c7;
+    background: #ffffff;
+}
+
+.scrip-card .fin-metric-tab.active {
+    background: #0f2942;
+    border-color: #0f2942;
+    color: #ffffff;
+    box-shadow: 0 2px 8px rgba(15, 41, 66, 0.25);
+}
+
+.scrip-card .fin-type-btn.active {
+    background: #0284c7;
+    color: #ffffff;
+}
+
+.fin-pill-growth.negative {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.fin-chart-canvas-wrapper {
+    position: relative;
+    width: 100%;
+    height: 340px;
+}
+
+.fin-unavailable-banner {
+    background: #f8fafc;
+    border: 1px dashed #94a3b8;
+    border-radius: 12px;
+    padding: 18px 20px;
+    color: #334155;
+    font-size: 0.92rem;
+    line-height: 1.65;
+}
+
+.fin-source-note {
+    margin-top: 14px;
+    font-size: 0.8rem;
+    color: #64748b;
+}
+
+/* Subsections Tri-Grid (3 Columns Matching NCDEX Card 5) */
+.subsections-tri-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.sub-feature-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sub-feature-card:hover {
+    background: #ffffff;
+    border-color: #0284c7;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(2, 132, 199, 0.08);
+}
+
+.sub-feature-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.sub-feature-icon {
+    font-size: 1.25rem;
+    line-height: 1;
+}
+
+.sub-feature-title {
+    font-size: 0.98rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0;
+}
+
+.sub-feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sub-feature-list li {
+    font-size: 0.86rem;
+    color: #334155;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    line-height: 1.48;
+}
+
+.sub-feature-list li::before {
+    content: '\2713';
+    color: #0284c7;
+    font-weight: 800;
+    font-size: 0.82rem;
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.sub-feature-desc {
+    font-size: 0.85rem;
+    color: #475569;
+    line-height: 1.55;
+    margin: 0;
+}
+
+/* Annual Report Box (Exact NCDEX Card 6) */
+.filing-badge-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.filing-badge-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+}
+
+.filing-badge-left > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.filing-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: #dbeafe;
+    color: #0284c7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+/* Inline Enquiry Strip at bottom of FAQ Card */
+.meera-inline-cta {
+    margin-top: 22px;
+    padding: 20px 22px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #071320 0%, #0c2033 100%);
+    color: #ffffff;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+.meera-inline-cta h3 {
+    font-size: 1.08rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0 0 8px;
+}
+
+.meera-inline-cta p {
+    font-size: 0.88rem;
+    color: #cbd5e1;
+    line-height: 1.55;
+    margin: 0 0 14px;
+}
+
+.meera-inline-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.meera-inline-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 15px;
+    border-radius: 8px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+.meera-inline-btn:hover {
+    transform: translateY(-2px);
+}
+
+.meera-inline-btn.enquire { background: #0284c7; color: #ffffff; }
+.meera-inline-btn.whatsapp { background: #25d366; color: #ffffff; }
+.meera-inline-btn.call { background: rgba(255, 255, 255, 0.12); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.22); }
+.meera-inline-btn.contact { background: rgba(245, 158, 11, 0.18); color: #fcd34d; border: 1px solid rgba(252, 211, 77, 0.35); }
+
+/* Sticky Sidebar (Exact NCDEX Sidebar Components) */
+.scrip-sidebar {
+    position: sticky;
+    top: 104px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+    width: 100%;
+}
+
+.sidebar-brand-card {
+    padding: 24px;
+    text-align: center;
+}
+
+.sidebar-logo-box {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    box-shadow: inset 0 2px 6px rgba(0,0,0,0.02);
+    min-height: 90px;
+}
+
+.sidebar-logo-img {
+    max-width: 100%;
+    max-height: 70px;
+    object-fit: contain;
+}
+
+.sidebar-brand-title {
+    font-size: 1.08rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+
+.sidebar-brand-sub {
+    font-size: 0.8rem;
+    color: #64748b;
+    margin-bottom: 16px;
+}
+
+.sidebar-btn-web {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #0f172a;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.sidebar-btn-web:hover {
+    background: #0284c7;
+    border-color: #0284c7;
+    color: #ffffff;
+}
+
+.sidebar-trade-card {
+    background: linear-gradient(145deg, #071320 0%, #0c2033 100%);
+    border: 1px solid rgba(2, 132, 199, 0.35);
+    border-radius: 16px;
+    padding: 24px;
+    color: #ffffff;
+    box-shadow: 0 8px 30px -4px rgba(7, 23, 40, 0.3);
+}
+
+.sidebar-trade-tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: #4ade80;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.sidebar-trade-title {
+    font-size: 1.18rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 8px;
+    line-height: 1.35;
+}
+
+.sidebar-trade-desc {
+    font-size: 0.84rem;
+    color: #cbd5e1;
+    line-height: 1.55;
+    margin-bottom: 20px;
+}
+
+.sidebar-btn-wa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 12px 18px;
+    background: #25d366;
+    color: #ffffff;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 14px rgba(37, 211, 102, 0.3);
+}
+
+.sidebar-btn-wa:hover {
+    background: #22c55e;
+    transform: translateY(-1px);
+}
+
+.sidebar-btn-call {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 10px 18px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    font-size: 0.86rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    margin-bottom: 14px;
+}
+
+.sidebar-btn-call:hover {
+    background: rgba(255, 255, 255, 0.18);
+    border-color: rgba(255, 255, 255, 0.35);
+}
+
+.sidebar-trade-footer {
+    text-align: center;
+    font-size: 0.76rem;
+    color: #94a3b8;
+}
+
+/* Responsive Media Queries (Exact NCDEX Breakpoints) */
+@media (max-width: 992px) {
+    .scrip-metrics-strip {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+    .scrip-main-grid {
+        grid-template-columns: 1fr;
+    }
+    .scrip-sidebar {
+        position: static;
+        margin-top: 20px;
+        width: 100%;
+    }
+    .subsections-tri-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .scrip-hero {
+        padding: calc(var(--nav-height) + 20px) 0 34px;
+    }
+    .scrip-hero-container {
+        padding: 0 16px;
+    }
+    .scrip-hero-title {
+        font-size: clamp(1.45rem, 5.5vw, 2.1rem);
+        line-height: 1.25;
+    }
+    .scrip-hero-subtitle {
+        font-size: 0.92rem;
+        line-height: 1.55;
+    }
+    .scrip-page-wrap {
+        padding-bottom: 50px;
+    }
+    .scrip-card {
+        padding: 22px 18px;
+        border-radius: 14px;
+        margin-bottom: 22px;
+    }
+}
+
+@media (max-width: 640px) {
+    .scrip-card {
+        padding: 18px 14px;
+        border-radius: 12px;
+        margin-bottom: 18px;
+    }
+    .scrip-card-header {
+        margin-bottom: 14px;
+        padding-bottom: 12px;
+    }
+    .scrip-card-title {
+        font-size: 1.15rem;
+        gap: 8px;
+    }
+    .scrip-card-title-icon {
+        width: 28px;
+        height: 28px;
+        font-size: 0.9rem;
+    }
+    .scrip-metrics-strip {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+    .directors-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    .director-card {
+        padding: 14px;
+        border-radius: 10px;
+    }
+
+    /* Transform specs table into mobile cards while keeping financial breakdown table horizontally scrollable */
+    .scrip-table:not(.scrip-fin-table),
+    .scrip-table:not(.scrip-fin-table) tbody {
+        display: block;
+        width: 100%;
+    }
+    .scrip-table:not(.scrip-fin-table) tr {
+        display: block;
+        padding: 10px 12px;
+        margin-bottom: 8px;
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+    }
+    .scrip-table:not(.scrip-fin-table) td {
+        display: block;
+        width: 100% !important;
+        padding: 0 !important;
+    }
+    .scrip-table:not(.scrip-fin-table) .td-label {
+        min-width: 0 !important;
+        width: 100% !important;
+        white-space: normal !important;
+        font-size: 0.74rem;
+        text-transform: uppercase;
+        color: #64748b;
+        font-weight: 700;
+        margin-bottom: 4px;
+        letter-spacing: 0.04em;
+    }
+    .scrip-table:not(.scrip-fin-table) .td-val {
+        width: 100% !important;
+        font-size: 0.92rem;
+        color: #0f172a;
+        font-weight: 700;
+        word-break: break-word;
+    }
+    .scrip-fin-table {
+        min-width: 480px;
+    }
+    .scrip-fin-table th,
+    .scrip-fin-table td {
+        padding: 9px 10px;
+        font-size: 0.8rem;
+        white-space: nowrap;
+    }
+    .isin-copy-badge {
+        width: 100%;
+        justify-content: space-between;
+        font-size: 0.85rem;
+        padding: 6px 10px;
+        box-sizing: border-box;
+    }
+
+    .sidebar-brand-card,
+    .sidebar-trade-card {
+        padding: 18px 14px;
+        border-radius: 12px;
+    }
+    .sidebar-trade-title {
+        font-size: 1.05rem;
+    }
+    .sidebar-btn-wa {
+        padding: 12px 14px;
+        font-size: 0.92rem;
+    }
+    .sidebar-btn-call {
+        padding: 11px 14px;
+        font-size: 0.88rem;
+    }
+    .fin-chart-canvas-wrapper {
+        height: 280px;
+    }
+}
+
+@media (max-width: 380px) {
+    .scrip-metrics-strip {
+        grid-template-columns: 1fr;
+    }
+}

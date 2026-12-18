@@ -35,9 +35,9 @@ function initGreenzoFinancialChart() {
 
 /**
  * Copies the ISIN code to user clipboard and provides visual feedback
- * @param {string} isin - The ISIN code to copy (default: INE00A401013)
+ * @param {string} isin - The ISIN code to copy (default: INE0OA401013)
  */
-function copyIsinCode(isin = 'INE00A401013') {
+function copyIsinCode(isin = 'INE0OA401013') {
     if (navigator.clipboard && window.isSecureContext) {
         navigator.clipboard.writeText(isin)
             .then(showCopiedState)
@@ -114,7 +114,7 @@ function initIsinCopyFeature() {
         copyBtn.dataset.bound = 'true';
         copyBtn.addEventListener('click', (e) => {
             e.preventDefault();
-            copyIsinCode('INE00A401013');
+            copyIsinCode('INE0OA401013');
         });
     }
 }

@@ -42,13 +42,6 @@
         "path": "assets/images/company-logos/anugraha-valve-casting-ltd.jpg",
         "sourceUrl": "https://www.meeraassociates.co.in/assets/images/unlisted-shares/us-112.jpg"
     },
-    "INE481K01021": {
-        "isin": "INE481K01021",
-        "id": "esl-steel",
-        "name": "ESL Steel Ltd",
-        "path": "assets/images/company-logos/esl-steel-ltd.jpg",
-        "sourceUrl": "https://www.meeraassociates.co.in/assets/images/unlisted-shares/us-186.jpg"
-    },
     "INE09FT01019": {
         "isin": "INE09FT01019",
         "id": "rrp-s4e",
@@ -168,8 +161,8 @@
         "path": "assets/images/company-logos/indofil-industries-ltd.jpg",
         "sourceUrl": "https://www.meeraassociates.co.in/assets/images/unlisted-shares/b-4.jpg"
     },
-    "INE0OLN01011": {
-        "isin": "INE0OLN01011",
+    "INE0OLN01029": {
+        "isin": "INE0OLN01029",
         "id": "polymatech",
         "name": "Polymatech Electronics Ltd",
         "path": "assets/images/company-logos/polymatech-electronics-ltd.jpg",
@@ -735,8 +728,8 @@
         "path": "assets/images/company-logos/inox-neo-energies-limited.jpg",
         "sourceUrl": "https://www.meeraassociates.co.in/assets/images/unlisted-shares/us-205.jpg"
     },
-    "INE191G01027": {
-        "isin": "INE191G01027",
+    "INE19IG01027": {
+        "isin": "INE19IG01027",
         "id": "goldi-solar",
         "name": "Goldi Solar Limited",
         "path": "assets/images/company-logos/goldi-solar-limited.jpg",
@@ -1127,8 +1120,8 @@
         "path": "assets/images/company-logos/merind-limited.jpg",
         "sourceUrl": "https://www.meeraassociates.co.in/assets/images/unlisted-shares/us-90.jpg"
     },
-    "INE976101016": {
-        "isin": "INE976101016",
+    "INE677G01014": {
+        "isin": "INE677G01014",
         "id": null,
         "name": "NIDEC INDIA PRECISION TOOLS LTD..",
         "path": "assets/images/company-logos/nidec-india-precision-tools-ltd.jpg",
@@ -1417,13 +1410,6 @@
         "path": "assets/images/company-logos/anugraha-valve-casting-ltd.jpg",
         "sourceUrl": "https://www.meeraassociates.co.in/assets/images/unlisted-shares/us-112.jpg"
     },
-    "esl-steel": {
-        "isin": "INE481K01021",
-        "id": "esl-steel",
-        "name": "ESL Steel Ltd",
-        "path": "assets/images/company-logos/esl-steel-ltd.jpg",
-        "sourceUrl": "https://www.meeraassociates.co.in/assets/images/unlisted-shares/us-186.jpg"
-    },
     "rrp-s4e": {
         "isin": "INE09FT01019",
         "id": "rrp-s4e",
@@ -1544,7 +1530,7 @@
         "sourceUrl": "https://www.meeraassociates.co.in/assets/images/unlisted-shares/b-4.jpg"
     },
     "polymatech": {
-        "isin": "INE0OLN01011",
+        "isin": "INE0OLN01029",
         "id": "polymatech",
         "name": "Polymatech Electronics Ltd",
         "path": "assets/images/company-logos/polymatech-electronics-ltd.jpg",
@@ -2111,7 +2097,7 @@
         "sourceUrl": "https://www.meeraassociates.co.in/assets/images/unlisted-shares/us-205.jpg"
     },
     "goldi-solar": {
-        "isin": "INE191G01027",
+        "isin": "INE19IG01027",
         "id": "goldi-solar",
         "name": "Goldi Solar Limited",
         "path": "assets/images/company-logos/goldi-solar-limited.jpg",

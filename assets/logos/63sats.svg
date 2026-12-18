@@ -1,8 +1,0 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
-  <rect width="200" height="80" fill="#ffffff" rx="8"/>
-  <g transform="translate(10, 8)">
-    <rect x="23" y="20" width="24" height="24" rx="4" fill="none" stroke="#0284c7" stroke-width="3"/><circle cx="35" cy="32" r="4" fill="#0284c7"/>
-    <text x="68" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="800" fill="#0284c7" letter-spacing="-0.3">63SATS</text>
-    <text x="68" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="7.5" font-weight="700" fill="#64748b" letter-spacing="0.8">CYBERTECH LIMITED</text>
-  </g>
-</svg>

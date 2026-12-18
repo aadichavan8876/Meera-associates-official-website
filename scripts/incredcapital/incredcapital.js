@@ -9,9 +9,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
 /**
  * Copies the ISIN code to user clipboard and provides visual feedback
- * @param {string} isin - The ISIN code to copy (default: INE970X01014)
+ * @param {string} isin - The ISIN code to copy (default: INE01WI01014)
  */
-function copyIsinCode(isin = 'INE970X01014') {
+function copyIsinCode(isin = 'INE01WI01014') {
     if (navigator.clipboard && window.isSecureContext) {
         navigator.clipboard.writeText(isin)
             .then(showCopiedState)
@@ -86,7 +86,7 @@ function initIsinCopyFeature() {
     const copyBtn = document.getElementById('copy-isin-btn');
     if (copyBtn) {
         copyBtn.addEventListener('click', () => {
-            copyIsinCode('INE970X01014');
+            copyIsinCode('INE01WI01014');
         });
     }
 }

@@ -221,7 +221,7 @@ window.MEERA_KB = {
             aliases: ["goa shipyard", "gsl", "goa shipyard limited"],
             industry: "Defence Shipbuilding & Marine Engineering",
             isin: "INE178Z01013",
-            faceValue: "₹10.00",
+            faceValue: "₹5.00",
             overview: "Premier Miniratna Category-I Defence PSU under the Ministry of Defence, Government of India. Designs and builds advanced stealth frigates, offshore patrol vessels, and fast interceptor craft.",
             highlights: [
                 "68+ years of maritime excellence, established in 1957; 200+ warships and 100+ interceptor boats constructed.",

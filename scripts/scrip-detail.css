@@ -613,6 +613,84 @@
     flex-shrink: 0;
 }
 
+/* Company News Box (Card 6B - Strictly News Links Only) */
+.news-badge-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.news-badge-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.news-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: #e0f2fe;
+    color: #0369a1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+.news-items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.news-item-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 10px 14px;
+}
+
+.news-item-title {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #1e293b;
+    flex: 1;
+    min-width: 200px;
+    line-height: 1.45;
+}
+
+.news-link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #0284c7;
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 6px 12px;
+    border-radius: 8px;
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    transition: background 0.18s ease, color 0.18s ease;
+}
+
+.news-link-btn:hover {
+    background: #0284c7;
+    color: #ffffff;
+}
+
 /* Inline Enquiry Strip at bottom of FAQ Card */
 .meera-inline-cta {
     margin-top: 22px;
